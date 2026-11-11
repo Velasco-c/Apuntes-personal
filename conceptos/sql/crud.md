@@ -1,6 +1,6 @@
 ---
 titulo: "CRUD"
-aliases: ["CRUD", "operaciones CRUD"]
+aliases: ["operaciones CRUD"]
 categoria: "sql"
 tags: ["concepto"]
 ---

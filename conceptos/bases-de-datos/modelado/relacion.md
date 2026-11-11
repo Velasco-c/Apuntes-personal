@@ -1,6 +1,6 @@
 ---
 titulo: "Relación entre entidades"
-aliases: ["Relación entre entidades", "relación entre entidades", "relaciones entre entidades"]
+aliases: ["relaciones entre entidades"]
 categoria: "bases-de-datos/modelado"
 tags: ["concepto"]
 ---

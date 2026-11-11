@@ -1,6 +1,6 @@
 ---
 titulo: "Middleware"
-aliases: ["Middleware", "middleware", "middlewares"]
+aliases: ["middlewares"]
 categoria: "web"
 tags: ["concepto"]
 ---

@@ -34,7 +34,7 @@ Durante este proceso se establece una correspondencia entre los elementos del mo
 
 ### Entidades
 
-Las entidades representan objetos o elementos sobre los cuales se desea almacenar [información](../conceptos/fundamentos/dato.md) dentro de un sistema.
+Las entidades representan objetos o elementos sobre los cuales se desea almacenar información dentro de un sistema.
 
 En el proceso de transformación al modelo relacional, una entidad normalmente se representa mediante una tabla.
 

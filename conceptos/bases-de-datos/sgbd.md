@@ -1,6 +1,6 @@
 ---
 titulo: "Sistema gestor de bases de datos (SGBD)"
-aliases: ["Sistema gestor de bases de datos (SGBD)", "SGBD", "sistema gestor de bases de datos", "DBMS"]
+aliases: ["SGBD", "sistema gestor de bases de datos", "DBMS"]
 categoria: "bases-de-datos"
 tags: ["concepto"]
 ---
@@ -23,7 +23,7 @@ Un **sistema gestor de bases de datos (SGBD)** es el software que crea, administ
 
 ## Ejemplos
 
-[MySQL](../motores/mysql.md) y [PostgreSQL](../motores/postgresql.md) son SGBD relacionales. El concepto es general: sirve para describir cualquier motor, no solo uno en particular.
+MySQL y PostgreSQL son SGBD relacionales. El concepto es general: sirve para describir cualquier motor, no solo uno en particular.
 
 ## Ver también
 

@@ -1,6 +1,6 @@
 ---
 titulo: "Node.js"
-aliases: ["Node.js", "nodejs"]
+aliases: ["nodejs"]
 categoria: "nodejs"
 tags: ["concepto"]
 ---

@@ -1,6 +1,6 @@
 ---
 titulo: "Principios SOLID"
-aliases: ["Principios SOLID", "principios SOLID", "SOLID"]
+aliases: ["SOLID"]
 categoria: "ingenieria"
 tags: ["concepto"]
 ---

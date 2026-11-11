@@ -1,6 +1,6 @@
 ---
 titulo: "Testing automatizado"
-aliases: ["Testing automatizado", "testing automatizado", "pruebas automatizadas", "pruebas unitarias"]
+aliases: ["pruebas automatizadas", "pruebas unitarias"]
 categoria: "ingenieria"
 tags: ["concepto"]
 ---

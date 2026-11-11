@@ -1,6 +1,6 @@
 ---
 titulo: "DOM (Document Object Model)"
-aliases: ["DOM (Document Object Model)", "DOM", "Document Object Model"]
+aliases: ["DOM", "Document Object Model"]
 categoria: "web"
 tags: ["concepto"]
 ---

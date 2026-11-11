@@ -1,6 +1,6 @@
 ---
 titulo: "express-validator"
-aliases: ["express-validator", "express validator"]
+aliases: ["express validator"]
 categoria: "web"
 tags: ["concepto"]
 ---

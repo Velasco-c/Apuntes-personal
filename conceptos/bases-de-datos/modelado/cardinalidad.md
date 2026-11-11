@@ -1,6 +1,6 @@
 ---
 titulo: "Cardinalidad"
-aliases: ["Cardinalidad", "cardinalidad", "cardinalidades"]
+aliases: ["cardinalidades"]
 categoria: "bases-de-datos/modelado"
 tags: ["concepto"]
 ---

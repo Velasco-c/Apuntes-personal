@@ -130,7 +130,7 @@ Un banco rechaza una solicitud de crédito.
 La persona debería conocer:
 
 * Qué factores influyeron.
-* Qué [información](../conceptos/fundamentos/dato.md) fue utilizada.
+* Qué información fue utilizada.
 * Por qué obtuvo ese resultado.
 
 ---

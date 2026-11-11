@@ -11,7 +11,7 @@ tags: ["mysql"]
 
 **[MySQL](../conceptos/motores/mysql.md)** nació en **1995** como un [sistema gestor de bases de datos](../conceptos/bases-de-datos/sgbd.md) relacionales. Con el paso del tiempo se convirtió en una de las soluciones de gestión de [bases de datos](../conceptos/bases-de-datos/base-de-datos.md) más reconocidas y utilizadas en el mundo del desarrollo de software.
 
-Su adopción creció rápidamente debido a que numerosos desarrolladores comenzaron a utilizarlo en sus aplicaciones. A lo largo de sus diferentes versiones, MySQL incorporó nuevas capacidades relacionadas con rendimiento, replicación, [transacciones](../conceptos/bases-de-datos/transaccion.md), [procedimientos almacenados](../conceptos/sql/procedimiento-almacenado.md), [vistas](../conceptos/bases-de-datos/estructura/vista.md), [triggers](../conceptos/sql/trigger.md) y administración de grandes volúmenes de [información](../conceptos/fundamentos/dato.md).
+Su adopción creció rápidamente debido a que numerosos desarrolladores comenzaron a utilizarlo en sus aplicaciones. A lo largo de sus diferentes versiones, MySQL incorporó nuevas capacidades relacionadas con rendimiento, replicación, [transacciones](../conceptos/bases-de-datos/transaccion.md), [procedimientos almacenados](../conceptos/sql/procedimiento-almacenado.md), [vistas](../conceptos/bases-de-datos/estructura/vista.md), [triggers](../conceptos/sql/trigger.md) y administración de grandes volúmenes de información.
 
 ---
 

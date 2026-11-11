@@ -1,6 +1,6 @@
 ---
 titulo: "Red neuronal"
-aliases: ["Red neuronal", "red neuronal", "redes neuronales", "red neuronal artificial"]
+aliases: ["redes neuronales", "red neuronal artificial"]
 categoria: "inteligencia-artificial"
 tags: ["concepto"]
 ---

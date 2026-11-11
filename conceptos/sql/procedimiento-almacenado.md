@@ -1,6 +1,6 @@
 ---
 titulo: "Procedimiento almacenado"
-aliases: ["Procedimiento almacenado", "procedimiento almacenado", "procedimientos almacenados", "stored procedure"]
+aliases: ["procedimientos almacenados", "stored procedure"]
 categoria: "sql"
 tags: ["concepto"]
 ---
@@ -39,4 +39,5 @@ Un procedimiento almacenado conviene cuando una operación compleja se repite en
 ## Ver también
 
 * [Trigger](trigger.md): código que se ejecuta de forma automática, no por una llamada explícita.
-* [MySQL](../motores/mysql.md) y [PostgreSQL](../motores/postgresql.md): ambos los soportan con sintaxis propia.
+* [MySQL](../motores/mysql.md): el ejemplo usa sintaxis propia de MySQL.
+* [PostgreSQL](../motores/postgresql.md): lo soporta con sintaxis propia.

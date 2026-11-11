@@ -1,6 +1,6 @@
 ---
 titulo: "Base de conocimiento"
-aliases: ["Base de conocimiento", "base de conocimiento", "bases de conocimiento"]
+aliases: ["bases de conocimiento"]
 categoria: "inteligencia-artificial"
 tags: ["concepto"]
 ---

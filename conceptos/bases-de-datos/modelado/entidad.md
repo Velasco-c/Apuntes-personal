@@ -1,6 +1,6 @@
 ---
 titulo: "Entidad"
-aliases: ["Entidad", "entidad", "entidades"]
+aliases: ["entidades"]
 categoria: "bases-de-datos/modelado"
 tags: ["concepto"]
 ---

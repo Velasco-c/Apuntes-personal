@@ -1,6 +1,6 @@
 ---
 titulo: "Modelo lógico relacional"
-aliases: ["Modelo lógico relacional", "modelo lógico relacional", "modelo relacional"]
+aliases: ["modelo relacional"]
 categoria: "bases-de-datos/modelado"
 tags: ["concepto"]
 ---
@@ -24,7 +24,7 @@ El **modelo lógico relacional** es la etapa de diseño en la que el [MER](mer.m
 
 ## Resultado
 
-El esquema resultante se traduce al lenguaje de un [SGBD](../sgbd.md) concreto mediante sentencias de [SQL](../../sql/sql.md), como `CREATE TABLE`. Después se revisa con la [normalización](normalizacion.md) para eliminar la redundancia.
+El esquema resultante se traduce al lenguaje de un SGBD concreto mediante sentencias de [SQL](../../sql/sql.md), como `CREATE TABLE`. Después se revisa con la [normalización](normalizacion.md) para eliminar la redundancia.
 
 ## Ver también
 

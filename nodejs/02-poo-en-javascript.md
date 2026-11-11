@@ -68,7 +68,7 @@ const producto = {
 };
 ```
 
-El objeto contiene tanto **[información](../conceptos/fundamentos/dato.md)** como **comportamiento relacionado con esa información**.
+El objeto contiene tanto **información** como **comportamiento relacionado con esa información**.
 
 ---
 

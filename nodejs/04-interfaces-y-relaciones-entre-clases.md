@@ -1148,7 +1148,7 @@ await rl.question(...)
 
 en lugar de trabajar con callbacks.
 
-Esto facilita la lectura secuencial de [información](../conceptos/fundamentos/dato.md) desde la terminal.
+Esto facilita la lectura secuencial de información desde la terminal.
 
 ---
 

@@ -74,6 +74,7 @@ Los bloques de código indican su lenguaje. Los ejemplos deben ser cortos y comp
 ## Enlaces
 
 * Los enlaces entre conceptos se escriben a mano. El script no los inserta automáticamente.
+* El grafo deriva sus aristas de estos enlaces: un enlace sin justificación se convierte en una relación injustificada. Enlaza solo si la conexión se entiende al leerla.
 * Usa Markdown relativo, como `[Tabla](../estructura/tabla.md)`. No uses `[[wikilinks]]`.
 * Enlaza la primera mención importante de un concepto dentro de una lección, no cada aparición del término.
 
@@ -96,7 +97,7 @@ No edites nada que esté entre `<!-- auto:... -->` y `<!-- /auto:... -->`. Se re
 * La lista de áreas y de categorías del README, y el mapa de contenidos.
 * `cerebro/inicio.md`: los conceptos agrupados por categoría, con su definición.
 * `cerebro/lecciones.md`: las secciones de cada lección.
-* `grafo.json`: la red completa en formato de datos.
+* `grafo.json`: la red de conocimiento en formato de datos. `navegacion` contiene la secuencia entre lecciones (`sigue_a`) y se mantiene separada; `aristas` contiene solo relaciones justificadas por enlaces explícitos escritos a mano: `desarrolla` (lección → concepto) y `relacion` (concepto → concepto, con el `motivo` del `## Ver también` cuando existe). Las apariciones de un término en el texto no crean aristas.
 
 ## Validación
 

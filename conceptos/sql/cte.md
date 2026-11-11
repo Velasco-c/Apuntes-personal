@@ -1,6 +1,6 @@
 ---
 titulo: "CTE"
-aliases: ["CTE", "common table expression"]
+aliases: ["common table expression"]
 categoria: "sql"
 tags: ["concepto"]
 ---

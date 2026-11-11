@@ -1,6 +1,6 @@
 ---
 titulo: "Endpoint"
-aliases: ["Endpoint", "endpoint", "endpoints"]
+aliases: ["endpoints"]
 categoria: "web"
 tags: ["concepto"]
 ---

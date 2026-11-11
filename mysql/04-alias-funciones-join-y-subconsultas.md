@@ -202,7 +202,7 @@ DESCRIBE products;
 
 `DESCRIBE` permite consultar la estructura de una tabla.
 
-Puede utilizarse para observar [información](../conceptos/fundamentos/dato.md) como:
+Puede utilizarse para observar información como:
 
 * Nombre de las columnas.
 * Tipos de datos.

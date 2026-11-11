@@ -1,6 +1,6 @@
 ---
 titulo: "PostgreSQL"
-aliases: ["PostgreSQL", "Postgres"]
+aliases: ["Postgres"]
 categoria: "motores"
 tags: ["concepto"]
 ---
@@ -25,5 +25,5 @@ PostgreSQL tiene un tipo booleano nativo, mientras que MySQL lo representa como 
 
 ## Ver también
 
-* [MySQL](mysql.md): el otro motor relacional de esta base de conocimientos.
 * [Sistema gestor de bases de datos (SGBD)](../bases-de-datos/sgbd.md): la categoría general a la que pertenece.
+* [SQL](../sql/sql.md): el estándar que PostgreSQL implementa con extensiones avanzadas.

@@ -1,6 +1,6 @@
 ---
 titulo: "Inyección SQL"
-aliases: ["Inyección SQL", "inyección SQL", "inyecciones SQL", "SQL injection"]
+aliases: ["inyecciones SQL", "SQL injection"]
 categoria: "acceso-a-datos"
 tags: ["concepto"]
 ---

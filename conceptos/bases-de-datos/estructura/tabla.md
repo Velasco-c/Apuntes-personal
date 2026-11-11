@@ -1,6 +1,6 @@
 ---
 titulo: "Tabla"
-aliases: ["Tabla", "tabla", "tablas"]
+aliases: ["tablas"]
 categoria: "bases-de-datos/estructura"
 tags: ["concepto"]
 ---

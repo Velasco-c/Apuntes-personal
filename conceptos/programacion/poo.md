@@ -1,6 +1,6 @@
 ---
 titulo: "Programación orientada a objetos"
-aliases: ["Programación orientada a objetos", "programación orientada a objetos", "POO", "OOP"]
+aliases: ["POO", "OOP"]
 categoria: "programacion"
 tags: ["concepto"]
 ---

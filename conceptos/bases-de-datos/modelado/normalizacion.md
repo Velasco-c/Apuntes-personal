@@ -1,6 +1,6 @@
 ---
 titulo: "Normalización"
-aliases: ["Normalización", "normalización", "normalizacion", "formas normales"]
+aliases: ["formas normales"]
 categoria: "bases-de-datos/modelado"
 tags: ["concepto"]
 ---

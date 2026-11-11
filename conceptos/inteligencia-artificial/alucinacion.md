@@ -1,6 +1,6 @@
 ---
 titulo: "Alucinación"
-aliases: ["Alucinación", "alucinación", "alucinaciones", "alucinar"]
+aliases: ["alucinaciones", "alucinar"]
 categoria: "inteligencia-artificial"
 tags: ["concepto"]
 ---

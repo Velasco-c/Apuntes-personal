@@ -1,6 +1,6 @@
 ---
 titulo: "MySQL"
-aliases: ["MySQL"]
+aliases: []
 categoria: "motores"
 tags: ["concepto"]
 ---
@@ -26,4 +26,4 @@ Aplicaciones web y de gestión que necesitan una base de datos relacional confia
 ## Ver también
 
 * [Sistema gestor de bases de datos (SGBD)](../bases-de-datos/sgbd.md): la categoría general a la que pertenece.
-* [PostgreSQL](postgresql.md): otro motor relacional, con diferencias en tipos y funciones.
+* [SQL](../sql/sql.md): el lenguaje que MySQL implementa con extensiones propias.

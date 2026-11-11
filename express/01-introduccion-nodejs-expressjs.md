@@ -293,7 +293,7 @@ console.log(process.env.API_KEY);
 
 * [Entornos de ejecución con Node.js](../nodejs/01-entornos-de-ejecucion.md): arquitectura de Node.js, `package.json` y registros de npm en profundidad.
 * [Principios de diseño — SOLID](../nodejs/05-principios-solid.md): base para separar rutas, controladores y servicios en un proyecto Express.
-* [Introducción a la persistencia de datos](../nodejs/07-introduccion-a-persistencia.md): por qué una aplicación necesita guardar [información](../conceptos/fundamentos/dato.md).
+* [Introducción a la persistencia de datos](../nodejs/07-introduccion-a-persistencia.md): por qué una aplicación necesita guardar información.
 * [Persistencia de datos con MySQL y Node.js](../nodejs/08-persistencia-con-mysql.md): el siguiente paso, conectar una aplicación Node.js con una base de datos.
 * [MySQL](../conceptos/motores/mysql.md): [sistema gestor de bases de datos](../conceptos/bases-de-datos/sgbd.md) que se usará en los ejemplos de persistencia.
 

@@ -1,6 +1,6 @@
 ---
 titulo: "Patrón de diseño"
-aliases: ["Patrón de diseño", "patrón de diseño", "patrones de diseño", "design pattern"]
+aliases: ["patrones de diseño", "design pattern"]
 categoria: "ingenieria"
 tags: ["concepto"]
 ---

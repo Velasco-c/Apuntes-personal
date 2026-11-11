@@ -1,6 +1,6 @@
 ---
 titulo: "DTO (Data Transfer Object)"
-aliases: ["DTO (Data Transfer Object)", "DTO", "DTOs", "Data Transfer Object", "objeto de transferencia de datos"]
+aliases: ["DTO", "DTOs", "Data Transfer Object", "objeto de transferencia de datos"]
 categoria: "ingenieria"
 tags: ["concepto"]
 ---

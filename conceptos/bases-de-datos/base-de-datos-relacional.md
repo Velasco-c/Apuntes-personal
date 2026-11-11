@@ -1,6 +1,6 @@
 ---
 titulo: "Base de datos relacional"
-aliases: ["Base de datos relacional", "base de datos relacional", "bases de datos relacionales"]
+aliases: ["bases de datos relacionales"]
 categoria: "bases-de-datos"
 tags: ["concepto"]
 ---
@@ -33,4 +33,4 @@ En este esquema, `pedidos.cliente_id` es una llave foránea que referencia a `cl
 ## Ver también
 
 * [Modelo lógico relacional](modelado/modelo-logico-relacional.md): cómo se traduce un diseño de entidades a tablas.
-* [MySQL](../motores/mysql.md) y [PostgreSQL](../motores/postgresql.md): motores que implementan el modelo relacional.
+* [Sistema gestor de bases de datos (SGBD)](sgbd.md): el software que administra una base de datos relacional.

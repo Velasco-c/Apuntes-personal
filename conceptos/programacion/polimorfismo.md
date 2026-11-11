@@ -1,6 +1,6 @@
 ---
 titulo: "Polimorfismo"
-aliases: ["Polimorfismo", "polimorfismo"]
+aliases: []
 categoria: "programacion"
 tags: ["concepto"]
 ---

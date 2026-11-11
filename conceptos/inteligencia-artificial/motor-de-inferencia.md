@@ -1,6 +1,6 @@
 ---
 titulo: "Motor de inferencia"
-aliases: ["Motor de inferencia", "motor de inferencia", "motores de inferencia"]
+aliases: ["motores de inferencia"]
 categoria: "inteligencia-artificial"
 tags: ["concepto"]
 ---

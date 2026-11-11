@@ -229,7 +229,7 @@ pg_restore -U postgres \
 
 En este caso:
 
-* `-d campus_temp`: base de datos donde se restaurará la [información](../conceptos/fundamentos/dato.md).
+* `-d campus_temp`: base de datos donde se restaurará la información.
 * `-t customers`: limita la restauración a la tabla indicada.
 * `customers.tar`: archivo de respaldo.
 

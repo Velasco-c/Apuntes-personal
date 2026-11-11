@@ -1,6 +1,6 @@
 ---
 titulo: "Sanitización de datos"
-aliases: ["Sanitización de datos", "sanitización de datos", "sanitizar", "sanitización"]
+aliases: ["sanitizar", "sanitización"]
 categoria: "ingenieria"
 tags: ["concepto"]
 ---

@@ -1,6 +1,6 @@
 ---
 titulo: "Modelo entidad-relación (MER)"
-aliases: ["Modelo entidad-relación (MER)", "MER", "modelo entidad-relación", "modelo E-R"]
+aliases: ["MER", "modelo entidad-relación", "modelo E-R"]
 categoria: "bases-de-datos/modelado"
 tags: ["concepto"]
 ---
@@ -22,7 +22,7 @@ El **modelo entidad-relación (MER)** es una técnica de modelado conceptual que
 
 ## Flujo de diseño
 
-El MER se transforma en el [modelo lógico relacional](modelo-logico-relacional.md), que define tablas, columnas y claves. Después, ese modelo se implementa en un [SGBD](../sgbd.md) concreto.
+El MER se transforma en el [modelo lógico relacional](modelo-logico-relacional.md), que define tablas, columnas y claves. Después, ese modelo se implementa en un SGBD concreto.
 
 ## Ver también
 

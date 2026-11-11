@@ -1,6 +1,6 @@
 ---
 titulo: "Función de ventana"
-aliases: ["Función de ventana", "función de ventana", "funciones de ventana", "window function"]
+aliases: ["funciones de ventana", "window function"]
 categoria: "sql"
 tags: ["concepto"]
 ---

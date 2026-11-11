@@ -1,6 +1,6 @@
 ---
 titulo: "Encabezado HTTP"
-aliases: ["Encabezado HTTP", "encabezado HTTP", "encabezados HTTP", "headers"]
+aliases: ["encabezados HTTP", "headers"]
 categoria: "web"
 tags: ["concepto"]
 ---

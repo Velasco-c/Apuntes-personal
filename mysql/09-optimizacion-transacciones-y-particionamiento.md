@@ -13,7 +13,7 @@ La **optimización de consultas** es un proceso fundamental en la administració
 
 En términos generales, **optimizar** significa realizar una tarea de la manera más eficiente y efectiva posible.
 
-En el contexto de las bases de datos, optimizar una consulta significa ajustar su estructura para que el motor de base de datos pueda obtener la [información](../conceptos/fundamentos/dato.md) solicitada utilizando la menor cantidad posible de recursos, como:
+En el contexto de las bases de datos, optimizar una consulta significa ajustar su estructura para que el motor de base de datos pueda obtener la información solicitada utilizando la menor cantidad posible de recursos, como:
 
 - CPU.
 - Memoria.

@@ -1,6 +1,6 @@
 ---
 titulo: "Herencia"
-aliases: ["Herencia", "herencia"]
+aliases: []
 categoria: "programacion"
 tags: ["concepto"]
 ---

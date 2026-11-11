@@ -1,6 +1,6 @@
 ---
 titulo: "Validación de datos"
-aliases: ["Validación de datos", "validación de datos", "validar datos", "validación de entrada"]
+aliases: ["validar datos", "validación de entrada"]
 categoria: "ingenieria"
 tags: ["concepto"]
 ---

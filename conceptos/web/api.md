@@ -1,6 +1,6 @@
 ---
 titulo: "API"
-aliases: ["API", "APIs", "interfaz de programación de aplicaciones"]
+aliases: ["APIs", "interfaz de programación de aplicaciones"]
 categoria: "web"
 tags: ["concepto"]
 ---

@@ -17,7 +17,7 @@ Un LLM puede:
 
 * Comprender texto.
 * Generar respuestas.
-* Resumir [información](../conceptos/fundamentos/dato.md).
+* Resumir información.
 * Traducir idiomas.
 * Crear código.
 * Transformar contenido.

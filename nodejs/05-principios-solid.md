@@ -221,7 +221,7 @@ La idea de **razón para cambiar** ayuda a identificar responsabilidades diferen
 Por ejemplo, si una clase cambia cuando:
 
 * cambian las reglas de negocio;
-* cambia la forma de guardar [información](../conceptos/fundamentos/dato.md);
+* cambia la forma de guardar información;
 * cambia el formato HTML;
 
 entonces posiblemente contiene responsabilidades diferentes.

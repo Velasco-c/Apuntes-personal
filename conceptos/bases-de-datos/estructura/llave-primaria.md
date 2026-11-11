@@ -1,6 +1,6 @@
 ---
 titulo: "Llave primaria (PK)"
-aliases: ["Llave primaria (PK)", "llave primaria", "clave primaria", "PK"]
+aliases: ["llave primaria", "clave primaria", "PK"]
 categoria: "bases-de-datos/estructura"
 tags: ["concepto"]
 ---

@@ -79,7 +79,7 @@ Una red neuronal artificial es un sistema matemático inspirado en la forma en q
 
 Está formada por pequeños componentes llamados **neuronas artificiales**, conectadas entre sí.
 
-Cada conexión tiene un valor llamado **peso**, que indica qué tan importante es cierta [información](../conceptos/fundamentos/dato.md).
+Cada conexión tiene un valor llamado **peso**, que indica qué tan importante es cierta información.
 
 Ejemplo:
 

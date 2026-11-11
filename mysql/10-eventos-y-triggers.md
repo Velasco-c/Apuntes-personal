@@ -39,7 +39,7 @@ Algunos usos comunes son:
 - Limpieza automática de registros.
 - Actualización de estadísticas.
 - Generación de reportes periódicos.
-- Archivado de [información](../conceptos/fundamentos/dato.md).
+- Archivado de información.
 - Actualización programada de datos.
 - Procesos de mantenimiento.
 

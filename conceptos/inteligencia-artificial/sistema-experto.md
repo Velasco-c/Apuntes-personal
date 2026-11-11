@@ -1,6 +1,6 @@
 ---
 titulo: "Sistema experto"
-aliases: ["Sistema experto", "sistema experto", "sistemas expertos"]
+aliases: ["sistemas expertos"]
 categoria: "inteligencia-artificial"
 tags: ["concepto"]
 ---

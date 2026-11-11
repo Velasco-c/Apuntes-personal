@@ -9,7 +9,7 @@ tags: ["mysql"]
 
 ## Agregación y agrupación de datos
 
-Una de las capacidades más potentes de **[MySQL](../conceptos/motores/mysql.md)** es realizar cálculos sobre un conjunto de filas para obtener [información](../conceptos/fundamentos/dato.md) resumida.
+Una de las capacidades más potentes de **[MySQL](../conceptos/motores/mysql.md)** es realizar cálculos sobre un conjunto de filas para obtener información resumida.
 
 Esto se logra principalmente mediante:
 

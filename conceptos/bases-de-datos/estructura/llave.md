@@ -1,6 +1,6 @@
 ---
 titulo: "Llave (clave)"
-aliases: ["Llave (clave)", "llave", "llaves"]
+aliases: ["llave", "llaves"]
 categoria: "bases-de-datos/estructura"
 tags: ["concepto"]
 ---
@@ -17,8 +17,8 @@ Una **llave**, también llamada **clave**, es un atributo o conjunto de atributo
 
 * **Superllave:** cualquier conjunto de atributos que identifica una fila de forma única.
 * **Llave candidata:** una superllave mínima. Si se quita cualquiera de sus atributos, deja de identificar filas de forma única.
-* **[Llave primaria](llave-primaria.md):** la llave candidata que se elige para identificar las filas de la tabla.
-* **[Llave foránea](llave-foranea.md):** un atributo que referencia la llave primaria de otra tabla.
+* **Llave primaria:** la llave candidata que se elige para identificar las filas de la tabla.
+* **Llave foránea:** un atributo que referencia la llave primaria de otra tabla.
 
 ## Ejemplo
 

@@ -204,7 +204,7 @@ Algunas aplicaciones pueden depender de características específicas de una ver
 
 ## Uso correcto de tipos de datos numéricos
 
-Los tipos de datos deben representar correctamente la naturaleza de la [información](../conceptos/fundamentos/dato.md) almacenada.
+Los tipos de datos deben representar correctamente la naturaleza de la información almacenada.
 
 Por ejemplo, utilizar `VARCHAR` para almacenar cantidades numéricas puede generar problemas cuando posteriormente se realizan operaciones matemáticas.
 

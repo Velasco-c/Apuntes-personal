@@ -22,7 +22,7 @@ El ciclo de vida de una [base de datos relacional](../conceptos/bases-de-datos/b
 
 ## II. Gestión y Restricciones (DDL)
 
-Las **restricciones (_constraints_)** son reglas aplicadas a las columnas para asegurar la integridad y calidad de la [información](../conceptos/fundamentos/dato.md):
+Las **restricciones (_constraints_)** son reglas aplicadas a las columnas para asegurar la integridad y calidad de la información:
 
 - **NOT NULL:** Garantiza que un campo contenga obligatoriamente un valor.
     

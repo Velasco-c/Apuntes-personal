@@ -86,7 +86,7 @@ El flujo real es:
 
 Permite:
 
-* Leer [información](../conceptos/fundamentos/dato.md).
+* Leer información.
 * Organizar [tablas](../conceptos/bases-de-datos/estructura/tabla.md).
 * Analizar datos.
 * Preparar información para modelos de IA.

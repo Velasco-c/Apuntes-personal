@@ -219,7 +219,7 @@ Los **Shared Buffers** son una región de memoria compartida utilizada por Postg
 
 ### Storage Manager
 
-El sistema de almacenamiento se encarga de gestionar la lectura y escritura de [información](../conceptos/fundamentos/dato.md) persistente en los archivos de datos.
+El sistema de almacenamiento se encarga de gestionar la lectura y escritura de información persistente en los archivos de datos.
 
 ---
 

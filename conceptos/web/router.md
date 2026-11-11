@@ -1,6 +1,6 @@
 ---
 titulo: "Router"
-aliases: ["Router", "router", "routers", "enrutador"]
+aliases: ["routers", "enrutador"]
 categoria: "web"
 tags: ["concepto"]
 ---

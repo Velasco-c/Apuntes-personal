@@ -1,6 +1,6 @@
 ---
 titulo: "nodemon"
-aliases: ["nodemon"]
+aliases: []
 categoria: "nodejs"
 tags: ["concepto"]
 ---
@@ -51,4 +51,4 @@ Para personalizar el comportamiento, se crea un archivo `nodemon.json` en la ra√
 ## Ver tambi√©n
 
 * [npm](npm.md): el gestor que instala nodemon y ejecuta sus scripts.
-* [Express](../web/express.md): el tipo de servidor que suele desarrollarse con nodemon.
+* [Node.js](nodejs.md): el entorno que nodemon observa y reinicia.

@@ -1,6 +1,6 @@
 ---
 titulo: "Persistencia de datos"
-aliases: ["Persistencia de datos", "persistencia", "persistir"]
+aliases: ["persistencia", "persistir"]
 categoria: "fundamentos"
 tags: ["concepto"]
 ---
@@ -21,7 +21,7 @@ Categoría: [Fundamentos](categoria.md)
 
 ## Ejemplo
 
-Un arreglo de usuarios en un programa Node.js existe solo mientras el proceso se ejecuta. Al reiniciar el servidor, el arreglo vuelve a estar vacío. Guardar esos usuarios en una tabla de [MySQL](../motores/mysql.md) hace que sigan disponibles después del reinicio.
+Un arreglo de usuarios en un programa Node.js existe solo mientras el proceso se ejecuta. Al reiniciar el servidor, el arreglo vuelve a estar vacío. Guardar esos usuarios en una tabla de MySQL hace que sigan disponibles después del reinicio.
 
 ## Ver también
 

@@ -1,6 +1,6 @@
 ---
 titulo: "JSON"
-aliases: ["JSON", "JSONB"]
+aliases: ["JSONB"]
 categoria: "formatos"
 tags: ["concepto"]
 ---

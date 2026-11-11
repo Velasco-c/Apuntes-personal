@@ -1,6 +1,6 @@
 ---
 titulo: "Trigger"
-aliases: ["Trigger", "trigger", "triggers", "disparador"]
+aliases: ["triggers", "disparador"]
 categoria: "sql"
 tags: ["concepto"]
 ---

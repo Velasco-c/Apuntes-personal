@@ -1,6 +1,6 @@
 ---
 titulo: "HTTP"
-aliases: ["HTTP", "protocolo HTTP"]
+aliases: ["protocolo HTTP"]
 categoria: "web"
 tags: ["concepto"]
 ---

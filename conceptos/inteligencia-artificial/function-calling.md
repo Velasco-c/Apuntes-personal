@@ -1,6 +1,6 @@
 ---
 titulo: "Function calling"
-aliases: ["Function calling", "function calling", "llamada a funciones", "tool calling"]
+aliases: ["llamada a funciones", "tool calling"]
 categoria: "inteligencia-artificial"
 tags: ["concepto"]
 ---

@@ -404,7 +404,7 @@ Una **vista (`VIEW`)** es una estructura virtual basada en el resultado de una c
 
 Una vista no almacena, por sí misma, una copia independiente de los datos de la consulta. En términos generales, almacena la **definición de la consulta** y permite acceder a su resultado mediante un nombre.
 
-Esto permite presentar [información](../conceptos/fundamentos/dato.md) proveniente de una o varias tablas mediante una estructura reutilizable.
+Esto permite presentar información proveniente de una o varias tablas mediante una estructura reutilizable.
 
 Por ejemplo, una vista puede construirse a partir de:
 

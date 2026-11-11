@@ -1,6 +1,6 @@
 ---
 titulo: "nvm (Node Version Manager)"
-aliases: ["nvm (Node Version Manager)", "nvm", "node version manager"]
+aliases: ["nvm", "node version manager"]
 categoria: "nodejs"
 tags: ["concepto"]
 ---

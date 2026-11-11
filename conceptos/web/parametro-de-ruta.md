@@ -1,6 +1,6 @@
 ---
 titulo: "Parámetro de ruta"
-aliases: ["Parámetro de ruta", "parámetro de ruta", "parámetros de ruta", "params"]
+aliases: ["parámetros de ruta", "params"]
 categoria: "web"
 tags: ["concepto"]
 ---

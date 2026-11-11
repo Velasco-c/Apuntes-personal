@@ -1,6 +1,6 @@
 ---
 titulo: "XML"
-aliases: ["XML"]
+aliases: []
 categoria: "formatos"
 tags: ["concepto"]
 ---

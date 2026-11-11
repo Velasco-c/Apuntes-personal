@@ -308,7 +308,6 @@
       "categoria": "acceso-a-datos",
       "alias": [
         "Controlador de base de datos",
-        "controlador de base de datos",
         "driver",
         "mysql2"
       ]
@@ -320,7 +319,6 @@
       "categoria": "acceso-a-datos",
       "alias": [
         "Inyección SQL",
-        "inyección SQL",
         "inyecciones SQL",
         "SQL injection"
       ]
@@ -332,7 +330,6 @@
       "categoria": "acceso-a-datos",
       "alias": [
         "Pool de conexiones",
-        "pool de conexiones",
         "pools de conexiones",
         "connection pool"
       ]
@@ -344,7 +341,6 @@
       "categoria": "acceso-a-datos",
       "alias": [
         "Prepared statement",
-        "prepared statement",
         "prepared statements",
         "consulta preparada",
         "consultas preparadas",
@@ -358,7 +354,6 @@
       "categoria": "bases-de-datos",
       "alias": [
         "Base de datos relacional",
-        "base de datos relacional",
         "bases de datos relacionales"
       ]
     },
@@ -369,7 +364,6 @@
       "categoria": "bases-de-datos",
       "alias": [
         "Base de datos",
-        "base de datos",
         "bases de datos"
       ]
     },
@@ -380,11 +374,8 @@
       "categoria": "bases-de-datos/estructura",
       "alias": [
         "Índice de base de datos",
-        "índice de base de datos",
         "índice",
-        "índices",
-        "indice",
-        "indices"
+        "índices"
       ]
     },
     {
@@ -395,7 +386,6 @@
       "alias": [
         "Llave foránea (FK)",
         "llave foránea",
-        "llave foranea",
         "clave foránea",
         "FK"
       ]
@@ -430,7 +420,6 @@
       "categoria": "bases-de-datos/estructura",
       "alias": [
         "Tabla",
-        "tabla",
         "tablas"
       ]
     },
@@ -441,7 +430,6 @@
       "categoria": "bases-de-datos/estructura",
       "alias": [
         "Tupla",
-        "tupla",
         "tuplas"
       ]
     },
@@ -452,7 +440,6 @@
       "categoria": "bases-de-datos/estructura",
       "alias": [
         "Vista",
-        "vista",
         "vistas",
         "view"
       ]
@@ -464,7 +451,6 @@
       "categoria": "bases-de-datos/modelado",
       "alias": [
         "Atributo",
-        "atributo",
         "atributos",
         "atributo compuesto",
         "atributo multivaluado"
@@ -477,7 +463,6 @@
       "categoria": "bases-de-datos/modelado",
       "alias": [
         "Cardinalidad",
-        "cardinalidad",
         "cardinalidades"
       ]
     },
@@ -488,7 +473,6 @@
       "categoria": "bases-de-datos/modelado",
       "alias": [
         "Entidad",
-        "entidad",
         "entidades"
       ]
     },
@@ -511,7 +495,6 @@
       "categoria": "bases-de-datos/modelado",
       "alias": [
         "Modelo lógico relacional",
-        "modelo lógico relacional",
         "modelo relacional"
       ]
     },
@@ -522,8 +505,6 @@
       "categoria": "bases-de-datos/modelado",
       "alias": [
         "Normalización",
-        "normalización",
-        "normalizacion",
         "formas normales"
       ]
     },
@@ -534,7 +515,6 @@
       "categoria": "bases-de-datos/modelado",
       "alias": [
         "Relación entre entidades",
-        "relación entre entidades",
         "relaciones entre entidades"
       ]
     },
@@ -557,7 +537,6 @@
       "categoria": "bases-de-datos",
       "alias": [
         "Transacción",
-        "transacción",
         "transacciones",
         "transaction",
         "ACID"
@@ -590,8 +569,7 @@
       "alias": [
         "Dato",
         "datos",
-        "información",
-        "informacion"
+        "información"
       ]
     },
     {
@@ -612,7 +590,6 @@
       "categoria": "fundamentos",
       "alias": [
         "Variable de entorno",
-        "variable de entorno",
         "variables de entorno",
         "environment variable"
       ]
@@ -637,7 +614,6 @@
       "categoria": "ingenieria",
       "alias": [
         "Escalabilidad",
-        "escalabilidad",
         "escalable",
         "escalar"
       ]
@@ -649,7 +625,6 @@
       "categoria": "ingenieria",
       "alias": [
         "Manejo centralizado de errores",
-        "manejo centralizado de errores",
         "errorHandler"
       ]
     },
@@ -660,7 +635,6 @@
       "categoria": "ingenieria",
       "alias": [
         "Patrón de diseño",
-        "patrón de diseño",
         "patrones de diseño",
         "design pattern"
       ]
@@ -672,7 +646,6 @@
       "categoria": "ingenieria",
       "alias": [
         "Sanitización de datos",
-        "sanitización de datos",
         "sanitizar",
         "sanitización"
       ]
@@ -684,7 +657,6 @@
       "categoria": "ingenieria",
       "alias": [
         "Principios SOLID",
-        "principios SOLID",
         "SOLID"
       ]
     },
@@ -695,7 +667,6 @@
       "categoria": "ingenieria",
       "alias": [
         "Testing automatizado",
-        "testing automatizado",
         "pruebas automatizadas",
         "pruebas unitarias"
       ]
@@ -707,7 +678,6 @@
       "categoria": "ingenieria",
       "alias": [
         "Validación de datos",
-        "validación de datos",
         "validar datos",
         "validación de entrada"
       ]
@@ -719,7 +689,6 @@
       "categoria": "inteligencia-artificial",
       "alias": [
         "Alucinación",
-        "alucinación",
         "alucinaciones",
         "alucinar"
       ]
@@ -731,7 +700,6 @@
       "categoria": "inteligencia-artificial",
       "alias": [
         "Base de conocimiento",
-        "base de conocimiento",
         "bases de conocimiento"
       ]
     },
@@ -742,7 +710,6 @@
       "categoria": "inteligencia-artificial",
       "alias": [
         "Function calling",
-        "function calling",
         "llamada a funciones",
         "tool calling"
       ]
@@ -778,7 +745,6 @@
       "categoria": "inteligencia-artificial",
       "alias": [
         "Motor de inferencia",
-        "motor de inferencia",
         "motores de inferencia"
       ]
     },
@@ -789,7 +755,6 @@
       "categoria": "inteligencia-artificial",
       "alias": [
         "Prompt",
-        "prompt",
         "prompts"
       ]
     },
@@ -800,7 +765,6 @@
       "categoria": "inteligencia-artificial",
       "alias": [
         "Red neuronal",
-        "red neuronal",
         "redes neuronales",
         "red neuronal artificial"
       ]
@@ -812,7 +776,6 @@
       "categoria": "inteligencia-artificial",
       "alias": [
         "Sistema experto",
-        "sistema experto",
         "sistemas expertos"
       ]
     },
@@ -891,8 +854,7 @@
       "titulo": "Herencia",
       "categoria": "programacion",
       "alias": [
-        "Herencia",
-        "herencia"
+        "Herencia"
       ]
     },
     {
@@ -901,8 +863,7 @@
       "titulo": "Polimorfismo",
       "categoria": "programacion",
       "alias": [
-        "Polimorfismo",
-        "polimorfismo"
+        "Polimorfismo"
       ]
     },
     {
@@ -912,7 +873,6 @@
       "categoria": "programacion",
       "alias": [
         "Programación orientada a objetos",
-        "programación orientada a objetos",
         "POO",
         "OOP"
       ]
@@ -944,7 +904,6 @@
       "categoria": "sql",
       "alias": [
         "Evento programado",
-        "evento programado",
         "eventos programados",
         "event scheduler"
       ]
@@ -956,7 +915,6 @@
       "categoria": "sql",
       "alias": [
         "Función de ventana",
-        "función de ventana",
         "funciones de ventana",
         "window function"
       ]
@@ -978,7 +936,6 @@
       "categoria": "sql",
       "alias": [
         "Procedimiento almacenado",
-        "procedimiento almacenado",
         "procedimientos almacenados",
         "stored procedure"
       ]
@@ -1000,7 +957,6 @@
       "categoria": "sql",
       "alias": [
         "Trigger",
-        "trigger",
         "triggers",
         "disparador"
       ]
@@ -1023,7 +979,6 @@
       "categoria": "web",
       "alias": [
         "Código de estado HTTP",
-        "código de estado HTTP",
         "códigos de estado",
         "status code"
       ]
@@ -1046,7 +1001,6 @@
       "categoria": "web",
       "alias": [
         "Encabezado HTTP",
-        "encabezado HTTP",
         "encabezados HTTP",
         "headers"
       ]
@@ -1058,7 +1012,6 @@
       "categoria": "web",
       "alias": [
         "Endpoint",
-        "endpoint",
         "endpoints"
       ]
     },
@@ -1100,7 +1053,6 @@
       "categoria": "web",
       "alias": [
         "Middleware",
-        "middleware",
         "middlewares"
       ]
     },
@@ -1111,7 +1063,6 @@
       "categoria": "web",
       "alias": [
         "Modelo cliente-servidor",
-        "modelo cliente-servidor",
         "arquitectura cliente-servidor",
         "client-server"
       ]
@@ -1123,7 +1074,6 @@
       "categoria": "web",
       "alias": [
         "Parámetro de ruta",
-        "parámetro de ruta",
         "parámetros de ruta",
         "params"
       ]
@@ -1135,7 +1085,6 @@
       "categoria": "web",
       "alias": [
         "Router",
-        "router",
         "routers",
         "enrutador"
       ]
@@ -1144,2943 +1093,3152 @@
   "aristas": [
     {
       "origen": "bases-de-datos/clase-02-base-de-datos.md",
+      "destino": "conceptos/bases-de-datos/base-de-datos-relacional.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "bases-de-datos/clase-02-base-de-datos.md",
       "destino": "conceptos/bases-de-datos/base-de-datos.md",
-      "tipo": "menciona",
-      "peso": 7
-    },
-    {
-      "origen": "bases-de-datos/clase-02-base-de-datos.md",
-      "destino": "conceptos/bases-de-datos/sgbd.md",
-      "tipo": "menciona",
-      "peso": 2
-    },
-    {
-      "origen": "bases-de-datos/clase-02-base-de-datos.md",
-      "destino": "conceptos/fundamentos/persistencia.md",
-      "tipo": "menciona",
-      "peso": 2
-    },
-    {
-      "origen": "bases-de-datos/clase-02-base-de-datos.md",
-      "destino": "conceptos/fundamentos/dato.md",
-      "tipo": "menciona",
-      "peso": 18
-    },
-    {
-      "origen": "bases-de-datos/clase-02-base-de-datos.md",
-      "destino": "conceptos/bases-de-datos/modelado/entidad.md",
-      "tipo": "menciona",
-      "peso": 8
-    },
-    {
-      "origen": "bases-de-datos/clase-02-base-de-datos.md",
-      "destino": "conceptos/bases-de-datos/modelado/atributo.md",
-      "tipo": "menciona",
-      "peso": 4
-    },
-    {
-      "origen": "bases-de-datos/clase-02-base-de-datos.md",
-      "destino": "conceptos/bases-de-datos/estructura/tabla.md",
-      "tipo": "menciona",
-      "peso": 8
-    },
-    {
-      "origen": "bases-de-datos/clase-02-base-de-datos.md",
-      "destino": "conceptos/bases-de-datos/estructura/llave-primaria.md",
-      "tipo": "menciona",
-      "peso": 3
+      "tipo": "desarrolla"
     },
     {
       "origen": "bases-de-datos/clase-02-base-de-datos.md",
       "destino": "conceptos/bases-de-datos/estructura/llave-foranea.md",
-      "tipo": "menciona",
-      "peso": 2
+      "tipo": "desarrolla"
     },
     {
       "origen": "bases-de-datos/clase-02-base-de-datos.md",
-      "destino": "conceptos/bases-de-datos/base-de-datos-relacional.md",
-      "tipo": "menciona",
-      "peso": 1
+      "destino": "conceptos/bases-de-datos/estructura/llave-primaria.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "bases-de-datos/clase-02-base-de-datos.md",
+      "destino": "conceptos/bases-de-datos/estructura/llave.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "bases-de-datos/clase-02-base-de-datos.md",
+      "destino": "conceptos/bases-de-datos/estructura/tabla.md",
+      "tipo": "desarrolla"
     },
     {
       "origen": "bases-de-datos/clase-02-base-de-datos.md",
       "destino": "conceptos/bases-de-datos/estructura/tupla.md",
-      "tipo": "menciona",
-      "peso": 2
+      "tipo": "desarrolla"
     },
     {
       "origen": "bases-de-datos/clase-02-base-de-datos.md",
-      "destino": "conceptos/bases-de-datos/estructura/llave.md",
-      "tipo": "menciona",
-      "peso": 1
-    },
-    {
-      "origen": "bases-de-datos/clase-02-base-de-datos.md",
-      "destino": "conceptos/bases-de-datos/modelado/mer.md",
-      "tipo": "menciona",
-      "peso": 1
-    },
-    {
-      "origen": "bases-de-datos/clase-02-base-de-datos.md",
-      "destino": "conceptos/bases-de-datos/modelado/cardinalidad.md",
-      "tipo": "menciona",
-      "peso": 1
-    },
-    {
-      "origen": "bases-de-datos/clase-03-diseno-conceptual-a-fisico.md",
-      "destino": "conceptos/bases-de-datos/modelado/mer.md",
-      "tipo": "menciona",
-      "peso": 2
-    },
-    {
-      "origen": "bases-de-datos/clase-03-diseno-conceptual-a-fisico.md",
-      "destino": "conceptos/bases-de-datos/modelado/entidad.md",
-      "tipo": "menciona",
-      "peso": 7
-    },
-    {
-      "origen": "bases-de-datos/clase-03-diseno-conceptual-a-fisico.md",
       "destino": "conceptos/bases-de-datos/modelado/atributo.md",
-      "tipo": "menciona",
-      "peso": 14
+      "tipo": "desarrolla"
     },
     {
-      "origen": "bases-de-datos/clase-03-diseno-conceptual-a-fisico.md",
+      "origen": "bases-de-datos/clase-02-base-de-datos.md",
       "destino": "conceptos/bases-de-datos/modelado/cardinalidad.md",
-      "tipo": "menciona",
-      "peso": 3
+      "tipo": "desarrolla"
     },
     {
-      "origen": "bases-de-datos/clase-03-diseno-conceptual-a-fisico.md",
-      "destino": "conceptos/bases-de-datos/estructura/tabla.md",
-      "tipo": "menciona",
-      "peso": 8
+      "origen": "bases-de-datos/clase-02-base-de-datos.md",
+      "destino": "conceptos/bases-de-datos/modelado/entidad.md",
+      "tipo": "desarrolla"
     },
     {
-      "origen": "bases-de-datos/clase-03-diseno-conceptual-a-fisico.md",
+      "origen": "bases-de-datos/clase-02-base-de-datos.md",
+      "destino": "conceptos/bases-de-datos/modelado/mer.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "bases-de-datos/clase-02-base-de-datos.md",
+      "destino": "conceptos/bases-de-datos/modelado/relacion.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "bases-de-datos/clase-02-base-de-datos.md",
       "destino": "conceptos/bases-de-datos/sgbd.md",
-      "tipo": "menciona",
-      "peso": 4
+      "tipo": "desarrolla"
     },
     {
-      "origen": "bases-de-datos/clase-03-diseno-conceptual-a-fisico.md",
+      "origen": "bases-de-datos/clase-02-base-de-datos.md",
       "destino": "conceptos/fundamentos/dato.md",
-      "tipo": "menciona",
-      "peso": 5
+      "tipo": "desarrolla"
     },
     {
-      "origen": "bases-de-datos/clase-03-diseno-conceptual-a-fisico.md",
-      "destino": "conceptos/bases-de-datos/estructura/llave-primaria.md",
-      "tipo": "menciona",
-      "peso": 6
-    },
-    {
-      "origen": "bases-de-datos/clase-03-diseno-conceptual-a-fisico.md",
-      "destino": "conceptos/bases-de-datos/estructura/llave-foranea.md",
-      "tipo": "menciona",
-      "peso": 4
-    },
-    {
-      "origen": "bases-de-datos/clase-03-diseno-conceptual-a-fisico.md",
-      "destino": "conceptos/bases-de-datos/modelado/normalizacion.md",
-      "tipo": "menciona",
-      "peso": 5
-    },
-    {
-      "origen": "bases-de-datos/clase-03-diseno-conceptual-a-fisico.md",
-      "destino": "conceptos/ingenieria/escalabilidad.md",
-      "tipo": "menciona",
-      "peso": 1
-    },
-    {
-      "origen": "bases-de-datos/clase-03-diseno-conceptual-a-fisico.md",
+      "origen": "bases-de-datos/clase-02-base-de-datos.md",
       "destino": "conceptos/fundamentos/persistencia.md",
-      "tipo": "menciona",
-      "peso": 1
-    },
-    {
-      "origen": "bases-de-datos/clase-03-diseno-conceptual-a-fisico.md",
-      "destino": "conceptos/bases-de-datos/modelado/modelo-logico-relacional.md",
-      "tipo": "menciona",
-      "peso": 1
+      "tipo": "desarrolla"
     },
     {
       "origen": "bases-de-datos/clase-03-diseno-conceptual-a-fisico.md",
       "destino": "conceptos/bases-de-datos/estructura/indice-bd.md",
-      "tipo": "menciona",
-      "peso": 1
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "bases-de-datos/clase-03-diseno-conceptual-a-fisico.md",
+      "destino": "conceptos/bases-de-datos/estructura/llave-foranea.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "bases-de-datos/clase-03-diseno-conceptual-a-fisico.md",
+      "destino": "conceptos/bases-de-datos/estructura/llave-primaria.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "bases-de-datos/clase-03-diseno-conceptual-a-fisico.md",
+      "destino": "conceptos/bases-de-datos/estructura/tabla.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "bases-de-datos/clase-03-diseno-conceptual-a-fisico.md",
+      "destino": "conceptos/bases-de-datos/modelado/atributo.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "bases-de-datos/clase-03-diseno-conceptual-a-fisico.md",
+      "destino": "conceptos/bases-de-datos/modelado/cardinalidad.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "bases-de-datos/clase-03-diseno-conceptual-a-fisico.md",
+      "destino": "conceptos/bases-de-datos/modelado/entidad.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "bases-de-datos/clase-03-diseno-conceptual-a-fisico.md",
+      "destino": "conceptos/bases-de-datos/modelado/mer.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "bases-de-datos/clase-03-diseno-conceptual-a-fisico.md",
+      "destino": "conceptos/bases-de-datos/modelado/modelo-logico-relacional.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "bases-de-datos/clase-03-diseno-conceptual-a-fisico.md",
+      "destino": "conceptos/bases-de-datos/modelado/normalizacion.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "bases-de-datos/clase-03-diseno-conceptual-a-fisico.md",
+      "destino": "conceptos/bases-de-datos/sgbd.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "bases-de-datos/clase-03-diseno-conceptual-a-fisico.md",
+      "destino": "conceptos/fundamentos/persistencia.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "bases-de-datos/clase-03-diseno-conceptual-a-fisico.md",
+      "destino": "conceptos/ingenieria/escalabilidad.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "bases-de-datos/clase-04-normalizacion.md",
+      "destino": "conceptos/bases-de-datos/base-de-datos-relacional.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "bases-de-datos/clase-04-normalizacion.md",
+      "destino": "conceptos/bases-de-datos/estructura/llave-primaria.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "bases-de-datos/clase-04-normalizacion.md",
+      "destino": "conceptos/bases-de-datos/estructura/tabla.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "bases-de-datos/clase-04-normalizacion.md",
+      "destino": "conceptos/bases-de-datos/modelado/atributo.md",
+      "tipo": "desarrolla"
     },
     {
       "origen": "bases-de-datos/clase-04-normalizacion.md",
       "destino": "conceptos/bases-de-datos/modelado/normalizacion.md",
-      "tipo": "menciona",
-      "peso": 3
-    },
-    {
-      "origen": "bases-de-datos/clase-04-normalizacion.md",
-      "destino": "conceptos/bases-de-datos/base-de-datos.md",
-      "tipo": "menciona",
-      "peso": 1
-    },
-    {
-      "origen": "bases-de-datos/clase-04-normalizacion.md",
-      "destino": "conceptos/fundamentos/dato.md",
-      "tipo": "menciona",
-      "peso": 4
-    },
-    {
-      "origen": "bases-de-datos/clase-04-normalizacion.md",
-      "destino": "conceptos/bases-de-datos/base-de-datos-relacional.md",
-      "tipo": "menciona",
-      "peso": 1
-    },
-    {
-      "origen": "bases-de-datos/clase-04-normalizacion.md",
-      "destino": "conceptos/bases-de-datos/estructura/tabla.md",
-      "tipo": "menciona",
-      "peso": 4
-    },
-    {
-      "origen": "bases-de-datos/clase-04-normalizacion.md",
-      "destino": "conceptos/bases-de-datos/estructura/llave-primaria.md",
-      "tipo": "menciona",
-      "peso": 5
-    },
-    {
-      "origen": "bases-de-datos/clase-04-normalizacion.md",
-      "destino": "conceptos/bases-de-datos/modelado/atributo.md",
-      "tipo": "menciona",
-      "peso": 6
+      "tipo": "desarrolla"
     },
     {
       "origen": "bases-de-datos/clase-05-esquemas-de-diseno.md",
       "destino": "conceptos/bases-de-datos/base-de-datos-relacional.md",
-      "tipo": "menciona",
-      "peso": 2
+      "tipo": "desarrolla"
     },
     {
       "origen": "bases-de-datos/clase-05-esquemas-de-diseno.md",
       "destino": "conceptos/bases-de-datos/base-de-datos.md",
-      "tipo": "menciona",
-      "peso": 6
-    },
-    {
-      "origen": "bases-de-datos/clase-05-esquemas-de-diseno.md",
-      "destino": "conceptos/fundamentos/dato.md",
-      "tipo": "menciona",
-      "peso": 6
-    },
-    {
-      "origen": "bases-de-datos/clase-05-esquemas-de-diseno.md",
-      "destino": "conceptos/bases-de-datos/estructura/tabla.md",
-      "tipo": "menciona",
-      "peso": 3
-    },
-    {
-      "origen": "bases-de-datos/clase-05-esquemas-de-diseno.md",
-      "destino": "conceptos/sql/sql.md",
-      "tipo": "menciona",
-      "peso": 1
-    },
-    {
-      "origen": "bases-de-datos/clase-05-esquemas-de-diseno.md",
-      "destino": "conceptos/bases-de-datos/modelado/mer.md",
-      "tipo": "menciona",
-      "peso": 4
-    },
-    {
-      "origen": "bases-de-datos/clase-05-esquemas-de-diseno.md",
-      "destino": "conceptos/bases-de-datos/modelado/modelo-logico-relacional.md",
-      "tipo": "menciona",
-      "peso": 3
-    },
-    {
-      "origen": "bases-de-datos/clase-05-esquemas-de-diseno.md",
-      "destino": "conceptos/bases-de-datos/modelado/entidad.md",
-      "tipo": "menciona",
-      "peso": 3
-    },
-    {
-      "origen": "bases-de-datos/clase-05-esquemas-de-diseno.md",
-      "destino": "conceptos/bases-de-datos/modelado/atributo.md",
-      "tipo": "menciona",
-      "peso": 2
-    },
-    {
-      "origen": "bases-de-datos/clase-05-esquemas-de-diseno.md",
-      "destino": "conceptos/bases-de-datos/estructura/llave-primaria.md",
-      "tipo": "menciona",
-      "peso": 1
+      "tipo": "desarrolla"
     },
     {
       "origen": "bases-de-datos/clase-05-esquemas-de-diseno.md",
       "destino": "conceptos/bases-de-datos/estructura/llave-foranea.md",
-      "tipo": "menciona",
-      "peso": 1
+      "tipo": "desarrolla"
     },
     {
       "origen": "bases-de-datos/clase-05-esquemas-de-diseno.md",
-      "destino": "conceptos/bases-de-datos/sgbd.md",
-      "tipo": "menciona",
-      "peso": 1
+      "destino": "conceptos/bases-de-datos/estructura/llave-primaria.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "bases-de-datos/clase-05-esquemas-de-diseno.md",
+      "destino": "conceptos/bases-de-datos/estructura/tabla.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "bases-de-datos/clase-05-esquemas-de-diseno.md",
+      "destino": "conceptos/bases-de-datos/modelado/atributo.md",
+      "tipo": "desarrolla"
     },
     {
       "origen": "bases-de-datos/clase-05-esquemas-de-diseno.md",
       "destino": "conceptos/bases-de-datos/modelado/cardinalidad.md",
-      "tipo": "menciona",
-      "peso": 4
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "bases-de-datos/clase-05-esquemas-de-diseno.md",
+      "destino": "conceptos/bases-de-datos/modelado/entidad.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "bases-de-datos/clase-05-esquemas-de-diseno.md",
+      "destino": "conceptos/bases-de-datos/modelado/mer.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "bases-de-datos/clase-05-esquemas-de-diseno.md",
+      "destino": "conceptos/bases-de-datos/modelado/normalizacion.md",
+      "tipo": "desarrolla"
     },
     {
       "origen": "bases-de-datos/clase-05-esquemas-de-diseno.md",
       "destino": "conceptos/bases-de-datos/modelado/relacion.md",
-      "tipo": "menciona",
-      "peso": 1
+      "tipo": "desarrolla"
     },
     {
-      "origen": "bases-de-datos/clase-06-fundamentos-de-diseno.md",
-      "destino": "conceptos/bases-de-datos/base-de-datos.md",
-      "tipo": "menciona",
-      "peso": 3
+      "origen": "bases-de-datos/clase-05-esquemas-de-diseno.md",
+      "destino": "conceptos/bases-de-datos/sgbd.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "bases-de-datos/clase-05-esquemas-de-diseno.md",
+      "destino": "conceptos/fundamentos/dato.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "bases-de-datos/clase-05-esquemas-de-diseno.md",
+      "destino": "conceptos/sql/sql.md",
+      "tipo": "desarrolla"
     },
     {
       "origen": "bases-de-datos/clase-06-fundamentos-de-diseno.md",
       "destino": "conceptos/bases-de-datos/base-de-datos-relacional.md",
-      "tipo": "menciona",
-      "peso": 2
+      "tipo": "desarrolla"
     },
     {
       "origen": "bases-de-datos/clase-06-fundamentos-de-diseno.md",
-      "destino": "conceptos/bases-de-datos/modelado/entidad.md",
-      "tipo": "menciona",
-      "peso": 1
+      "destino": "conceptos/bases-de-datos/estructura/indice-bd.md",
+      "tipo": "desarrolla"
     },
     {
       "origen": "bases-de-datos/clase-06-fundamentos-de-diseno.md",
-      "destino": "conceptos/bases-de-datos/modelado/atributo.md",
-      "tipo": "menciona",
-      "peso": 1
+      "destino": "conceptos/bases-de-datos/estructura/llave-foranea.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "bases-de-datos/clase-06-fundamentos-de-diseno.md",
+      "destino": "conceptos/bases-de-datos/estructura/llave-primaria.md",
+      "tipo": "desarrolla"
     },
     {
       "origen": "bases-de-datos/clase-06-fundamentos-de-diseno.md",
       "destino": "conceptos/bases-de-datos/estructura/tabla.md",
-      "tipo": "menciona",
-      "peso": 4
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "bases-de-datos/clase-06-fundamentos-de-diseno.md",
+      "destino": "conceptos/bases-de-datos/modelado/atributo.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "bases-de-datos/clase-06-fundamentos-de-diseno.md",
+      "destino": "conceptos/bases-de-datos/modelado/entidad.md",
+      "tipo": "desarrolla"
     },
     {
       "origen": "bases-de-datos/clase-06-fundamentos-de-diseno.md",
       "destino": "conceptos/bases-de-datos/modelado/normalizacion.md",
-      "tipo": "menciona",
-      "peso": 1
-    },
-    {
-      "origen": "bases-de-datos/clase-06-fundamentos-de-diseno.md",
-      "destino": "conceptos/fundamentos/dato.md",
-      "tipo": "menciona",
-      "peso": 7
+      "tipo": "desarrolla"
     },
     {
       "origen": "bases-de-datos/clase-06-fundamentos-de-diseno.md",
       "destino": "conceptos/bases-de-datos/sgbd.md",
-      "tipo": "menciona",
-      "peso": 2
+      "tipo": "desarrolla"
     },
     {
       "origen": "bases-de-datos/clase-06-fundamentos-de-diseno.md",
-      "destino": "conceptos/bases-de-datos/estructura/indice-bd.md",
-      "tipo": "menciona",
-      "peso": 1
+      "destino": "conceptos/motores/mysql.md",
+      "tipo": "desarrolla"
     },
     {
       "origen": "bases-de-datos/clase-06-fundamentos-de-diseno.md",
-      "destino": "conceptos/bases-de-datos/estructura/llave-primaria.md",
-      "tipo": "menciona",
-      "peso": 1
-    },
-    {
-      "origen": "bases-de-datos/clase-06-fundamentos-de-diseno.md",
-      "destino": "conceptos/bases-de-datos/estructura/llave-foranea.md",
-      "tipo": "menciona",
-      "peso": 1
-    },
-    {
-      "origen": "bases-de-datos/clase-06-fundamentos-de-diseno.md",
-      "destino": "conceptos/sql/trigger.md",
-      "tipo": "menciona",
-      "peso": 1
-    },
-    {
-      "origen": "bases-de-datos/clase-06-fundamentos-de-diseno.md",
-      "destino": "conceptos/sql/sql.md",
-      "tipo": "menciona",
-      "peso": 7
+      "destino": "conceptos/motores/postgresql.md",
+      "tipo": "desarrolla"
     },
     {
       "origen": "bases-de-datos/clase-06-fundamentos-de-diseno.md",
       "destino": "conceptos/sql/join.md",
-      "tipo": "menciona",
-      "peso": 1
+      "tipo": "desarrolla"
     },
     {
       "origen": "bases-de-datos/clase-06-fundamentos-de-diseno.md",
-      "destino": "conceptos/motores/mysql.md",
-      "tipo": "menciona",
-      "peso": 1
+      "destino": "conceptos/sql/sql.md",
+      "tipo": "desarrolla"
     },
     {
       "origen": "bases-de-datos/clase-06-fundamentos-de-diseno.md",
-      "destino": "conceptos/motores/postgresql.md",
-      "tipo": "menciona",
-      "peso": 2
-    },
-    {
-      "origen": "bases-de-datos/clase-06-fundamentos-de-diseno.md",
-      "destino": "conceptos/bases-de-datos/estructura/llave.md",
-      "tipo": "menciona",
-      "peso": 1
-    },
-    {
-      "origen": "mysql/01-historia-y-caracteristicas.md",
-      "destino": "conceptos/motores/mysql.md",
-      "tipo": "menciona",
-      "peso": 81
-    },
-    {
-      "origen": "mysql/01-historia-y-caracteristicas.md",
-      "destino": "conceptos/bases-de-datos/sgbd.md",
-      "tipo": "menciona",
-      "peso": 2
-    },
-    {
-      "origen": "mysql/01-historia-y-caracteristicas.md",
-      "destino": "conceptos/bases-de-datos/base-de-datos.md",
-      "tipo": "menciona",
-      "peso": 34
-    },
-    {
-      "origen": "mysql/01-historia-y-caracteristicas.md",
-      "destino": "conceptos/bases-de-datos/transaccion.md",
-      "tipo": "menciona",
-      "peso": 19
-    },
-    {
-      "origen": "mysql/01-historia-y-caracteristicas.md",
-      "destino": "conceptos/sql/procedimiento-almacenado.md",
-      "tipo": "menciona",
-      "peso": 9
-    },
-    {
-      "origen": "mysql/01-historia-y-caracteristicas.md",
-      "destino": "conceptos/bases-de-datos/estructura/vista.md",
-      "tipo": "menciona",
-      "peso": 12
-    },
-    {
-      "origen": "mysql/01-historia-y-caracteristicas.md",
       "destino": "conceptos/sql/trigger.md",
-      "tipo": "menciona",
-      "peso": 11
+      "tipo": "desarrolla"
     },
     {
-      "origen": "mysql/01-historia-y-caracteristicas.md",
-      "destino": "conceptos/fundamentos/dato.md",
-      "tipo": "menciona",
-      "peso": 32
-    },
-    {
-      "origen": "mysql/01-historia-y-caracteristicas.md",
-      "destino": "conceptos/web/api.md",
-      "tipo": "menciona",
-      "peso": 1
-    },
-    {
-      "origen": "mysql/01-historia-y-caracteristicas.md",
-      "destino": "conceptos/bases-de-datos/estructura/indice-bd.md",
-      "tipo": "menciona",
-      "peso": 1
-    },
-    {
-      "origen": "mysql/01-historia-y-caracteristicas.md",
-      "destino": "conceptos/sql/sql.md",
-      "tipo": "menciona",
-      "peso": 19
-    },
-    {
-      "origen": "mysql/01-historia-y-caracteristicas.md",
-      "destino": "conceptos/bases-de-datos/estructura/tabla.md",
-      "tipo": "menciona",
-      "peso": 12
-    },
-    {
-      "origen": "mysql/01-historia-y-caracteristicas.md",
-      "destino": "conceptos/sql/evento-programado.md",
-      "tipo": "menciona",
-      "peso": 3
-    },
-    {
-      "origen": "mysql/01-historia-y-caracteristicas.md",
-      "destino": "conceptos/bases-de-datos/modelado/modelo-logico-relacional.md",
-      "tipo": "menciona",
-      "peso": 4
-    },
-    {
-      "origen": "mysql/01-historia-y-caracteristicas.md",
-      "destino": "conceptos/bases-de-datos/modelado/entidad.md",
-      "tipo": "menciona",
-      "peso": 1
-    },
-    {
-      "origen": "mysql/01-historia-y-caracteristicas.md",
-      "destino": "conceptos/web/modelo-cliente-servidor.md",
-      "tipo": "menciona",
-      "peso": 2
-    },
-    {
-      "origen": "mysql/01-historia-y-caracteristicas.md",
-      "destino": "conceptos/bases-de-datos/base-de-datos-relacional.md",
-      "tipo": "menciona",
-      "peso": 3
-    },
-    {
-      "origen": "mysql/01-historia-y-caracteristicas.md",
-      "destino": "conceptos/motores/postgresql.md",
-      "tipo": "menciona",
-      "peso": 1
-    },
-    {
-      "origen": "mysql/02-fundamentos-de-sql.md",
-      "destino": "conceptos/sql/sql.md",
-      "tipo": "menciona",
-      "peso": 32
-    },
-    {
-      "origen": "mysql/02-fundamentos-de-sql.md",
-      "destino": "conceptos/fundamentos/dato.md",
-      "tipo": "menciona",
-      "peso": 48
-    },
-    {
-      "origen": "mysql/02-fundamentos-de-sql.md",
-      "destino": "conceptos/bases-de-datos/base-de-datos.md",
-      "tipo": "menciona",
-      "peso": 22
-    },
-    {
-      "origen": "mysql/02-fundamentos-de-sql.md",
-      "destino": "conceptos/bases-de-datos/base-de-datos-relacional.md",
-      "tipo": "menciona",
-      "peso": 6
-    },
-    {
-      "origen": "mysql/02-fundamentos-de-sql.md",
-      "destino": "conceptos/bases-de-datos/transaccion.md",
-      "tipo": "menciona",
-      "peso": 16
-    },
-    {
-      "origen": "mysql/02-fundamentos-de-sql.md",
-      "destino": "conceptos/sql/crud.md",
-      "tipo": "menciona",
-      "peso": 1
-    },
-    {
-      "origen": "mysql/02-fundamentos-de-sql.md",
-      "destino": "conceptos/bases-de-datos/estructura/tabla.md",
-      "tipo": "menciona",
-      "peso": 31
-    },
-    {
-      "origen": "mysql/02-fundamentos-de-sql.md",
-      "destino": "conceptos/bases-de-datos/sgbd.md",
-      "tipo": "menciona",
-      "peso": 2
-    },
-    {
-      "origen": "mysql/02-fundamentos-de-sql.md",
-      "destino": "conceptos/formatos/json.md",
-      "tipo": "menciona",
-      "peso": 4
-    },
-    {
-      "origen": "mysql/02-fundamentos-de-sql.md",
-      "destino": "conceptos/bases-de-datos/modelado/modelo-logico-relacional.md",
-      "tipo": "menciona",
-      "peso": 1
-    },
-    {
-      "origen": "mysql/02-fundamentos-de-sql.md",
-      "destino": "conceptos/bases-de-datos/estructura/vista.md",
-      "tipo": "menciona",
-      "peso": 5
-    },
-    {
-      "origen": "mysql/02-fundamentos-de-sql.md",
-      "destino": "conceptos/bases-de-datos/estructura/indice-bd.md",
-      "tipo": "menciona",
-      "peso": 4
-    },
-    {
-      "origen": "mysql/02-fundamentos-de-sql.md",
-      "destino": "conceptos/sql/trigger.md",
-      "tipo": "menciona",
-      "peso": 4
-    },
-    {
-      "origen": "mysql/02-fundamentos-de-sql.md",
-      "destino": "conceptos/motores/mysql.md",
-      "tipo": "menciona",
-      "peso": 5
-    },
-    {
-      "origen": "mysql/02-fundamentos-de-sql.md",
-      "destino": "conceptos/bases-de-datos/estructura/llave-primaria.md",
-      "tipo": "menciona",
-      "peso": 2
-    },
-    {
-      "origen": "mysql/03-consultas-basicas.md",
-      "destino": "conceptos/sql/sql.md",
-      "tipo": "menciona",
-      "peso": 6
-    },
-    {
-      "origen": "mysql/03-consultas-basicas.md",
-      "destino": "conceptos/fundamentos/dato.md",
-      "tipo": "menciona",
-      "peso": 38
-    },
-    {
-      "origen": "mysql/03-consultas-basicas.md",
-      "destino": "conceptos/motores/mysql.md",
-      "tipo": "menciona",
-      "peso": 8
-    },
-    {
-      "origen": "mysql/03-consultas-basicas.md",
-      "destino": "conceptos/bases-de-datos/estructura/tabla.md",
-      "tipo": "menciona",
-      "peso": 84
-    },
-    {
-      "origen": "mysql/03-consultas-basicas.md",
-      "destino": "conceptos/bases-de-datos/base-de-datos.md",
-      "tipo": "menciona",
-      "peso": 8
-    },
-    {
-      "origen": "mysql/03-consultas-basicas.md",
-      "destino": "conceptos/bases-de-datos/estructura/llave.md",
-      "tipo": "menciona",
-      "peso": 3
-    },
-    {
-      "origen": "mysql/03-consultas-basicas.md",
-      "destino": "conceptos/bases-de-datos/estructura/indice-bd.md",
-      "tipo": "menciona",
-      "peso": 2
-    },
-    {
-      "origen": "mysql/03-consultas-basicas.md",
-      "destino": "conceptos/bases-de-datos/estructura/vista.md",
-      "tipo": "menciona",
-      "peso": 4
-    },
-    {
-      "origen": "mysql/03-consultas-basicas.md",
-      "destino": "conceptos/bases-de-datos/estructura/llave-foranea.md",
-      "tipo": "menciona",
-      "peso": 3
-    },
-    {
-      "origen": "mysql/04-alias-funciones-join-y-subconsultas.md",
-      "destino": "conceptos/sql/sql.md",
-      "tipo": "menciona",
-      "peso": 12
-    },
-    {
-      "origen": "mysql/04-alias-funciones-join-y-subconsultas.md",
-      "destino": "conceptos/sql/join.md",
-      "tipo": "menciona",
-      "peso": 11
-    },
-    {
-      "origen": "mysql/04-alias-funciones-join-y-subconsultas.md",
-      "destino": "conceptos/bases-de-datos/base-de-datos.md",
-      "tipo": "menciona",
-      "peso": 24
-    },
-    {
-      "origen": "mysql/04-alias-funciones-join-y-subconsultas.md",
-      "destino": "conceptos/bases-de-datos/estructura/tabla.md",
-      "tipo": "menciona",
-      "peso": 83
-    },
-    {
-      "origen": "mysql/04-alias-funciones-join-y-subconsultas.md",
-      "destino": "conceptos/motores/mysql.md",
-      "tipo": "menciona",
-      "peso": 15
-    },
-    {
-      "origen": "mysql/04-alias-funciones-join-y-subconsultas.md",
-      "destino": "conceptos/fundamentos/dato.md",
-      "tipo": "menciona",
-      "peso": 22
-    },
-    {
-      "origen": "mysql/04-alias-funciones-join-y-subconsultas.md",
-      "destino": "conceptos/bases-de-datos/estructura/indice-bd.md",
-      "tipo": "menciona",
-      "peso": 1
-    },
-    {
-      "origen": "mysql/04-alias-funciones-join-y-subconsultas.md",
-      "destino": "conceptos/bases-de-datos/estructura/vista.md",
-      "tipo": "menciona",
-      "peso": 1
-    },
-    {
-      "origen": "mysql/04-alias-funciones-join-y-subconsultas.md",
-      "destino": "conceptos/bases-de-datos/estructura/llave-primaria.md",
-      "tipo": "menciona",
-      "peso": 2
-    },
-    {
-      "origen": "mysql/04-alias-funciones-join-y-subconsultas.md",
-      "destino": "conceptos/bases-de-datos/estructura/llave-foranea.md",
-      "tipo": "menciona",
-      "peso": 1
-    },
-    {
-      "origen": "mysql/05-indices-vistas-y-restricciones.md",
-      "destino": "conceptos/bases-de-datos/base-de-datos.md",
-      "tipo": "menciona",
-      "peso": 20
-    },
-    {
-      "origen": "mysql/05-indices-vistas-y-restricciones.md",
-      "destino": "conceptos/bases-de-datos/estructura/indice-bd.md",
-      "tipo": "menciona",
-      "peso": 83
-    },
-    {
-      "origen": "mysql/05-indices-vistas-y-restricciones.md",
-      "destino": "conceptos/bases-de-datos/estructura/vista.md",
-      "tipo": "menciona",
-      "peso": 30
-    },
-    {
-      "origen": "mysql/05-indices-vistas-y-restricciones.md",
-      "destino": "conceptos/fundamentos/dato.md",
-      "tipo": "menciona",
-      "peso": 42
-    },
-    {
-      "origen": "mysql/05-indices-vistas-y-restricciones.md",
-      "destino": "conceptos/bases-de-datos/estructura/tabla.md",
-      "tipo": "menciona",
-      "peso": 67
-    },
-    {
-      "origen": "mysql/05-indices-vistas-y-restricciones.md",
-      "destino": "conceptos/motores/mysql.md",
-      "tipo": "menciona",
-      "peso": 8
-    },
-    {
-      "origen": "mysql/05-indices-vistas-y-restricciones.md",
-      "destino": "conceptos/sql/sql.md",
-      "tipo": "menciona",
-      "peso": 8
-    },
-    {
-      "origen": "mysql/05-indices-vistas-y-restricciones.md",
-      "destino": "conceptos/bases-de-datos/modelado/normalizacion.md",
-      "tipo": "menciona",
-      "peso": 4
-    },
-    {
-      "origen": "mysql/05-indices-vistas-y-restricciones.md",
-      "destino": "conceptos/bases-de-datos/base-de-datos-relacional.md",
-      "tipo": "menciona",
-      "peso": 1
-    },
-    {
-      "origen": "mysql/05-indices-vistas-y-restricciones.md",
-      "destino": "conceptos/bases-de-datos/modelado/modelo-logico-relacional.md",
-      "tipo": "menciona",
-      "peso": 1
-    },
-    {
-      "origen": "mysql/05-indices-vistas-y-restricciones.md",
-      "destino": "conceptos/bases-de-datos/estructura/llave-primaria.md",
-      "tipo": "menciona",
-      "peso": 5
-    },
-    {
-      "origen": "mysql/05-indices-vistas-y-restricciones.md",
-      "destino": "conceptos/bases-de-datos/estructura/llave-foranea.md",
-      "tipo": "menciona",
-      "peso": 5
-    },
-    {
-      "origen": "mysql/06-modelo-er-y-consultas-avanzadas.md",
-      "destino": "conceptos/bases-de-datos/modelado/mer.md",
-      "tipo": "menciona",
-      "peso": 16
-    },
-    {
-      "origen": "mysql/06-modelo-er-y-consultas-avanzadas.md",
-      "destino": "conceptos/motores/mysql.md",
-      "tipo": "menciona",
-      "peso": 7
-    },
-    {
-      "origen": "mysql/06-modelo-er-y-consultas-avanzadas.md",
-      "destino": "conceptos/bases-de-datos/base-de-datos.md",
-      "tipo": "menciona",
-      "peso": 19
-    },
-    {
-      "origen": "mysql/06-modelo-er-y-consultas-avanzadas.md",
-      "destino": "conceptos/bases-de-datos/modelado/modelo-logico-relacional.md",
-      "tipo": "menciona",
-      "peso": 10
-    },
-    {
-      "origen": "mysql/06-modelo-er-y-consultas-avanzadas.md",
-      "destino": "conceptos/fundamentos/dato.md",
-      "tipo": "menciona",
-      "peso": 6
-    },
-    {
-      "origen": "mysql/06-modelo-er-y-consultas-avanzadas.md",
-      "destino": "conceptos/bases-de-datos/estructura/tabla.md",
-      "tipo": "menciona",
-      "peso": 25
-    },
-    {
-      "origen": "mysql/06-modelo-er-y-consultas-avanzadas.md",
-      "destino": "conceptos/bases-de-datos/modelado/entidad.md",
-      "tipo": "menciona",
-      "peso": 25
-    },
-    {
-      "origen": "mysql/06-modelo-er-y-consultas-avanzadas.md",
-      "destino": "conceptos/bases-de-datos/modelado/atributo.md",
-      "tipo": "menciona",
-      "peso": 10
-    },
-    {
-      "origen": "mysql/06-modelo-er-y-consultas-avanzadas.md",
-      "destino": "conceptos/bases-de-datos/estructura/llave-primaria.md",
-      "tipo": "menciona",
-      "peso": 1
-    },
-    {
-      "origen": "mysql/06-modelo-er-y-consultas-avanzadas.md",
-      "destino": "conceptos/bases-de-datos/modelado/relacion.md",
-      "tipo": "menciona",
-      "peso": 1
-    },
-    {
-      "origen": "mysql/06-modelo-er-y-consultas-avanzadas.md",
-      "destino": "conceptos/bases-de-datos/estructura/llave-foranea.md",
-      "tipo": "menciona",
-      "peso": 1
-    },
-    {
-      "origen": "mysql/06-modelo-er-y-consultas-avanzadas.md",
-      "destino": "conceptos/bases-de-datos/modelado/cardinalidad.md",
-      "tipo": "menciona",
-      "peso": 10
-    },
-    {
-      "origen": "mysql/06-modelo-er-y-consultas-avanzadas.md",
-      "destino": "conceptos/sql/procedimiento-almacenado.md",
-      "tipo": "menciona",
-      "peso": 20
-    },
-    {
-      "origen": "mysql/06-modelo-er-y-consultas-avanzadas.md",
-      "destino": "conceptos/sql/sql.md",
-      "tipo": "menciona",
-      "peso": 6
-    },
-    {
-      "origen": "mysql/07-procedimientos-almacenados-y-errores.md",
-      "destino": "conceptos/sql/procedimiento-almacenado.md",
-      "tipo": "menciona",
-      "peso": 5
-    },
-    {
-      "origen": "mysql/07-procedimientos-almacenados-y-errores.md",
-      "destino": "conceptos/motores/mysql.md",
-      "tipo": "menciona",
-      "peso": 6
-    },
-    {
-      "origen": "mysql/07-procedimientos-almacenados-y-errores.md",
-      "destino": "conceptos/sql/sql.md",
-      "tipo": "menciona",
-      "peso": 6
-    },
-    {
-      "origen": "mysql/07-procedimientos-almacenados-y-errores.md",
-      "destino": "conceptos/bases-de-datos/estructura/tabla.md",
-      "tipo": "menciona",
-      "peso": 8
-    },
-    {
-      "origen": "mysql/07-procedimientos-almacenados-y-errores.md",
-      "destino": "conceptos/bases-de-datos/base-de-datos.md",
-      "tipo": "menciona",
-      "peso": 3
-    },
-    {
-      "origen": "mysql/07-procedimientos-almacenados-y-errores.md",
-      "destino": "conceptos/fundamentos/dato.md",
-      "tipo": "menciona",
-      "peso": 4
-    },
-    {
-      "origen": "mysql/07-procedimientos-almacenados-y-errores.md",
-      "destino": "conceptos/bases-de-datos/transaccion.md",
-      "tipo": "menciona",
-      "peso": 10
-    },
-    {
-      "origen": "mysql/08-funciones-seguridad-y-permisos.md",
-      "destino": "conceptos/motores/mysql.md",
-      "tipo": "menciona",
-      "peso": 16
-    },
-    {
-      "origen": "mysql/08-funciones-seguridad-y-permisos.md",
-      "destino": "conceptos/sql/sql.md",
-      "tipo": "menciona",
-      "peso": 13
-    },
-    {
-      "origen": "mysql/08-funciones-seguridad-y-permisos.md",
-      "destino": "conceptos/sql/procedimiento-almacenado.md",
-      "tipo": "menciona",
-      "peso": 2
-    },
-    {
-      "origen": "mysql/08-funciones-seguridad-y-permisos.md",
-      "destino": "conceptos/fundamentos/dato.md",
-      "tipo": "menciona",
-      "peso": 14
-    },
-    {
-      "origen": "mysql/08-funciones-seguridad-y-permisos.md",
-      "destino": "conceptos/bases-de-datos/base-de-datos.md",
-      "tipo": "menciona",
-      "peso": 11
-    },
-    {
-      "origen": "mysql/08-funciones-seguridad-y-permisos.md",
-      "destino": "conceptos/acceso-a-datos/inyeccion-sql.md",
-      "tipo": "menciona",
-      "peso": 2
-    },
-    {
-      "origen": "mysql/08-funciones-seguridad-y-permisos.md",
-      "destino": "conceptos/bases-de-datos/estructura/tabla.md",
-      "tipo": "menciona",
-      "peso": 9
-    },
-    {
-      "origen": "mysql/08-funciones-seguridad-y-permisos.md",
-      "destino": "conceptos/acceso-a-datos/prepared-statement.md",
-      "tipo": "menciona",
-      "peso": 1
-    },
-    {
-      "origen": "mysql/08-funciones-seguridad-y-permisos.md",
-      "destino": "conceptos/bases-de-datos/transaccion.md",
-      "tipo": "menciona",
-      "peso": 3
-    },
-    {
-      "origen": "mysql/09-optimizacion-transacciones-y-particionamiento.md",
-      "destino": "conceptos/bases-de-datos/transaccion.md",
-      "tipo": "menciona",
-      "peso": 26
-    },
-    {
-      "origen": "mysql/09-optimizacion-transacciones-y-particionamiento.md",
-      "destino": "conceptos/motores/mysql.md",
-      "tipo": "menciona",
-      "peso": 18
-    },
-    {
-      "origen": "mysql/09-optimizacion-transacciones-y-particionamiento.md",
-      "destino": "conceptos/bases-de-datos/base-de-datos.md",
-      "tipo": "menciona",
-      "peso": 22
-    },
-    {
-      "origen": "mysql/09-optimizacion-transacciones-y-particionamiento.md",
-      "destino": "conceptos/fundamentos/dato.md",
-      "tipo": "menciona",
-      "peso": 30
-    },
-    {
-      "origen": "mysql/09-optimizacion-transacciones-y-particionamiento.md",
-      "destino": "conceptos/ingenieria/escalabilidad.md",
-      "tipo": "menciona",
-      "peso": 1
-    },
-    {
-      "origen": "mysql/09-optimizacion-transacciones-y-particionamiento.md",
-      "destino": "conceptos/bases-de-datos/estructura/indice-bd.md",
-      "tipo": "menciona",
-      "peso": 10
-    },
-    {
-      "origen": "mysql/09-optimizacion-transacciones-y-particionamiento.md",
-      "destino": "conceptos/bases-de-datos/estructura/tabla.md",
-      "tipo": "menciona",
-      "peso": 28
-    },
-    {
-      "origen": "mysql/09-optimizacion-transacciones-y-particionamiento.md",
-      "destino": "conceptos/fundamentos/persistencia.md",
-      "tipo": "menciona",
-      "peso": 2
-    },
-    {
-      "origen": "mysql/09-optimizacion-transacciones-y-particionamiento.md",
-      "destino": "conceptos/acceso-a-datos/prepared-statement.md",
-      "tipo": "menciona",
-      "peso": 5
-    },
-    {
-      "origen": "mysql/09-optimizacion-transacciones-y-particionamiento.md",
-      "destino": "conceptos/sql/sql.md",
-      "tipo": "menciona",
-      "peso": 6
-    },
-    {
-      "origen": "mysql/09-optimizacion-transacciones-y-particionamiento.md",
-      "destino": "conceptos/sql/procedimiento-almacenado.md",
-      "tipo": "menciona",
-      "peso": 2
-    },
-    {
-      "origen": "mysql/09-optimizacion-transacciones-y-particionamiento.md",
-      "destino": "conceptos/sql/funcion-de-ventana.md",
-      "tipo": "menciona",
-      "peso": 2
-    },
-    {
-      "origen": "mysql/09-optimizacion-transacciones-y-particionamiento.md",
-      "destino": "conceptos/acceso-a-datos/inyeccion-sql.md",
-      "tipo": "menciona",
-      "peso": 1
-    },
-    {
-      "origen": "mysql/10-eventos-y-triggers.md",
-      "destino": "conceptos/sql/trigger.md",
-      "tipo": "menciona",
-      "peso": 42
-    },
-    {
-      "origen": "mysql/10-eventos-y-triggers.md",
-      "destino": "conceptos/motores/mysql.md",
-      "tipo": "menciona",
-      "peso": 13
-    },
-    {
-      "origen": "mysql/10-eventos-y-triggers.md",
-      "destino": "conceptos/sql/sql.md",
-      "tipo": "menciona",
-      "peso": 5
-    },
-    {
-      "origen": "mysql/10-eventos-y-triggers.md",
-      "destino": "conceptos/bases-de-datos/estructura/tabla.md",
-      "tipo": "menciona",
-      "peso": 14
-    },
-    {
-      "origen": "mysql/10-eventos-y-triggers.md",
-      "destino": "conceptos/bases-de-datos/base-de-datos.md",
-      "tipo": "menciona",
-      "peso": 5
-    },
-    {
-      "origen": "mysql/10-eventos-y-triggers.md",
-      "destino": "conceptos/fundamentos/dato.md",
-      "tipo": "menciona",
-      "peso": 15
-    },
-    {
-      "origen": "mysql/10-eventos-y-triggers.md",
-      "destino": "conceptos/ingenieria/escalabilidad.md",
-      "tipo": "menciona",
-      "peso": 1
-    },
-    {
-      "origen": "mysql/10-eventos-y-triggers.md",
-      "destino": "conceptos/sql/evento-programado.md",
-      "tipo": "menciona",
-      "peso": 6
-    },
-    {
-      "origen": "mysql/10-eventos-y-triggers.md",
-      "destino": "conceptos/bases-de-datos/transaccion.md",
-      "tipo": "menciona",
-      "peso": 1
-    },
-    {
-      "origen": "mysql/10-eventos-y-triggers.md",
-      "destino": "conceptos/ingenieria/validacion-de-datos.md",
-      "tipo": "menciona",
-      "peso": 1
-    },
-    {
-      "origen": "postgresql/01-introduccion.md",
-      "destino": "conceptos/motores/postgresql.md",
-      "tipo": "menciona",
-      "peso": 71
-    },
-    {
-      "origen": "postgresql/01-introduccion.md",
-      "destino": "conceptos/bases-de-datos/base-de-datos.md",
-      "tipo": "menciona",
-      "peso": 25
-    },
-    {
-      "origen": "postgresql/01-introduccion.md",
-      "destino": "conceptos/sql/sql.md",
-      "tipo": "menciona",
-      "peso": 14
-    },
-    {
-      "origen": "postgresql/01-introduccion.md",
-      "destino": "conceptos/fundamentos/dato.md",
-      "tipo": "menciona",
-      "peso": 48
-    },
-    {
-      "origen": "postgresql/01-introduccion.md",
-      "destino": "conceptos/ingenieria/escalabilidad.md",
-      "tipo": "menciona",
-      "peso": 2
-    },
-    {
-      "origen": "postgresql/01-introduccion.md",
-      "destino": "conceptos/bases-de-datos/estructura/indice-bd.md",
-      "tipo": "menciona",
-      "peso": 6
-    },
-    {
-      "origen": "postgresql/01-introduccion.md",
-      "destino": "conceptos/bases-de-datos/estructura/tabla.md",
-      "tipo": "menciona",
-      "peso": 21
-    },
-    {
-      "origen": "postgresql/01-introduccion.md",
-      "destino": "conceptos/bases-de-datos/transaccion.md",
-      "tipo": "menciona",
-      "peso": 14
-    },
-    {
-      "origen": "postgresql/01-introduccion.md",
-      "destino": "conceptos/motores/mysql.md",
-      "tipo": "menciona",
-      "peso": 4
-    },
-    {
-      "origen": "postgresql/01-introduccion.md",
-      "destino": "conceptos/bases-de-datos/sgbd.md",
-      "tipo": "menciona",
-      "peso": 5
-    },
-    {
-      "origen": "postgresql/01-introduccion.md",
-      "destino": "conceptos/bases-de-datos/base-de-datos-relacional.md",
-      "tipo": "menciona",
-      "peso": 2
-    },
-    {
-      "origen": "postgresql/01-introduccion.md",
-      "destino": "conceptos/bases-de-datos/estructura/vista.md",
-      "tipo": "menciona",
-      "peso": 3
-    },
-    {
-      "origen": "postgresql/01-introduccion.md",
-      "destino": "conceptos/bases-de-datos/modelado/atributo.md",
-      "tipo": "menciona",
-      "peso": 1
-    },
-    {
-      "origen": "postgresql/01-introduccion.md",
-      "destino": "conceptos/bases-de-datos/estructura/llave-primaria.md",
-      "tipo": "menciona",
-      "peso": 1
-    },
-    {
-      "origen": "postgresql/01-introduccion.md",
-      "destino": "conceptos/formatos/json.md",
-      "tipo": "menciona",
-      "peso": 1
-    },
-    {
-      "origen": "postgresql/01-introduccion.md",
-      "destino": "conceptos/sql/crud.md",
-      "tipo": "menciona",
-      "peso": 3
-    },
-    {
-      "origen": "postgresql/02-configuracion-administracion-y-consultas.md",
-      "destino": "conceptos/motores/postgresql.md",
-      "tipo": "menciona",
-      "peso": 54
-    },
-    {
-      "origen": "postgresql/02-configuracion-administracion-y-consultas.md",
-      "destino": "conceptos/fundamentos/dato.md",
-      "tipo": "menciona",
-      "peso": 49
-    },
-    {
-      "origen": "postgresql/02-configuracion-administracion-y-consultas.md",
-      "destino": "conceptos/bases-de-datos/estructura/indice-bd.md",
-      "tipo": "menciona",
-      "peso": 26
-    },
-    {
-      "origen": "postgresql/02-configuracion-administracion-y-consultas.md",
-      "destino": "conceptos/bases-de-datos/estructura/tabla.md",
-      "tipo": "menciona",
-      "peso": 32
-    },
-    {
-      "origen": "postgresql/02-configuracion-administracion-y-consultas.md",
-      "destino": "conceptos/sql/sql.md",
-      "tipo": "menciona",
-      "peso": 11
-    },
-    {
-      "origen": "postgresql/02-configuracion-administracion-y-consultas.md",
-      "destino": "conceptos/motores/mysql.md",
-      "tipo": "menciona",
-      "peso": 10
-    },
-    {
-      "origen": "postgresql/02-configuracion-administracion-y-consultas.md",
-      "destino": "conceptos/bases-de-datos/estructura/llave-primaria.md",
-      "tipo": "menciona",
-      "peso": 3
-    },
-    {
-      "origen": "postgresql/02-configuracion-administracion-y-consultas.md",
-      "destino": "conceptos/bases-de-datos/base-de-datos.md",
-      "tipo": "menciona",
-      "peso": 13
-    },
-    {
-      "origen": "postgresql/02-configuracion-administracion-y-consultas.md",
-      "destino": "conceptos/bases-de-datos/estructura/vista.md",
-      "tipo": "menciona",
-      "peso": 1
-    },
-    {
-      "origen": "postgresql/02-configuracion-administracion-y-consultas.md",
-      "destino": "conceptos/bases-de-datos/transaccion.md",
-      "tipo": "menciona",
-      "peso": 2
-    },
-    {
-      "origen": "postgresql/02-configuracion-administracion-y-consultas.md",
-      "destino": "conceptos/bases-de-datos/sgbd.md",
-      "tipo": "menciona",
-      "peso": 1
-    },
-    {
-      "origen": "postgresql/02-configuracion-administracion-y-consultas.md",
-      "destino": "conceptos/bases-de-datos/base-de-datos-relacional.md",
-      "tipo": "menciona",
-      "peso": 1
-    },
-    {
-      "origen": "postgresql/02-configuracion-administracion-y-consultas.md",
-      "destino": "conceptos/sql/join.md",
-      "tipo": "menciona",
-      "peso": 2
-    },
-    {
-      "origen": "postgresql/03-administracion-e-importacion-de-datasets.md",
-      "destino": "conceptos/motores/postgresql.md",
-      "tipo": "menciona",
-      "peso": 25
-    },
-    {
-      "origen": "postgresql/03-administracion-e-importacion-de-datasets.md",
-      "destino": "conceptos/fundamentos/dato.md",
-      "tipo": "menciona",
-      "peso": 40
-    },
-    {
-      "origen": "postgresql/03-administracion-e-importacion-de-datasets.md",
-      "destino": "conceptos/sql/sql.md",
-      "tipo": "menciona",
-      "peso": 12
-    },
-    {
-      "origen": "postgresql/03-administracion-e-importacion-de-datasets.md",
-      "destino": "conceptos/bases-de-datos/base-de-datos.md",
-      "tipo": "menciona",
-      "peso": 9
-    },
-    {
-      "origen": "postgresql/03-administracion-e-importacion-de-datasets.md",
-      "destino": "conceptos/bases-de-datos/estructura/tabla.md",
-      "tipo": "menciona",
-      "peso": 29
-    },
-    {
-      "origen": "postgresql/03-administracion-e-importacion-de-datasets.md",
-      "destino": "conceptos/bases-de-datos/estructura/indice-bd.md",
-      "tipo": "menciona",
-      "peso": 1
-    },
-    {
-      "origen": "postgresql/03-administracion-e-importacion-de-datasets.md",
-      "destino": "conceptos/sql/funcion-de-ventana.md",
-      "tipo": "menciona",
-      "peso": 5
-    },
-    {
-      "origen": "postgresql/03-administracion-e-importacion-de-datasets.md",
-      "destino": "conceptos/sql/cte.md",
-      "tipo": "menciona",
-      "peso": 2
-    },
-    {
-      "origen": "postgresql/04-operadores-y-tipos-de-datos.md",
-      "destino": "conceptos/fundamentos/dato.md",
-      "tipo": "menciona",
-      "peso": 38
-    },
-    {
-      "origen": "postgresql/04-operadores-y-tipos-de-datos.md",
-      "destino": "conceptos/motores/postgresql.md",
-      "tipo": "menciona",
-      "peso": 19
-    },
-    {
-      "origen": "postgresql/04-operadores-y-tipos-de-datos.md",
-      "destino": "conceptos/bases-de-datos/estructura/tabla.md",
-      "tipo": "menciona",
-      "peso": 9
-    },
-    {
-      "origen": "postgresql/04-operadores-y-tipos-de-datos.md",
-      "destino": "conceptos/formatos/json.md",
-      "tipo": "menciona",
-      "peso": 11
-    },
-    {
-      "origen": "postgresql/04-operadores-y-tipos-de-datos.md",
-      "destino": "conceptos/formatos/xml.md",
-      "tipo": "menciona",
-      "peso": 9
-    },
-    {
-      "origen": "postgresql/04-operadores-y-tipos-de-datos.md",
-      "destino": "conceptos/bases-de-datos/base-de-datos.md",
-      "tipo": "menciona",
-      "peso": 4
-    },
-    {
-      "origen": "postgresql/04-operadores-y-tipos-de-datos.md",
-      "destino": "conceptos/bases-de-datos/modelado/modelo-logico-relacional.md",
-      "tipo": "menciona",
-      "peso": 1
-    },
-    {
-      "origen": "postgresql/04-operadores-y-tipos-de-datos.md",
-      "destino": "conceptos/bases-de-datos/estructura/vista.md",
-      "tipo": "menciona",
-      "peso": 1
-    },
-    {
-      "origen": "postgresql/05-funciones-de-ventana-y-ctes.md",
-      "destino": "conceptos/sql/funcion-de-ventana.md",
-      "tipo": "menciona",
-      "peso": 28
-    },
-    {
-      "origen": "postgresql/05-funciones-de-ventana-y-ctes.md",
-      "destino": "conceptos/motores/postgresql.md",
-      "tipo": "menciona",
-      "peso": 4
-    },
-    {
-      "origen": "postgresql/05-funciones-de-ventana-y-ctes.md",
-      "destino": "conceptos/sql/sql.md",
-      "tipo": "menciona",
-      "peso": 4
-    },
-    {
-      "origen": "postgresql/05-funciones-de-ventana-y-ctes.md",
-      "destino": "conceptos/bases-de-datos/estructura/tabla.md",
-      "tipo": "menciona",
-      "peso": 8
-    },
-    {
-      "origen": "postgresql/05-funciones-de-ventana-y-ctes.md",
-      "destino": "conceptos/fundamentos/dato.md",
-      "tipo": "menciona",
-      "peso": 12
-    },
-    {
-      "origen": "postgresql/05-funciones-de-ventana-y-ctes.md",
-      "destino": "conceptos/bases-de-datos/transaccion.md",
-      "tipo": "menciona",
-      "peso": 5
-    },
-    {
-      "origen": "postgresql/05-funciones-de-ventana-y-ctes.md",
-      "destino": "conceptos/sql/cte.md",
-      "tipo": "menciona",
-      "peso": 20
-    },
-    {
-      "origen": "postgresql/06-conjuntos-vistas-procedimientos-funciones-y-triggers.md",
-      "destino": "conceptos/bases-de-datos/estructura/vista.md",
-      "tipo": "menciona",
-      "peso": 37
-    },
-    {
-      "origen": "postgresql/06-conjuntos-vistas-procedimientos-funciones-y-triggers.md",
-      "destino": "conceptos/sql/trigger.md",
-      "tipo": "menciona",
-      "peso": 37
-    },
-    {
-      "origen": "postgresql/06-conjuntos-vistas-procedimientos-funciones-y-triggers.md",
-      "destino": "conceptos/motores/postgresql.md",
-      "tipo": "menciona",
-      "peso": 18
-    },
-    {
-      "origen": "postgresql/06-conjuntos-vistas-procedimientos-funciones-y-triggers.md",
-      "destino": "conceptos/fundamentos/dato.md",
-      "tipo": "menciona",
-      "peso": 38
-    },
-    {
-      "origen": "postgresql/06-conjuntos-vistas-procedimientos-funciones-y-triggers.md",
-      "destino": "conceptos/sql/sql.md",
-      "tipo": "menciona",
-      "peso": 16
-    },
-    {
-      "origen": "postgresql/06-conjuntos-vistas-procedimientos-funciones-y-triggers.md",
-      "destino": "conceptos/sql/procedimiento-almacenado.md",
-      "tipo": "menciona",
-      "peso": 9
-    },
-    {
-      "origen": "postgresql/06-conjuntos-vistas-procedimientos-funciones-y-triggers.md",
-      "destino": "conceptos/bases-de-datos/estructura/tabla.md",
-      "tipo": "menciona",
-      "peso": 28
-    },
-    {
-      "origen": "postgresql/06-conjuntos-vistas-procedimientos-funciones-y-triggers.md",
-      "destino": "conceptos/bases-de-datos/base-de-datos.md",
-      "tipo": "menciona",
-      "peso": 11
-    },
-    {
-      "origen": "postgresql/06-conjuntos-vistas-procedimientos-funciones-y-triggers.md",
-      "destino": "conceptos/bases-de-datos/estructura/indice-bd.md",
-      "tipo": "menciona",
-      "peso": 1
-    },
-    {
-      "origen": "postgresql/07-datos-semiestructurados-y-binarios.md",
-      "destino": "conceptos/fundamentos/dato.md",
-      "tipo": "menciona",
-      "peso": 38
-    },
-    {
-      "origen": "postgresql/07-datos-semiestructurados-y-binarios.md",
-      "destino": "conceptos/formatos/json.md",
-      "tipo": "menciona",
-      "peso": 36
-    },
-    {
-      "origen": "postgresql/07-datos-semiestructurados-y-binarios.md",
-      "destino": "conceptos/formatos/xml.md",
-      "tipo": "menciona",
-      "peso": 31
-    },
-    {
-      "origen": "postgresql/07-datos-semiestructurados-y-binarios.md",
-      "destino": "conceptos/sql/join.md",
-      "tipo": "menciona",
-      "peso": 14
-    },
-    {
-      "origen": "postgresql/07-datos-semiestructurados-y-binarios.md",
-      "destino": "conceptos/motores/postgresql.md",
-      "tipo": "menciona",
-      "peso": 38
-    },
-    {
-      "origen": "postgresql/07-datos-semiestructurados-y-binarios.md",
-      "destino": "conceptos/sql/sql.md",
-      "tipo": "menciona",
-      "peso": 8
-    },
-    {
-      "origen": "postgresql/07-datos-semiestructurados-y-binarios.md",
-      "destino": "conceptos/bases-de-datos/modelado/modelo-logico-relacional.md",
-      "tipo": "menciona",
-      "peso": 4
-    },
-    {
-      "origen": "postgresql/07-datos-semiestructurados-y-binarios.md",
-      "destino": "conceptos/bases-de-datos/estructura/tabla.md",
-      "tipo": "menciona",
-      "peso": 31
-    },
-    {
-      "origen": "postgresql/07-datos-semiestructurados-y-binarios.md",
-      "destino": "conceptos/bases-de-datos/base-de-datos.md",
-      "tipo": "menciona",
-      "peso": 2
-    },
-    {
-      "origen": "postgresql/07-datos-semiestructurados-y-binarios.md",
-      "destino": "conceptos/bases-de-datos/estructura/llave-foranea.md",
-      "tipo": "menciona",
-      "peso": 3
-    },
-    {
-      "origen": "postgresql/07-datos-semiestructurados-y-binarios.md",
-      "destino": "conceptos/ingenieria/escalabilidad.md",
-      "tipo": "menciona",
-      "peso": 2
-    },
-    {
-      "origen": "postgresql/07-datos-semiestructurados-y-binarios.md",
-      "destino": "conceptos/bases-de-datos/modelado/entidad.md",
-      "tipo": "menciona",
-      "peso": 5
-    },
-    {
-      "origen": "postgresql/07-datos-semiestructurados-y-binarios.md",
-      "destino": "conceptos/bases-de-datos/estructura/llave-primaria.md",
-      "tipo": "menciona",
-      "peso": 3
-    },
-    {
-      "origen": "postgresql/07-datos-semiestructurados-y-binarios.md",
-      "destino": "conceptos/bases-de-datos/estructura/indice-bd.md",
-      "tipo": "menciona",
-      "peso": 4
-    },
-    {
-      "origen": "postgresql/07-datos-semiestructurados-y-binarios.md",
-      "destino": "conceptos/bases-de-datos/modelado/atributo.md",
-      "tipo": "menciona",
-      "peso": 3
-    },
-    {
-      "origen": "postgresql/07-datos-semiestructurados-y-binarios.md",
-      "destino": "conceptos/web/api.md",
-      "tipo": "menciona",
-      "peso": 2
-    },
-    {
-      "origen": "nodejs/01-entornos-de-ejecucion.md",
-      "destino": "conceptos/nodejs/nodejs.md",
-      "tipo": "menciona",
-      "peso": 74
-    },
-    {
-      "origen": "nodejs/01-entornos-de-ejecucion.md",
-      "destino": "conceptos/fundamentos/dato.md",
-      "tipo": "menciona",
-      "peso": 11
-    },
-    {
-      "origen": "nodejs/01-entornos-de-ejecucion.md",
-      "destino": "conceptos/web/api.md",
-      "tipo": "menciona",
-      "peso": 12
-    },
-    {
-      "origen": "nodejs/01-entornos-de-ejecucion.md",
-      "destino": "conceptos/web/dom.md",
-      "tipo": "menciona",
-      "peso": 25
-    },
-    {
-      "origen": "nodejs/01-entornos-de-ejecucion.md",
-      "destino": "conceptos/bases-de-datos/modelado/atributo.md",
-      "tipo": "menciona",
-      "peso": 1
-    },
-    {
-      "origen": "nodejs/01-entornos-de-ejecucion.md",
-      "destino": "conceptos/ingenieria/escalabilidad.md",
-      "tipo": "menciona",
-      "peso": 12
-    },
-    {
-      "origen": "nodejs/01-entornos-de-ejecucion.md",
-      "destino": "conceptos/nodejs/nvm.md",
-      "tipo": "menciona",
-      "peso": 19
-    },
-    {
-      "origen": "nodejs/01-entornos-de-ejecucion.md",
-      "destino": "conceptos/nodejs/npm.md",
-      "tipo": "menciona",
-      "peso": 63
-    },
-    {
-      "origen": "nodejs/02-poo-en-javascript.md",
-      "destino": "conceptos/programacion/poo.md",
-      "tipo": "menciona",
-      "peso": 22
-    },
-    {
-      "origen": "nodejs/02-poo-en-javascript.md",
-      "destino": "conceptos/fundamentos/dato.md",
-      "tipo": "menciona",
-      "peso": 10
-    },
-    {
-      "origen": "nodejs/02-poo-en-javascript.md",
-      "destino": "conceptos/bases-de-datos/modelado/entidad.md",
-      "tipo": "menciona",
-      "peso": 4
-    },
-    {
-      "origen": "nodejs/02-poo-en-javascript.md",
-      "destino": "conceptos/programacion/herencia.md",
-      "tipo": "menciona",
-      "peso": 11
-    },
-    {
-      "origen": "nodejs/02-poo-en-javascript.md",
-      "destino": "conceptos/programacion/polimorfismo.md",
-      "tipo": "menciona",
-      "peso": 7
-    },
-    {
-      "origen": "nodejs/02-poo-en-javascript.md",
-      "destino": "conceptos/ingenieria/validacion-de-datos.md",
-      "tipo": "menciona",
-      "peso": 1
-    },
-    {
-      "origen": "nodejs/03-herencia-y-polimorfismo.md",
-      "destino": "conceptos/programacion/herencia.md",
-      "tipo": "menciona",
-      "peso": 30
-    },
-    {
-      "origen": "nodejs/03-herencia-y-polimorfismo.md",
-      "destino": "conceptos/programacion/polimorfismo.md",
-      "tipo": "menciona",
-      "peso": 10
-    },
-    {
-      "origen": "nodejs/03-herencia-y-polimorfismo.md",
-      "destino": "conceptos/programacion/poo.md",
-      "tipo": "menciona",
-      "peso": 6
-    },
-    {
-      "origen": "nodejs/03-herencia-y-polimorfismo.md",
-      "destino": "conceptos/bases-de-datos/modelado/atributo.md",
-      "tipo": "menciona",
-      "peso": 2
-    },
-    {
-      "origen": "nodejs/03-herencia-y-polimorfismo.md",
-      "destino": "conceptos/fundamentos/dato.md",
-      "tipo": "menciona",
-      "peso": 1
-    },
-    {
-      "origen": "nodejs/04-interfaces-y-relaciones-entre-clases.md",
-      "destino": "conceptos/programacion/herencia.md",
-      "tipo": "menciona",
-      "peso": 4
-    },
-    {
-      "origen": "nodejs/04-interfaces-y-relaciones-entre-clases.md",
-      "destino": "conceptos/fundamentos/dato.md",
-      "tipo": "menciona",
-      "peso": 7
-    },
-    {
-      "origen": "nodejs/04-interfaces-y-relaciones-entre-clases.md",
-      "destino": "conceptos/nodejs/nodejs.md",
-      "tipo": "menciona",
-      "peso": 2
-    },
-    {
-      "origen": "nodejs/04-interfaces-y-relaciones-entre-clases.md",
-      "destino": "conceptos/bases-de-datos/estructura/indice-bd.md",
-      "tipo": "menciona",
-      "peso": 2
-    },
-    {
-      "origen": "nodejs/04-interfaces-y-relaciones-entre-clases.md",
-      "destino": "conceptos/bases-de-datos/estructura/vista.md",
-      "tipo": "menciona",
-      "peso": 1
-    },
-    {
-      "origen": "nodejs/04-interfaces-y-relaciones-entre-clases.md",
-      "destino": "conceptos/bases-de-datos/modelado/atributo.md",
-      "tipo": "menciona",
-      "peso": 1
-    },
-    {
-      "origen": "nodejs/05-principios-solid.md",
-      "destino": "conceptos/ingenieria/solid.md",
-      "tipo": "menciona",
-      "peso": 22
-    },
-    {
-      "origen": "nodejs/05-principios-solid.md",
-      "destino": "conceptos/programacion/poo.md",
-      "tipo": "menciona",
-      "peso": 1
-    },
-    {
-      "origen": "nodejs/05-principios-solid.md",
-      "destino": "conceptos/fundamentos/dato.md",
-      "tipo": "menciona",
-      "peso": 3
-    },
-    {
-      "origen": "nodejs/05-principios-solid.md",
-      "destino": "conceptos/fundamentos/persistencia.md",
-      "tipo": "menciona",
-      "peso": 2
-    },
-    {
-      "origen": "nodejs/05-principios-solid.md",
-      "destino": "conceptos/bases-de-datos/modelado/entidad.md",
-      "tipo": "menciona",
-      "peso": 1
-    },
-    {
-      "origen": "nodejs/05-principios-solid.md",
-      "destino": "conceptos/programacion/polimorfismo.md",
-      "tipo": "menciona",
-      "peso": 2
-    },
-    {
-      "origen": "nodejs/05-principios-solid.md",
-      "destino": "conceptos/programacion/herencia.md",
-      "tipo": "menciona",
-      "peso": 4
-    },
-    {
-      "origen": "nodejs/06-patrones-de-diseno.md",
-      "destino": "conceptos/ingenieria/patron-de-diseno.md",
-      "tipo": "menciona",
-      "peso": 14
-    },
-    {
-      "origen": "nodejs/06-patrones-de-diseno.md",
-      "destino": "conceptos/programacion/polimorfismo.md",
-      "tipo": "menciona",
-      "peso": 4
-    },
-    {
-      "origen": "nodejs/06-patrones-de-diseno.md",
-      "destino": "conceptos/programacion/herencia.md",
-      "tipo": "menciona",
-      "peso": 1
-    },
-    {
-      "origen": "nodejs/06-patrones-de-diseno.md",
-      "destino": "conceptos/bases-de-datos/modelado/normalizacion.md",
-      "tipo": "menciona",
-      "peso": 1
-    },
-    {
-      "origen": "nodejs/06-patrones-de-diseno.md",
-      "destino": "conceptos/ingenieria/solid.md",
-      "tipo": "menciona",
-      "peso": 4
-    },
-    {
-      "origen": "nodejs/07-introduccion-a-persistencia.md",
-      "destino": "conceptos/fundamentos/persistencia.md",
-      "tipo": "menciona",
-      "peso": 10
-    },
-    {
-      "origen": "nodejs/07-introduccion-a-persistencia.md",
-      "destino": "conceptos/fundamentos/dato.md",
-      "tipo": "menciona",
-      "peso": 61
-    },
-    {
-      "origen": "nodejs/07-introduccion-a-persistencia.md",
-      "destino": "conceptos/bases-de-datos/base-de-datos.md",
-      "tipo": "menciona",
-      "peso": 2
-    },
-    {
-      "origen": "nodejs/07-introduccion-a-persistencia.md",
-      "destino": "conceptos/formatos/json.md",
-      "tipo": "menciona",
-      "peso": 27
-    },
-    {
-      "origen": "nodejs/07-introduccion-a-persistencia.md",
-      "destino": "conceptos/web/api.md",
-      "tipo": "menciona",
-      "peso": 1
-    },
-    {
-      "origen": "nodejs/07-introduccion-a-persistencia.md",
-      "destino": "conceptos/nodejs/nodejs.md",
-      "tipo": "menciona",
-      "peso": 2
-    },
-    {
-      "origen": "nodejs/07-introduccion-a-persistencia.md",
-      "destino": "conceptos/bases-de-datos/modelado/entidad.md",
-      "tipo": "menciona",
-      "peso": 1
-    },
-    {
-      "origen": "nodejs/08-persistencia-con-mysql.md",
-      "destino": "conceptos/fundamentos/persistencia.md",
-      "tipo": "menciona",
-      "peso": 8
-    },
-    {
-      "origen": "nodejs/08-persistencia-con-mysql.md",
-      "destino": "conceptos/bases-de-datos/base-de-datos-relacional.md",
-      "tipo": "menciona",
-      "peso": 5
-    },
-    {
-      "origen": "nodejs/08-persistencia-con-mysql.md",
-      "destino": "conceptos/motores/mysql.md",
-      "tipo": "menciona",
-      "peso": 40
-    },
-    {
-      "origen": "nodejs/08-persistencia-con-mysql.md",
-      "destino": "conceptos/nodejs/nodejs.md",
-      "tipo": "menciona",
-      "peso": 15
-    },
-    {
-      "origen": "nodejs/08-persistencia-con-mysql.md",
-      "destino": "conceptos/fundamentos/dato.md",
-      "tipo": "menciona",
-      "peso": 21
-    },
-    {
-      "origen": "nodejs/08-persistencia-con-mysql.md",
-      "destino": "conceptos/bases-de-datos/estructura/tabla.md",
-      "tipo": "menciona",
-      "peso": 11
-    },
-    {
-      "origen": "nodejs/08-persistencia-con-mysql.md",
-      "destino": "conceptos/bases-de-datos/sgbd.md",
-      "tipo": "menciona",
-      "peso": 3
-    },
-    {
-      "origen": "nodejs/08-persistencia-con-mysql.md",
-      "destino": "conceptos/sql/crud.md",
-      "tipo": "menciona",
-      "peso": 15
-    },
-    {
-      "origen": "nodejs/08-persistencia-con-mysql.md",
-      "destino": "conceptos/bases-de-datos/modelado/atributo.md",
-      "tipo": "menciona",
-      "peso": 2
-    },
-    {
-      "origen": "nodejs/08-persistencia-con-mysql.md",
-      "destino": "conceptos/bases-de-datos/estructura/llave-primaria.md",
-      "tipo": "menciona",
-      "peso": 2
-    },
-    {
-      "origen": "nodejs/08-persistencia-con-mysql.md",
-      "destino": "conceptos/bases-de-datos/base-de-datos.md",
-      "tipo": "menciona",
-      "peso": 9
-    },
-    {
-      "origen": "nodejs/08-persistencia-con-mysql.md",
-      "destino": "conceptos/web/api.md",
-      "tipo": "menciona",
-      "peso": 8
-    },
-    {
-      "origen": "nodejs/08-persistencia-con-mysql.md",
-      "destino": "conceptos/acceso-a-datos/prepared-statement.md",
-      "tipo": "menciona",
-      "peso": 9
-    },
-    {
-      "origen": "nodejs/08-persistencia-con-mysql.md",
-      "destino": "conceptos/acceso-a-datos/controlador-de-base-de-datos.md",
-      "tipo": "menciona",
-      "peso": 2
-    },
-    {
-      "origen": "nodejs/08-persistencia-con-mysql.md",
-      "destino": "conceptos/sql/sql.md",
-      "tipo": "menciona",
-      "peso": 18
-    },
-    {
-      "origen": "nodejs/08-persistencia-con-mysql.md",
+      "origen": "conceptos/acceso-a-datos/controlador-de-base-de-datos.md",
       "destino": "conceptos/acceso-a-datos/pool-de-conexiones.md",
-      "tipo": "menciona",
-      "peso": 3
+      "tipo": "relacion",
+      "motivo": "la forma de reutilizar conexiones en una aplicación con varias peticiones simultáneas."
     },
     {
-      "origen": "nodejs/08-persistencia-con-mysql.md",
-      "destino": "conceptos/bases-de-datos/estructura/indice-bd.md",
-      "tipo": "menciona",
-      "peso": 1
-    },
-    {
-      "origen": "nodejs/08-persistencia-con-mysql.md",
+      "origen": "conceptos/acceso-a-datos/controlador-de-base-de-datos.md",
       "destino": "conceptos/fundamentos/variable-de-entorno.md",
-      "tipo": "menciona",
-      "peso": 1
+      "tipo": "relacion",
+      "motivo": "de donde suelen leerse las credenciales."
     },
     {
-      "origen": "nodejs/08-persistencia-con-mysql.md",
+      "origen": "conceptos/acceso-a-datos/controlador-de-base-de-datos.md",
+      "destino": "conceptos/motores/mysql.md",
+      "tipo": "relacion"
+    },
+    {
+      "origen": "conceptos/acceso-a-datos/inyeccion-sql.md",
+      "destino": "conceptos/acceso-a-datos/prepared-statement.md",
+      "tipo": "relacion"
+    },
+    {
+      "origen": "conceptos/acceso-a-datos/inyeccion-sql.md",
+      "destino": "conceptos/ingenieria/validacion-de-datos.md",
+      "tipo": "relacion"
+    },
+    {
+      "origen": "conceptos/acceso-a-datos/inyeccion-sql.md",
+      "destino": "conceptos/sql/sql.md",
+      "tipo": "relacion",
+      "motivo": "el lenguaje que se manipula en el ataque."
+    },
+    {
+      "origen": "conceptos/acceso-a-datos/pool-de-conexiones.md",
+      "destino": "conceptos/acceso-a-datos/controlador-de-base-de-datos.md",
+      "tipo": "relacion",
+      "motivo": "la biblioteca que crea las conexiones del pool."
+    },
+    {
+      "origen": "conceptos/acceso-a-datos/pool-de-conexiones.md",
+      "destino": "conceptos/fundamentos/variable-de-entorno.md",
+      "tipo": "relacion",
+      "motivo": "de donde se leen las credenciales del pool."
+    },
+    {
+      "origen": "conceptos/acceso-a-datos/prepared-statement.md",
+      "destino": "conceptos/acceso-a-datos/controlador-de-base-de-datos.md",
+      "tipo": "relacion",
+      "motivo": "la biblioteca que ejecuta la sentencia preparada."
+    },
+    {
+      "origen": "conceptos/acceso-a-datos/prepared-statement.md",
+      "destino": "conceptos/acceso-a-datos/inyeccion-sql.md",
+      "tipo": "relacion"
+    },
+    {
+      "origen": "conceptos/bases-de-datos/base-de-datos-relacional.md",
+      "destino": "conceptos/bases-de-datos/estructura/llave-foranea.md",
+      "tipo": "relacion"
+    },
+    {
+      "origen": "conceptos/bases-de-datos/base-de-datos-relacional.md",
+      "destino": "conceptos/bases-de-datos/estructura/llave-primaria.md",
+      "tipo": "relacion"
+    },
+    {
+      "origen": "conceptos/bases-de-datos/base-de-datos-relacional.md",
+      "destino": "conceptos/bases-de-datos/estructura/tabla.md",
+      "tipo": "relacion"
+    },
+    {
+      "origen": "conceptos/bases-de-datos/base-de-datos-relacional.md",
+      "destino": "conceptos/bases-de-datos/modelado/modelo-logico-relacional.md",
+      "tipo": "relacion",
+      "motivo": "cómo se traduce un diseño de entidades a tablas."
+    },
+    {
+      "origen": "conceptos/bases-de-datos/base-de-datos-relacional.md",
+      "destino": "conceptos/bases-de-datos/sgbd.md",
+      "tipo": "relacion",
+      "motivo": "el software que administra una base de datos relacional."
+    },
+    {
+      "origen": "conceptos/bases-de-datos/base-de-datos-relacional.md",
+      "destino": "conceptos/sql/join.md",
+      "tipo": "relacion"
+    },
+    {
+      "origen": "conceptos/bases-de-datos/base-de-datos-relacional.md",
+      "destino": "conceptos/sql/sql.md",
+      "tipo": "relacion"
+    },
+    {
+      "origen": "conceptos/bases-de-datos/base-de-datos.md",
+      "destino": "conceptos/bases-de-datos/base-de-datos-relacional.md",
+      "tipo": "relacion",
+      "motivo": "el modelo más usado en sistemas de gestión."
+    },
+    {
+      "origen": "conceptos/bases-de-datos/base-de-datos.md",
+      "destino": "conceptos/bases-de-datos/sgbd.md",
+      "tipo": "relacion"
+    },
+    {
+      "origen": "conceptos/bases-de-datos/estructura/indice-bd.md",
+      "destino": "conceptos/bases-de-datos/estructura/llave-primaria.md",
+      "tipo": "relacion",
+      "motivo": "suele crear un índice automáticamente."
+    },
+    {
+      "origen": "conceptos/bases-de-datos/estructura/indice-bd.md",
+      "destino": "conceptos/bases-de-datos/estructura/tabla.md",
+      "tipo": "relacion",
+      "motivo": "la estructura que se indexa."
+    },
+    {
+      "origen": "conceptos/bases-de-datos/estructura/llave-foranea.md",
+      "destino": "conceptos/bases-de-datos/estructura/llave-primaria.md",
+      "tipo": "relacion",
+      "motivo": "la llave a la que se hace referencia."
+    },
+    {
+      "origen": "conceptos/bases-de-datos/estructura/llave-foranea.md",
+      "destino": "conceptos/bases-de-datos/modelado/relacion.md",
+      "tipo": "relacion",
+      "motivo": "lo que la llave foránea implementa en el modelo relacional."
+    },
+    {
+      "origen": "conceptos/bases-de-datos/estructura/llave-primaria.md",
+      "destino": "conceptos/bases-de-datos/estructura/llave-foranea.md",
+      "tipo": "relacion",
+      "motivo": "la llave que referencia a la primaria de otra tabla."
+    },
+    {
+      "origen": "conceptos/bases-de-datos/estructura/llave-primaria.md",
+      "destino": "conceptos/bases-de-datos/estructura/llave.md",
+      "tipo": "relacion",
+      "motivo": "la familia de conceptos a la que pertenece."
+    },
+    {
+      "origen": "conceptos/bases-de-datos/estructura/llave.md",
+      "destino": "conceptos/bases-de-datos/estructura/llave-foranea.md",
+      "tipo": "relacion",
+      "motivo": "la llave que relaciona tablas."
+    },
+    {
+      "origen": "conceptos/bases-de-datos/estructura/llave.md",
+      "destino": "conceptos/bases-de-datos/estructura/llave-primaria.md",
+      "tipo": "relacion",
+      "motivo": "la llave que identifica cada fila."
+    },
+    {
+      "origen": "conceptos/bases-de-datos/estructura/tabla.md",
+      "destino": "conceptos/bases-de-datos/estructura/tupla.md",
+      "tipo": "relacion"
+    },
+    {
+      "origen": "conceptos/bases-de-datos/estructura/tabla.md",
+      "destino": "conceptos/bases-de-datos/estructura/vista.md",
+      "tipo": "relacion"
+    },
+    {
+      "origen": "conceptos/bases-de-datos/estructura/tabla.md",
+      "destino": "conceptos/bases-de-datos/modelado/atributo.md",
+      "tipo": "relacion",
+      "motivo": "de donde provienen las columnas."
+    },
+    {
+      "origen": "conceptos/bases-de-datos/estructura/tupla.md",
+      "destino": "conceptos/bases-de-datos/estructura/llave-primaria.md",
+      "tipo": "relacion"
+    },
+    {
+      "origen": "conceptos/bases-de-datos/estructura/tupla.md",
+      "destino": "conceptos/bases-de-datos/estructura/tabla.md",
+      "tipo": "relacion",
+      "motivo": "la estructura que contiene las tuplas."
+    },
+    {
+      "origen": "conceptos/bases-de-datos/estructura/vista.md",
+      "destino": "conceptos/bases-de-datos/estructura/tabla.md",
+      "tipo": "relacion",
+      "motivo": "la fuente de datos de la vista."
+    },
+    {
+      "origen": "conceptos/bases-de-datos/estructura/vista.md",
+      "destino": "conceptos/sql/sql.md",
+      "tipo": "relacion",
+      "motivo": "el lenguaje en el que se define la consulta."
+    },
+    {
+      "origen": "conceptos/bases-de-datos/modelado/atributo.md",
+      "destino": "conceptos/bases-de-datos/modelado/entidad.md",
+      "tipo": "relacion",
+      "motivo": "el elemento al que pertenecen los atributos."
+    },
+    {
+      "origen": "conceptos/bases-de-datos/modelado/atributo.md",
+      "destino": "conceptos/bases-de-datos/modelado/normalizacion.md",
+      "tipo": "relacion"
+    },
+    {
+      "origen": "conceptos/bases-de-datos/modelado/cardinalidad.md",
+      "destino": "conceptos/bases-de-datos/estructura/llave-foranea.md",
+      "tipo": "relacion"
+    },
+    {
+      "origen": "conceptos/bases-de-datos/modelado/cardinalidad.md",
+      "destino": "conceptos/bases-de-datos/modelado/modelo-logico-relacional.md",
+      "tipo": "relacion",
+      "motivo": "donde la cardinalidad se convierte en claves."
+    },
+    {
+      "origen": "conceptos/bases-de-datos/modelado/cardinalidad.md",
+      "destino": "conceptos/bases-de-datos/modelado/relacion.md",
+      "tipo": "relacion",
+      "motivo": "la asociación a la que se aplica la cardinalidad."
+    },
+    {
+      "origen": "conceptos/bases-de-datos/modelado/entidad.md",
+      "destino": "conceptos/bases-de-datos/estructura/llave.md",
+      "tipo": "relacion"
+    },
+    {
+      "origen": "conceptos/bases-de-datos/modelado/entidad.md",
+      "destino": "conceptos/bases-de-datos/estructura/tupla.md",
+      "tipo": "relacion"
+    },
+    {
+      "origen": "conceptos/bases-de-datos/modelado/entidad.md",
+      "destino": "conceptos/bases-de-datos/modelado/atributo.md",
+      "tipo": "relacion"
+    },
+    {
+      "origen": "conceptos/bases-de-datos/modelado/entidad.md",
+      "destino": "conceptos/bases-de-datos/modelado/mer.md",
+      "tipo": "relacion",
+      "motivo": "el diagrama donde se representan las entidades."
+    },
+    {
+      "origen": "conceptos/bases-de-datos/modelado/entidad.md",
+      "destino": "conceptos/bases-de-datos/modelado/relacion.md",
+      "tipo": "relacion"
+    },
+    {
+      "origen": "conceptos/bases-de-datos/modelado/mer.md",
+      "destino": "conceptos/bases-de-datos/modelado/entidad.md",
+      "tipo": "relacion",
+      "motivo": "el elemento central del diagrama."
+    },
+    {
+      "origen": "conceptos/bases-de-datos/modelado/mer.md",
+      "destino": "conceptos/bases-de-datos/modelado/modelo-logico-relacional.md",
+      "tipo": "relacion"
+    },
+    {
+      "origen": "conceptos/bases-de-datos/modelado/mer.md",
+      "destino": "conceptos/bases-de-datos/modelado/relacion.md",
+      "tipo": "relacion",
+      "motivo": "cómo se representan las asociaciones."
+    },
+    {
+      "origen": "conceptos/bases-de-datos/modelado/modelo-logico-relacional.md",
+      "destino": "conceptos/bases-de-datos/estructura/llave-foranea.md",
+      "tipo": "relacion"
+    },
+    {
+      "origen": "conceptos/bases-de-datos/modelado/modelo-logico-relacional.md",
+      "destino": "conceptos/bases-de-datos/estructura/llave-primaria.md",
+      "tipo": "relacion"
+    },
+    {
+      "origen": "conceptos/bases-de-datos/modelado/modelo-logico-relacional.md",
+      "destino": "conceptos/bases-de-datos/modelado/mer.md",
+      "tipo": "relacion"
+    },
+    {
+      "origen": "conceptos/bases-de-datos/modelado/modelo-logico-relacional.md",
+      "destino": "conceptos/bases-de-datos/modelado/normalizacion.md",
+      "tipo": "relacion"
+    },
+    {
+      "origen": "conceptos/bases-de-datos/modelado/modelo-logico-relacional.md",
+      "destino": "conceptos/sql/sql.md",
+      "tipo": "relacion"
+    },
+    {
+      "origen": "conceptos/bases-de-datos/modelado/normalizacion.md",
+      "destino": "conceptos/bases-de-datos/estructura/llave-foranea.md",
+      "tipo": "relacion"
+    },
+    {
+      "origen": "conceptos/bases-de-datos/modelado/normalizacion.md",
+      "destino": "conceptos/bases-de-datos/modelado/atributo.md",
+      "tipo": "relacion",
+      "motivo": "la atomicidad que exige la primera forma normal."
+    },
+    {
+      "origen": "conceptos/bases-de-datos/modelado/normalizacion.md",
+      "destino": "conceptos/bases-de-datos/modelado/modelo-logico-relacional.md",
+      "tipo": "relacion"
+    },
+    {
+      "origen": "conceptos/bases-de-datos/modelado/relacion.md",
+      "destino": "conceptos/bases-de-datos/estructura/llave-foranea.md",
+      "tipo": "relacion"
+    },
+    {
+      "origen": "conceptos/bases-de-datos/modelado/relacion.md",
+      "destino": "conceptos/bases-de-datos/modelado/cardinalidad.md",
+      "tipo": "relacion",
+      "motivo": "cuántas ocurrencias participan en cada lado."
+    },
+    {
+      "origen": "conceptos/bases-de-datos/modelado/relacion.md",
+      "destino": "conceptos/bases-de-datos/modelado/entidad.md",
+      "tipo": "relacion",
+      "motivo": "los elementos que une la relación."
+    },
+    {
+      "origen": "conceptos/bases-de-datos/modelado/relacion.md",
+      "destino": "conceptos/bases-de-datos/modelado/mer.md",
+      "tipo": "relacion"
+    },
+    {
+      "origen": "conceptos/bases-de-datos/sgbd.md",
+      "destino": "conceptos/bases-de-datos/base-de-datos.md",
+      "tipo": "relacion",
+      "motivo": "lo que administra el SGBD."
+    },
+    {
+      "origen": "conceptos/bases-de-datos/sgbd.md",
       "destino": "conceptos/bases-de-datos/transaccion.md",
-      "tipo": "menciona",
-      "peso": 1
+      "tipo": "relacion"
     },
     {
-      "origen": "inteligencia-artificial/01-redes-neuronales-y-sistemas-expertos.md",
-      "destino": "conceptos/inteligencia-artificial/red-neuronal.md",
-      "tipo": "menciona",
-      "peso": 13
+      "origen": "conceptos/bases-de-datos/sgbd.md",
+      "destino": "conceptos/sql/sql.md",
+      "tipo": "relacion"
     },
     {
-      "origen": "inteligencia-artificial/01-redes-neuronales-y-sistemas-expertos.md",
-      "destino": "conceptos/inteligencia-artificial/sistema-experto.md",
-      "tipo": "menciona",
-      "peso": 22
+      "origen": "conceptos/bases-de-datos/transaccion.md",
+      "destino": "conceptos/motores/mysql.md",
+      "tipo": "relacion",
+      "motivo": "un motor que implementa transacciones con InnoDB."
     },
     {
-      "origen": "inteligencia-artificial/01-redes-neuronales-y-sistemas-expertos.md",
-      "destino": "conceptos/fundamentos/dato.md",
-      "tipo": "menciona",
-      "peso": 24
+      "origen": "conceptos/bases-de-datos/transaccion.md",
+      "destino": "conceptos/sql/sql.md",
+      "tipo": "relacion",
+      "motivo": "el lenguaje en el que se escriben las transacciones."
     },
     {
-      "origen": "inteligencia-artificial/01-redes-neuronales-y-sistemas-expertos.md",
-      "destino": "conceptos/inteligencia-artificial/base-de-conocimiento.md",
-      "tipo": "menciona",
-      "peso": 4
+      "origen": "conceptos/formatos/json.md",
+      "destino": "conceptos/formatos/xml.md",
+      "tipo": "relacion",
+      "motivo": "un formato alternativo más antiguo y más verboso."
     },
     {
-      "origen": "inteligencia-artificial/01-redes-neuronales-y-sistemas-expertos.md",
-      "destino": "conceptos/inteligencia-artificial/motor-de-inferencia.md",
-      "tipo": "menciona",
-      "peso": 4
-    },
-    {
-      "origen": "inteligencia-artificial/01-redes-neuronales-y-sistemas-expertos.md",
-      "destino": "conceptos/bases-de-datos/estructura/tabla.md",
-      "tipo": "menciona",
-      "peso": 1
-    },
-    {
-      "origen": "inteligencia-artificial/02-evaluacion-de-modelos-ligeros-y-llm.md",
-      "destino": "conceptos/inteligencia-artificial/llm.md",
-      "tipo": "menciona",
-      "peso": 15
-    },
-    {
-      "origen": "inteligencia-artificial/02-evaluacion-de-modelos-ligeros-y-llm.md",
-      "destino": "conceptos/inteligencia-artificial/red-neuronal.md",
-      "tipo": "menciona",
-      "peso": 10
-    },
-    {
-      "origen": "inteligencia-artificial/02-evaluacion-de-modelos-ligeros-y-llm.md",
-      "destino": "conceptos/fundamentos/dato.md",
-      "tipo": "menciona",
-      "peso": 23
-    },
-    {
-      "origen": "inteligencia-artificial/02-evaluacion-de-modelos-ligeros-y-llm.md",
-      "destino": "conceptos/inteligencia-artificial/alucinacion.md",
-      "tipo": "menciona",
-      "peso": 3
-    },
-    {
-      "origen": "inteligencia-artificial/02-evaluacion-de-modelos-ligeros-y-llm.md",
-      "destino": "conceptos/inteligencia-artificial/base-de-conocimiento.md",
-      "tipo": "menciona",
-      "peso": 1
-    },
-    {
-      "origen": "inteligencia-artificial/02-evaluacion-de-modelos-ligeros-y-llm.md",
+      "origen": "conceptos/formatos/json.md",
       "destino": "conceptos/web/api.md",
-      "tipo": "menciona",
-      "peso": 2
+      "tipo": "relacion",
+      "motivo": "el formato habitual de sus respuestas."
     },
     {
-      "origen": "inteligencia-artificial/03-prompts-responsables-y-verificaciones.md",
-      "destino": "conceptos/inteligencia-artificial/prompt.md",
-      "tipo": "menciona",
-      "peso": 43
-    },
-    {
-      "origen": "inteligencia-artificial/03-prompts-responsables-y-verificaciones.md",
-      "destino": "conceptos/fundamentos/dato.md",
-      "tipo": "menciona",
-      "peso": 19
-    },
-    {
-      "origen": "inteligencia-artificial/03-prompts-responsables-y-verificaciones.md",
-      "destino": "conceptos/inteligencia-artificial/llm.md",
-      "tipo": "menciona",
-      "peso": 7
-    },
-    {
-      "origen": "inteligencia-artificial/03-prompts-responsables-y-verificaciones.md",
-      "destino": "conceptos/bases-de-datos/base-de-datos.md",
-      "tipo": "menciona",
-      "peso": 1
-    },
-    {
-      "origen": "inteligencia-artificial/03-prompts-responsables-y-verificaciones.md",
-      "destino": "conceptos/inteligencia-artificial/alucinacion.md",
-      "tipo": "menciona",
-      "peso": 1
-    },
-    {
-      "origen": "inteligencia-artificial/04-etica-y-sesgos-algoritmicos.md",
-      "destino": "conceptos/fundamentos/dato.md",
-      "tipo": "menciona",
-      "peso": 27
-    },
-    {
-      "origen": "inteligencia-artificial/05-fundamentos-de-ingenieria-de-prompts.md",
-      "destino": "conceptos/inteligencia-artificial/prompt.md",
-      "tipo": "menciona",
-      "peso": 44
-    },
-    {
-      "origen": "inteligencia-artificial/05-fundamentos-de-ingenieria-de-prompts.md",
-      "destino": "conceptos/inteligencia-artificial/llm.md",
-      "tipo": "menciona",
-      "peso": 8
-    },
-    {
-      "origen": "inteligencia-artificial/05-fundamentos-de-ingenieria-de-prompts.md",
-      "destino": "conceptos/fundamentos/dato.md",
-      "tipo": "menciona",
-      "peso": 12
-    },
-    {
-      "origen": "inteligencia-artificial/05-fundamentos-de-ingenieria-de-prompts.md",
-      "destino": "conceptos/ingenieria/testing.md",
-      "tipo": "menciona",
-      "peso": 3
-    },
-    {
-      "origen": "inteligencia-artificial/05-fundamentos-de-ingenieria-de-prompts.md",
+      "origen": "conceptos/formatos/xml.md",
       "destino": "conceptos/formatos/json.md",
-      "tipo": "menciona",
-      "peso": 1
+      "tipo": "relacion",
+      "motivo": "el formato que suele reemplazarlo en APIs web."
     },
     {
-      "origen": "inteligencia-artificial/05-fundamentos-de-ingenieria-de-prompts.md",
+      "origen": "conceptos/formatos/xml.md",
       "destino": "conceptos/web/api.md",
-      "tipo": "menciona",
-      "peso": 3
+      "tipo": "relacion",
+      "motivo": "el contexto en el que se intercambian estos datos."
     },
     {
-      "origen": "inteligencia-artificial/06-mitigacion-de-alucinaciones.md",
-      "destino": "conceptos/inteligencia-artificial/alucinacion.md",
-      "tipo": "menciona",
-      "peso": 12
-    },
-    {
-      "origen": "inteligencia-artificial/06-mitigacion-de-alucinaciones.md",
-      "destino": "conceptos/inteligencia-artificial/llm.md",
-      "tipo": "menciona",
-      "peso": 8
-    },
-    {
-      "origen": "inteligencia-artificial/06-mitigacion-de-alucinaciones.md",
-      "destino": "conceptos/fundamentos/dato.md",
-      "tipo": "menciona",
-      "peso": 22
-    },
-    {
-      "origen": "inteligencia-artificial/06-mitigacion-de-alucinaciones.md",
+      "origen": "conceptos/fundamentos/dato.md",
       "destino": "conceptos/bases-de-datos/base-de-datos.md",
-      "tipo": "menciona",
-      "peso": 2
+      "tipo": "relacion",
+      "motivo": "dónde se almacenan los datos de forma organizada."
     },
     {
-      "origen": "inteligencia-artificial/06-mitigacion-de-alucinaciones.md",
-      "destino": "conceptos/web/api.md",
-      "tipo": "menciona",
-      "peso": 1
+      "origen": "conceptos/fundamentos/dato.md",
+      "destino": "conceptos/fundamentos/persistencia.md",
+      "tipo": "relacion",
+      "motivo": "cómo sobreviven los datos a la ejecución de un programa."
     },
     {
-      "origen": "inteligencia-artificial/06-mitigacion-de-alucinaciones.md",
-      "destino": "conceptos/inteligencia-artificial/base-de-conocimiento.md",
-      "tipo": "menciona",
-      "peso": 1
-    },
-    {
-      "origen": "inteligencia-artificial/06-mitigacion-de-alucinaciones.md",
-      "destino": "conceptos/inteligencia-artificial/prompt.md",
-      "tipo": "menciona",
-      "peso": 3
-    },
-    {
-      "origen": "inteligencia-artificial/07-llm-redes-neuronales-y-mcp.md",
-      "destino": "conceptos/inteligencia-artificial/llm.md",
-      "tipo": "menciona",
-      "peso": 18
-    },
-    {
-      "origen": "inteligencia-artificial/07-llm-redes-neuronales-y-mcp.md",
-      "destino": "conceptos/inteligencia-artificial/red-neuronal.md",
-      "tipo": "menciona",
-      "peso": 9
-    },
-    {
-      "origen": "inteligencia-artificial/07-llm-redes-neuronales-y-mcp.md",
-      "destino": "conceptos/inteligencia-artificial/mcp.md",
-      "tipo": "menciona",
-      "peso": 23
-    },
-    {
-      "origen": "inteligencia-artificial/07-llm-redes-neuronales-y-mcp.md",
-      "destino": "conceptos/fundamentos/dato.md",
-      "tipo": "menciona",
-      "peso": 17
-    },
-    {
-      "origen": "inteligencia-artificial/07-llm-redes-neuronales-y-mcp.md",
-      "destino": "conceptos/inteligencia-artificial/prompt.md",
-      "tipo": "menciona",
-      "peso": 4
-    },
-    {
-      "origen": "inteligencia-artificial/07-llm-redes-neuronales-y-mcp.md",
-      "destino": "conceptos/ingenieria/escalabilidad.md",
-      "tipo": "menciona",
-      "peso": 2
-    },
-    {
-      "origen": "inteligencia-artificial/07-llm-redes-neuronales-y-mcp.md",
+      "origen": "conceptos/fundamentos/persistencia.md",
       "destino": "conceptos/bases-de-datos/base-de-datos.md",
-      "tipo": "menciona",
-      "peso": 1
+      "tipo": "relacion",
+      "motivo": "el medio de persistencia más usado en aplicaciones."
     },
     {
-      "origen": "inteligencia-artificial/07-llm-redes-neuronales-y-mcp.md",
-      "destino": "conceptos/web/modelo-cliente-servidor.md",
-      "tipo": "menciona",
-      "peso": 1
-    },
-    {
-      "origen": "inteligencia-artificial/07-llm-redes-neuronales-y-mcp.md",
-      "destino": "conceptos/inteligencia-artificial/function-calling.md",
-      "tipo": "menciona",
-      "peso": 3
-    },
-    {
-      "origen": "inteligencia-artificial/08-refactorizacion-asistida-por-ia.md",
-      "destino": "conceptos/inteligencia-artificial/llm.md",
-      "tipo": "menciona",
-      "peso": 8
-    },
-    {
-      "origen": "inteligencia-artificial/08-refactorizacion-asistida-por-ia.md",
+      "origen": "conceptos/fundamentos/persistencia.md",
       "destino": "conceptos/fundamentos/dato.md",
-      "tipo": "menciona",
-      "peso": 4
+      "tipo": "relacion",
+      "motivo": "la unidad que se persiste."
     },
     {
-      "origen": "inteligencia-artificial/08-refactorizacion-asistida-por-ia.md",
-      "destino": "conceptos/inteligencia-artificial/prompt.md",
-      "tipo": "menciona",
-      "peso": 1
+      "origen": "conceptos/fundamentos/variable-de-entorno.md",
+      "destino": "conceptos/nodejs/dotenv.md",
+      "tipo": "relacion"
     },
     {
-      "origen": "inteligencia-artificial/08-refactorizacion-asistida-por-ia.md",
-      "destino": "conceptos/inteligencia-artificial/function-calling.md",
-      "tipo": "menciona",
-      "peso": 9
-    },
-    {
-      "origen": "inteligencia-artificial/08-refactorizacion-asistida-por-ia.md",
-      "destino": "conceptos/web/api.md",
-      "tipo": "menciona",
-      "peso": 3
-    },
-    {
-      "origen": "inteligencia-artificial/08-refactorizacion-asistida-por-ia.md",
-      "destino": "conceptos/bases-de-datos/base-de-datos.md",
-      "tipo": "menciona",
-      "peso": 1
-    },
-    {
-      "origen": "inteligencia-artificial/08-refactorizacion-asistida-por-ia.md",
-      "destino": "conceptos/inteligencia-artificial/mcp.md",
-      "tipo": "menciona",
-      "peso": 2
-    },
-    {
-      "origen": "inteligencia-artificial/09-testeo-automatizado-con-ia-y-pocketflow.md",
-      "destino": "conceptos/inteligencia-artificial/function-calling.md",
-      "tipo": "menciona",
-      "peso": 3
-    },
-    {
-      "origen": "inteligencia-artificial/09-testeo-automatizado-con-ia-y-pocketflow.md",
-      "destino": "conceptos/inteligencia-artificial/llm.md",
-      "tipo": "menciona",
-      "peso": 5
-    },
-    {
-      "origen": "inteligencia-artificial/09-testeo-automatizado-con-ia-y-pocketflow.md",
-      "destino": "conceptos/fundamentos/dato.md",
-      "tipo": "menciona",
-      "peso": 11
-    },
-    {
-      "origen": "inteligencia-artificial/09-testeo-automatizado-con-ia-y-pocketflow.md",
-      "destino": "conceptos/bases-de-datos/estructura/tabla.md",
-      "tipo": "menciona",
-      "peso": 2
-    },
-    {
-      "origen": "inteligencia-artificial/09-testeo-automatizado-con-ia-y-pocketflow.md",
-      "destino": "conceptos/web/api.md",
-      "tipo": "menciona",
-      "peso": 1
-    },
-    {
-      "origen": "inteligencia-artificial/09-testeo-automatizado-con-ia-y-pocketflow.md",
-      "destino": "conceptos/ingenieria/testing.md",
-      "tipo": "menciona",
-      "peso": 3
-    },
-    {
-      "origen": "inteligencia-artificial/09-testeo-automatizado-con-ia-y-pocketflow.md",
+      "origen": "conceptos/fundamentos/variable-de-entorno.md",
       "destino": "conceptos/nodejs/nodejs.md",
-      "tipo": "menciona",
-      "peso": 4
+      "tipo": "relacion",
+      "motivo": "el entorno cuyos valores se leen desde `process.env`."
     },
     {
-      "origen": "inteligencia-artificial/09-testeo-automatizado-con-ia-y-pocketflow.md",
-      "destino": "conceptos/nodejs/npm.md",
-      "tipo": "menciona",
-      "peso": 1
+      "origen": "conceptos/ingenieria/dto.md",
+      "destino": "conceptos/ingenieria/patron-de-diseno.md",
+      "tipo": "relacion",
+      "motivo": "la categoría general a la que pertenece."
     },
     {
-      "origen": "express/01-introduccion-nodejs-expressjs.md",
-      "destino": "conceptos/nodejs/nodejs.md",
-      "tipo": "menciona",
-      "peso": 20
+      "origen": "conceptos/ingenieria/dto.md",
+      "destino": "conceptos/ingenieria/validacion-de-datos.md",
+      "tipo": "relacion",
+      "motivo": "comprueba los datos antes de construir el DTO."
     },
     {
-      "origen": "express/01-introduccion-nodejs-expressjs.md",
-      "destino": "conceptos/web/express.md",
-      "tipo": "menciona",
-      "peso": 17
+      "origen": "conceptos/ingenieria/escalabilidad.md",
+      "destino": "conceptos/acceso-a-datos/pool-de-conexiones.md",
+      "tipo": "relacion"
     },
     {
-      "origen": "express/01-introduccion-nodejs-expressjs.md",
-      "destino": "conceptos/bases-de-datos/base-de-datos.md",
-      "tipo": "menciona",
-      "peso": 3
+      "origen": "conceptos/ingenieria/escalabilidad.md",
+      "destino": "conceptos/bases-de-datos/estructura/indice-bd.md",
+      "tipo": "relacion"
     },
     {
-      "origen": "express/01-introduccion-nodejs-expressjs.md",
-      "destino": "conceptos/web/api.md",
-      "tipo": "menciona",
-      "peso": 1
+      "origen": "conceptos/ingenieria/escalabilidad.md",
+      "destino": "conceptos/fundamentos/persistencia.md",
+      "tipo": "relacion",
+      "motivo": "cómo el estado se guarda fuera del proceso."
     },
     {
-      "origen": "express/01-introduccion-nodejs-expressjs.md",
-      "destino": "conceptos/nodejs/npm.md",
-      "tipo": "menciona",
-      "peso": 6
+      "origen": "conceptos/ingenieria/manejo-centralizado-de-errores.md",
+      "destino": "conceptos/web/codigo-de-estado-http.md",
+      "tipo": "relacion",
+      "motivo": "los códigos que el manejador devuelve."
     },
     {
-      "origen": "express/01-introduccion-nodejs-expressjs.md",
-      "destino": "conceptos/nodejs/nvm.md",
-      "tipo": "menciona",
-      "peso": 6
-    },
-    {
-      "origen": "express/01-introduccion-nodejs-expressjs.md",
-      "destino": "conceptos/web/modelo-cliente-servidor.md",
-      "tipo": "menciona",
-      "peso": 4
-    },
-    {
-      "origen": "express/01-introduccion-nodejs-expressjs.md",
+      "origen": "conceptos/ingenieria/manejo-centralizado-de-errores.md",
       "destino": "conceptos/web/middleware.md",
-      "tipo": "menciona",
-      "peso": 17
+      "tipo": "relacion"
+    },
+    {
+      "origen": "conceptos/ingenieria/patron-de-diseno.md",
+      "destino": "conceptos/ingenieria/dto.md",
+      "tipo": "relacion"
+    },
+    {
+      "origen": "conceptos/ingenieria/patron-de-diseno.md",
+      "destino": "conceptos/ingenieria/solid.md",
+      "tipo": "relacion",
+      "motivo": "los principios que muchos patrones ayudan a cumplir."
+    },
+    {
+      "origen": "conceptos/ingenieria/sanitizacion-de-datos.md",
+      "destino": "conceptos/ingenieria/validacion-de-datos.md",
+      "tipo": "relacion"
+    },
+    {
+      "origen": "conceptos/ingenieria/sanitizacion-de-datos.md",
+      "destino": "conceptos/web/express-validator.md",
+      "tipo": "relacion",
+      "motivo": "una biblioteca que incluye sanitizadores."
+    },
+    {
+      "origen": "conceptos/ingenieria/solid.md",
+      "destino": "conceptos/ingenieria/patron-de-diseno.md",
+      "tipo": "relacion",
+      "motivo": "soluciones que suelen aplicar estos principios."
+    },
+    {
+      "origen": "conceptos/ingenieria/solid.md",
+      "destino": "conceptos/programacion/poo.md",
+      "tipo": "relacion",
+      "motivo": "el paradigma para el que se formularon."
+    },
+    {
+      "origen": "conceptos/ingenieria/testing.md",
+      "destino": "conceptos/ingenieria/solid.md",
+      "tipo": "relacion",
+      "motivo": "el código con responsabilidades separadas es más fácil de probar."
+    },
+    {
+      "origen": "conceptos/ingenieria/testing.md",
+      "destino": "conceptos/ingenieria/validacion-de-datos.md",
+      "tipo": "relacion",
+      "motivo": "una de las reglas más útiles de verificar con pruebas."
+    },
+    {
+      "origen": "conceptos/ingenieria/validacion-de-datos.md",
+      "destino": "conceptos/ingenieria/sanitizacion-de-datos.md",
+      "tipo": "relacion",
+      "motivo": "transforma los datos antes de validarlos."
+    },
+    {
+      "origen": "conceptos/ingenieria/validacion-de-datos.md",
+      "destino": "conceptos/web/express-validator.md",
+      "tipo": "relacion",
+      "motivo": "una biblioteca que declara estas reglas en Express."
+    },
+    {
+      "origen": "conceptos/inteligencia-artificial/alucinacion.md",
+      "destino": "conceptos/inteligencia-artificial/function-calling.md",
+      "tipo": "relacion"
+    },
+    {
+      "origen": "conceptos/inteligencia-artificial/alucinacion.md",
+      "destino": "conceptos/inteligencia-artificial/llm.md",
+      "tipo": "relacion",
+      "motivo": "el tipo de modelo donde ocurre el fenómeno."
+    },
+    {
+      "origen": "conceptos/inteligencia-artificial/alucinacion.md",
+      "destino": "conceptos/inteligencia-artificial/prompt.md",
+      "tipo": "relacion"
+    },
+    {
+      "origen": "conceptos/inteligencia-artificial/base-de-conocimiento.md",
+      "destino": "conceptos/bases-de-datos/base-de-datos.md",
+      "tipo": "relacion"
+    },
+    {
+      "origen": "conceptos/inteligencia-artificial/base-de-conocimiento.md",
+      "destino": "conceptos/inteligencia-artificial/motor-de-inferencia.md",
+      "tipo": "relacion"
+    },
+    {
+      "origen": "conceptos/inteligencia-artificial/base-de-conocimiento.md",
+      "destino": "conceptos/inteligencia-artificial/sistema-experto.md",
+      "tipo": "relacion"
+    },
+    {
+      "origen": "conceptos/inteligencia-artificial/function-calling.md",
+      "destino": "conceptos/inteligencia-artificial/alucinacion.md",
+      "tipo": "relacion",
+      "motivo": "el riesgo que se reduce al consultar datos reales."
+    },
+    {
+      "origen": "conceptos/inteligencia-artificial/function-calling.md",
+      "destino": "conceptos/inteligencia-artificial/mcp.md",
+      "tipo": "relacion",
+      "motivo": "un protocolo que estandariza estas herramientas."
+    },
+    {
+      "origen": "conceptos/inteligencia-artificial/llm.md",
+      "destino": "conceptos/inteligencia-artificial/alucinacion.md",
+      "tipo": "relacion"
+    },
+    {
+      "origen": "conceptos/inteligencia-artificial/llm.md",
+      "destino": "conceptos/inteligencia-artificial/function-calling.md",
+      "tipo": "relacion"
+    },
+    {
+      "origen": "conceptos/inteligencia-artificial/llm.md",
+      "destino": "conceptos/inteligencia-artificial/mcp.md",
+      "tipo": "relacion"
+    },
+    {
+      "origen": "conceptos/inteligencia-artificial/llm.md",
+      "destino": "conceptos/inteligencia-artificial/prompt.md",
+      "tipo": "relacion"
+    },
+    {
+      "origen": "conceptos/inteligencia-artificial/llm.md",
+      "destino": "conceptos/inteligencia-artificial/red-neuronal.md",
+      "tipo": "relacion"
+    },
+    {
+      "origen": "conceptos/inteligencia-artificial/mcp.md",
+      "destino": "conceptos/inteligencia-artificial/function-calling.md",
+      "tipo": "relacion"
+    },
+    {
+      "origen": "conceptos/inteligencia-artificial/mcp.md",
+      "destino": "conceptos/inteligencia-artificial/llm.md",
+      "tipo": "relacion",
+      "motivo": "el modelo que se conecta a las herramientas."
+    },
+    {
+      "origen": "conceptos/inteligencia-artificial/motor-de-inferencia.md",
+      "destino": "conceptos/inteligencia-artificial/base-de-conocimiento.md",
+      "tipo": "relacion"
+    },
+    {
+      "origen": "conceptos/inteligencia-artificial/motor-de-inferencia.md",
+      "destino": "conceptos/inteligencia-artificial/sistema-experto.md",
+      "tipo": "relacion"
+    },
+    {
+      "origen": "conceptos/inteligencia-artificial/prompt.md",
+      "destino": "conceptos/inteligencia-artificial/alucinacion.md",
+      "tipo": "relacion"
+    },
+    {
+      "origen": "conceptos/inteligencia-artificial/prompt.md",
+      "destino": "conceptos/inteligencia-artificial/llm.md",
+      "tipo": "relacion",
+      "motivo": "el modelo que recibe el prompt."
+    },
+    {
+      "origen": "conceptos/inteligencia-artificial/red-neuronal.md",
+      "destino": "conceptos/inteligencia-artificial/llm.md",
+      "tipo": "relacion"
+    },
+    {
+      "origen": "conceptos/inteligencia-artificial/red-neuronal.md",
+      "destino": "conceptos/inteligencia-artificial/sistema-experto.md",
+      "tipo": "relacion",
+      "motivo": "un enfoque anterior, basado en reglas explícitas."
+    },
+    {
+      "origen": "conceptos/inteligencia-artificial/sistema-experto.md",
+      "destino": "conceptos/inteligencia-artificial/base-de-conocimiento.md",
+      "tipo": "relacion"
+    },
+    {
+      "origen": "conceptos/inteligencia-artificial/sistema-experto.md",
+      "destino": "conceptos/inteligencia-artificial/motor-de-inferencia.md",
+      "tipo": "relacion"
+    },
+    {
+      "origen": "conceptos/inteligencia-artificial/sistema-experto.md",
+      "destino": "conceptos/inteligencia-artificial/red-neuronal.md",
+      "tipo": "relacion",
+      "motivo": "el enfoque actual, que aprende patrones en lugar de seguir reglas explícitas."
+    },
+    {
+      "origen": "conceptos/motores/mysql.md",
+      "destino": "conceptos/acceso-a-datos/controlador-de-base-de-datos.md",
+      "tipo": "relacion"
+    },
+    {
+      "origen": "conceptos/motores/mysql.md",
+      "destino": "conceptos/bases-de-datos/sgbd.md",
+      "tipo": "relacion",
+      "motivo": "la categoría general a la que pertenece."
+    },
+    {
+      "origen": "conceptos/motores/mysql.md",
+      "destino": "conceptos/sql/sql.md",
+      "tipo": "relacion"
+    },
+    {
+      "origen": "conceptos/motores/postgresql.md",
+      "destino": "conceptos/bases-de-datos/sgbd.md",
+      "tipo": "relacion",
+      "motivo": "la categoría general a la que pertenece."
+    },
+    {
+      "origen": "conceptos/motores/postgresql.md",
+      "destino": "conceptos/formatos/json.md",
+      "tipo": "relacion"
+    },
+    {
+      "origen": "conceptos/motores/postgresql.md",
+      "destino": "conceptos/sql/sql.md",
+      "tipo": "relacion"
+    },
+    {
+      "origen": "conceptos/nodejs/dotenv.md",
+      "destino": "conceptos/fundamentos/variable-de-entorno.md",
+      "tipo": "relacion",
+      "motivo": "el concepto que dotenv implementa."
+    },
+    {
+      "origen": "conceptos/nodejs/dotenv.md",
+      "destino": "conceptos/nodejs/nodejs.md",
+      "tipo": "relacion",
+      "motivo": "el entorno que lee `process.env`."
+    },
+    {
+      "origen": "conceptos/nodejs/nodejs.md",
+      "destino": "conceptos/nodejs/npm.md",
+      "tipo": "relacion"
+    },
+    {
+      "origen": "conceptos/nodejs/nodejs.md",
+      "destino": "conceptos/nodejs/nvm.md",
+      "tipo": "relacion",
+      "motivo": "cómo instalar y cambiar entre versiones de Node.js."
+    },
+    {
+      "origen": "conceptos/nodejs/nodejs.md",
+      "destino": "conceptos/web/express.md",
+      "tipo": "relacion",
+      "motivo": "el marco de trabajo más usado sobre Node.js."
+    },
+    {
+      "origen": "conceptos/nodejs/nodemon.md",
+      "destino": "conceptos/nodejs/nodejs.md",
+      "tipo": "relacion",
+      "motivo": "el entorno que nodemon observa y reinicia."
+    },
+    {
+      "origen": "conceptos/nodejs/nodemon.md",
+      "destino": "conceptos/nodejs/npm.md",
+      "tipo": "relacion",
+      "motivo": "el gestor que instala nodemon y ejecuta sus scripts."
+    },
+    {
+      "origen": "conceptos/nodejs/npm.md",
+      "destino": "conceptos/nodejs/nodejs.md",
+      "tipo": "relacion",
+      "motivo": "el entorno para el que se usa npm."
+    },
+    {
+      "origen": "conceptos/nodejs/npm.md",
+      "destino": "conceptos/nodejs/nodemon.md",
+      "tipo": "relacion",
+      "motivo": "una dependencia de desarrollo típica."
+    },
+    {
+      "origen": "conceptos/nodejs/nvm.md",
+      "destino": "conceptos/nodejs/nodejs.md",
+      "tipo": "relacion",
+      "motivo": "la herramienta cuyas versiones administra."
+    },
+    {
+      "origen": "conceptos/nodejs/nvm.md",
+      "destino": "conceptos/nodejs/npm.md",
+      "tipo": "relacion",
+      "motivo": "el gestor de paquetes que viene con cada versión."
+    },
+    {
+      "origen": "conceptos/programacion/herencia.md",
+      "destino": "conceptos/ingenieria/solid.md",
+      "tipo": "relacion",
+      "motivo": "el principio de sustitución de Liskov define cuándo una herencia es correcta."
+    },
+    {
+      "origen": "conceptos/programacion/herencia.md",
+      "destino": "conceptos/programacion/polimorfismo.md",
+      "tipo": "relacion",
+      "motivo": "lo que se consigue al sobrescribir métodos heredados."
+    },
+    {
+      "origen": "conceptos/programacion/polimorfismo.md",
+      "destino": "conceptos/programacion/herencia.md",
+      "tipo": "relacion",
+      "motivo": "una de las formas de lograr polimorfismo."
+    },
+    {
+      "origen": "conceptos/programacion/polimorfismo.md",
+      "destino": "conceptos/programacion/poo.md",
+      "tipo": "relacion",
+      "motivo": "el paradigma al que pertenece."
+    },
+    {
+      "origen": "conceptos/programacion/poo.md",
+      "destino": "conceptos/ingenieria/solid.md",
+      "tipo": "relacion",
+      "motivo": "criterios para diseñar clases que se mantengan bien con el tiempo."
+    },
+    {
+      "origen": "conceptos/programacion/poo.md",
+      "destino": "conceptos/programacion/herencia.md",
+      "tipo": "relacion"
+    },
+    {
+      "origen": "conceptos/programacion/poo.md",
+      "destino": "conceptos/programacion/polimorfismo.md",
+      "tipo": "relacion"
+    },
+    {
+      "origen": "conceptos/sql/crud.md",
+      "destino": "conceptos/sql/sql.md",
+      "tipo": "relacion",
+      "motivo": "el lenguaje que implementa las operaciones."
+    },
+    {
+      "origen": "conceptos/sql/crud.md",
+      "destino": "conceptos/web/endpoint.md",
+      "tipo": "relacion",
+      "motivo": "donde las operaciones CRUD se exponen en una API."
+    },
+    {
+      "origen": "conceptos/sql/cte.md",
+      "destino": "conceptos/sql/funcion-de-ventana.md",
+      "tipo": "relacion",
+      "motivo": "a menudo se combinan con CTE para preparar los datos."
+    },
+    {
+      "origen": "conceptos/sql/cte.md",
+      "destino": "conceptos/sql/join.md",
+      "tipo": "relacion",
+      "motivo": "la forma habitual de combinar la CTE con otras tablas."
+    },
+    {
+      "origen": "conceptos/sql/evento-programado.md",
+      "destino": "conceptos/motores/mysql.md",
+      "tipo": "relacion",
+      "motivo": "el motor donde el Event Scheduler está integrado."
+    },
+    {
+      "origen": "conceptos/sql/evento-programado.md",
+      "destino": "conceptos/sql/trigger.md",
+      "tipo": "relacion",
+      "motivo": "la alternativa cuando la tarea depende de un cambio en los datos."
+    },
+    {
+      "origen": "conceptos/sql/funcion-de-ventana.md",
+      "destino": "conceptos/sql/cte.md",
+      "tipo": "relacion",
+      "motivo": "suelen usarse juntas para preparar los datos."
+    },
+    {
+      "origen": "conceptos/sql/funcion-de-ventana.md",
+      "destino": "conceptos/sql/sql.md",
+      "tipo": "relacion",
+      "motivo": "el lenguaje en el que se escriben."
+    },
+    {
+      "origen": "conceptos/sql/join.md",
+      "destino": "conceptos/bases-de-datos/estructura/llave-foranea.md",
+      "tipo": "relacion"
+    },
+    {
+      "origen": "conceptos/sql/join.md",
+      "destino": "conceptos/sql/sql.md",
+      "tipo": "relacion",
+      "motivo": "el lenguaje en el que se escribe."
+    },
+    {
+      "origen": "conceptos/sql/procedimiento-almacenado.md",
+      "destino": "conceptos/motores/mysql.md",
+      "tipo": "relacion",
+      "motivo": "el ejemplo usa sintaxis propia de MySQL."
+    },
+    {
+      "origen": "conceptos/sql/procedimiento-almacenado.md",
+      "destino": "conceptos/motores/postgresql.md",
+      "tipo": "relacion",
+      "motivo": "lo soporta con sintaxis propia."
+    },
+    {
+      "origen": "conceptos/sql/procedimiento-almacenado.md",
+      "destino": "conceptos/sql/trigger.md",
+      "tipo": "relacion",
+      "motivo": "código que se ejecuta de forma automática, no por una llamada explícita."
+    },
+    {
+      "origen": "conceptos/sql/sql.md",
+      "destino": "conceptos/bases-de-datos/base-de-datos-relacional.md",
+      "tipo": "relacion",
+      "motivo": "el modelo para el que se diseñó SQL."
+    },
+    {
+      "origen": "conceptos/sql/sql.md",
+      "destino": "conceptos/sql/crud.md",
+      "tipo": "relacion",
+      "motivo": "las cuatro operaciones básicas que se expresan en SQL."
+    },
+    {
+      "origen": "conceptos/sql/trigger.md",
+      "destino": "conceptos/sql/evento-programado.md",
+      "tipo": "relacion",
+      "motivo": "se ejecuta según el tiempo, no según cambios en los datos."
+    },
+    {
+      "origen": "conceptos/sql/trigger.md",
+      "destino": "conceptos/sql/procedimiento-almacenado.md",
+      "tipo": "relacion",
+      "motivo": "se ejecuta cuando alguien lo invoca."
+    },
+    {
+      "origen": "conceptos/web/api.md",
+      "destino": "conceptos/web/http.md",
+      "tipo": "relacion",
+      "motivo": "el protocolo sobre el que se construyen la mayoría de las APIs web."
+    },
+    {
+      "origen": "conceptos/web/api.md",
+      "destino": "conceptos/web/modelo-cliente-servidor.md",
+      "tipo": "relacion",
+      "motivo": "la arquitectura en la que una API opera."
+    },
+    {
+      "origen": "conceptos/web/codigo-de-estado-http.md",
+      "destino": "conceptos/ingenieria/manejo-centralizado-de-errores.md",
+      "tipo": "relacion",
+      "motivo": "cómo asignar el código a cada error."
+    },
+    {
+      "origen": "conceptos/web/codigo-de-estado-http.md",
+      "destino": "conceptos/web/http.md",
+      "tipo": "relacion",
+      "motivo": "el protocolo que transporta el código."
+    },
+    {
+      "origen": "conceptos/web/dom.md",
+      "destino": "conceptos/formatos/json.md",
+      "tipo": "relacion",
+      "motivo": "un formato que el cliente suele recibir del servidor para actualizar el DOM."
+    },
+    {
+      "origen": "conceptos/web/dom.md",
+      "destino": "conceptos/web/modelo-cliente-servidor.md",
+      "tipo": "relacion",
+      "motivo": "el DOM pertenece al lado del cliente."
+    },
+    {
+      "origen": "conceptos/web/encabezado-http.md",
+      "destino": "conceptos/web/http.md",
+      "tipo": "relacion",
+      "motivo": "el protocolo que define los encabezados."
+    },
+    {
+      "origen": "conceptos/web/encabezado-http.md",
+      "destino": "conceptos/web/parametro-de-ruta.md",
+      "tipo": "relacion",
+      "motivo": "otra forma de recibir información desde la petición."
+    },
+    {
+      "origen": "conceptos/web/endpoint.md",
+      "destino": "conceptos/sql/crud.md",
+      "tipo": "relacion",
+      "motivo": "las operaciones que suelen exponerse como endpoints."
+    },
+    {
+      "origen": "conceptos/web/endpoint.md",
+      "destino": "conceptos/web/parametro-de-ruta.md",
+      "tipo": "relacion",
+      "motivo": "la forma de capturar valores variables en la ruta."
+    },
+    {
+      "origen": "conceptos/web/express-validator.md",
+      "destino": "conceptos/ingenieria/sanitizacion-de-datos.md",
+      "tipo": "relacion"
+    },
+    {
+      "origen": "conceptos/web/express-validator.md",
+      "destino": "conceptos/ingenieria/validacion-de-datos.md",
+      "tipo": "relacion"
+    },
+    {
+      "origen": "conceptos/web/express-validator.md",
+      "destino": "conceptos/web/middleware.md",
+      "tipo": "relacion",
+      "motivo": "la forma en que se integra en la ruta."
+    },
+    {
+      "origen": "conceptos/web/express.md",
+      "destino": "conceptos/nodejs/nodejs.md",
+      "tipo": "relacion",
+      "motivo": "el entorno sobre el que se ejecuta Express."
+    },
+    {
+      "origen": "conceptos/web/express.md",
+      "destino": "conceptos/web/endpoint.md",
+      "tipo": "relacion"
+    },
+    {
+      "origen": "conceptos/web/express.md",
+      "destino": "conceptos/web/express-validator.md",
+      "tipo": "relacion",
+      "motivo": "una biblioteca de validación que se integra con Express."
+    },
+    {
+      "origen": "conceptos/web/express.md",
+      "destino": "conceptos/web/middleware.md",
+      "tipo": "relacion"
+    },
+    {
+      "origen": "conceptos/web/express.md",
+      "destino": "conceptos/web/router.md",
+      "tipo": "relacion"
+    },
+    {
+      "origen": "conceptos/web/http.md",
+      "destino": "conceptos/web/codigo-de-estado-http.md",
+      "tipo": "relacion"
+    },
+    {
+      "origen": "conceptos/web/http.md",
+      "destino": "conceptos/web/encabezado-http.md",
+      "tipo": "relacion",
+      "motivo": "los metadatos que acompañan cada mensaje."
+    },
+    {
+      "origen": "conceptos/web/http.md",
+      "destino": "conceptos/web/endpoint.md",
+      "tipo": "relacion",
+      "motivo": "la combinación de método y ruta que atiende el servidor."
+    },
+    {
+      "origen": "conceptos/web/middleware.md",
+      "destino": "conceptos/ingenieria/manejo-centralizado-de-errores.md",
+      "tipo": "relacion",
+      "motivo": "un middleware especial con cuatro parámetros."
+    },
+    {
+      "origen": "conceptos/web/middleware.md",
+      "destino": "conceptos/web/router.md",
+      "tipo": "relacion",
+      "motivo": "agrupa rutas que se apoyan en los mismos middlewares."
+    },
+    {
+      "origen": "conceptos/web/modelo-cliente-servidor.md",
+      "destino": "conceptos/web/api.md",
+      "tipo": "relacion",
+      "motivo": "la interfaz que el servidor ofrece a sus clientes."
+    },
+    {
+      "origen": "conceptos/web/modelo-cliente-servidor.md",
+      "destino": "conceptos/web/http.md",
+      "tipo": "relacion",
+      "motivo": "el protocolo que transporta cada solicitud y respuesta."
+    },
+    {
+      "origen": "conceptos/web/parametro-de-ruta.md",
+      "destino": "conceptos/web/encabezado-http.md",
+      "tipo": "relacion",
+      "motivo": "otra forma de recibir datos desde el cliente."
+    },
+    {
+      "origen": "conceptos/web/parametro-de-ruta.md",
+      "destino": "conceptos/web/endpoint.md",
+      "tipo": "relacion",
+      "motivo": "la ruta en la que se define el parámetro."
+    },
+    {
+      "origen": "conceptos/web/router.md",
+      "destino": "conceptos/web/endpoint.md",
+      "tipo": "relacion",
+      "motivo": "las rutas que agrupa el router."
+    },
+    {
+      "origen": "conceptos/web/router.md",
+      "destino": "conceptos/web/express.md",
+      "tipo": "relacion",
+      "motivo": "el marco de trabajo que implementa los routers."
     },
     {
       "origen": "express/01-introduccion-nodejs-expressjs.md",
-      "destino": "conceptos/nodejs/nodemon.md",
-      "tipo": "menciona",
-      "peso": 7
+      "destino": "conceptos/bases-de-datos/base-de-datos.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "express/01-introduccion-nodejs-expressjs.md",
+      "destino": "conceptos/bases-de-datos/sgbd.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "express/01-introduccion-nodejs-expressjs.md",
+      "destino": "conceptos/formatos/json.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "express/01-introduccion-nodejs-expressjs.md",
+      "destino": "conceptos/fundamentos/persistencia.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "express/01-introduccion-nodejs-expressjs.md",
+      "destino": "conceptos/ingenieria/escalabilidad.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "express/01-introduccion-nodejs-expressjs.md",
+      "destino": "conceptos/motores/mysql.md",
+      "tipo": "desarrolla"
     },
     {
       "origen": "express/01-introduccion-nodejs-expressjs.md",
       "destino": "conceptos/nodejs/dotenv.md",
-      "tipo": "menciona",
-      "peso": 5
+      "tipo": "desarrolla"
     },
     {
       "origen": "express/01-introduccion-nodejs-expressjs.md",
-      "destino": "conceptos/web/http.md",
-      "tipo": "menciona",
-      "peso": 9
+      "destino": "conceptos/nodejs/nodejs.md",
+      "tipo": "desarrolla"
     },
     {
       "origen": "express/01-introduccion-nodejs-expressjs.md",
-      "destino": "conceptos/fundamentos/dato.md",
-      "tipo": "menciona",
-      "peso": 3
+      "destino": "conceptos/nodejs/nodemon.md",
+      "tipo": "desarrolla"
     },
     {
       "origen": "express/01-introduccion-nodejs-expressjs.md",
-      "destino": "conceptos/formatos/json.md",
-      "tipo": "menciona",
-      "peso": 2
+      "destino": "conceptos/nodejs/npm.md",
+      "tipo": "desarrolla"
     },
     {
       "origen": "express/01-introduccion-nodejs-expressjs.md",
-      "destino": "conceptos/motores/mysql.md",
-      "tipo": "menciona",
-      "peso": 3
+      "destino": "conceptos/nodejs/nvm.md",
+      "tipo": "desarrolla"
     },
     {
       "origen": "express/01-introduccion-nodejs-expressjs.md",
-      "destino": "conceptos/fundamentos/persistencia.md",
-      "tipo": "menciona",
-      "peso": 4
-    },
-    {
-      "origen": "express/01-introduccion-nodejs-expressjs.md",
-      "destino": "conceptos/ingenieria/solid.md",
-      "tipo": "menciona",
-      "peso": 1
-    },
-    {
-      "origen": "express/01-introduccion-nodejs-expressjs.md",
-      "destino": "conceptos/bases-de-datos/sgbd.md",
-      "tipo": "menciona",
-      "peso": 1
-    },
-    {
-      "origen": "express/02-api-http-middlewares-routers.md",
-      "destino": "conceptos/web/api.md",
-      "tipo": "menciona",
-      "peso": 12
-    },
-    {
-      "origen": "express/02-api-http-middlewares-routers.md",
-      "destino": "conceptos/web/http.md",
-      "tipo": "menciona",
-      "peso": 11
-    },
-    {
-      "origen": "express/02-api-http-middlewares-routers.md",
-      "destino": "conceptos/web/middleware.md",
-      "tipo": "menciona",
-      "peso": 14
-    },
-    {
-      "origen": "express/02-api-http-middlewares-routers.md",
-      "destino": "conceptos/web/router.md",
-      "tipo": "menciona",
-      "peso": 10
-    },
-    {
-      "origen": "express/02-api-http-middlewares-routers.md",
       "destino": "conceptos/web/express.md",
-      "tipo": "menciona",
-      "peso": 11
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "express/01-introduccion-nodejs-expressjs.md",
+      "destino": "conceptos/web/middleware.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "express/01-introduccion-nodejs-expressjs.md",
+      "destino": "conceptos/web/modelo-cliente-servidor.md",
+      "tipo": "desarrolla"
     },
     {
       "origen": "express/02-api-http-middlewares-routers.md",
-      "destino": "conceptos/fundamentos/dato.md",
-      "tipo": "menciona",
-      "peso": 10
+      "destino": "conceptos/bases-de-datos/base-de-datos.md",
+      "tipo": "desarrolla"
     },
     {
       "origen": "express/02-api-http-middlewares-routers.md",
-      "destino": "conceptos/web/parametro-de-ruta.md",
-      "tipo": "menciona",
-      "peso": 4
+      "destino": "conceptos/formatos/json.md",
+      "tipo": "desarrolla"
     },
     {
       "origen": "express/02-api-http-middlewares-routers.md",
       "destino": "conceptos/formatos/xml.md",
-      "tipo": "menciona",
-      "peso": 2
+      "tipo": "desarrolla"
     },
     {
       "origen": "express/02-api-http-middlewares-routers.md",
-      "destino": "conceptos/formatos/json.md",
-      "tipo": "menciona",
-      "peso": 12
+      "destino": "conceptos/nodejs/nodejs.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "express/02-api-http-middlewares-routers.md",
+      "destino": "conceptos/web/api.md",
+      "tipo": "desarrolla"
     },
     {
       "origen": "express/02-api-http-middlewares-routers.md",
       "destino": "conceptos/web/codigo-de-estado-http.md",
-      "tipo": "menciona",
-      "peso": 2
+      "tipo": "desarrolla"
     },
     {
       "origen": "express/02-api-http-middlewares-routers.md",
       "destino": "conceptos/web/encabezado-http.md",
-      "tipo": "menciona",
-      "peso": 2
+      "tipo": "desarrolla"
     },
     {
       "origen": "express/02-api-http-middlewares-routers.md",
       "destino": "conceptos/web/endpoint.md",
-      "tipo": "menciona",
-      "peso": 4
+      "tipo": "desarrolla"
     },
     {
       "origen": "express/02-api-http-middlewares-routers.md",
-      "destino": "conceptos/nodejs/nodejs.md",
-      "tipo": "menciona",
-      "peso": 3
-    },
-    {
-      "origen": "express/02-api-http-middlewares-routers.md",
-      "destino": "conceptos/ingenieria/validacion-de-datos.md",
-      "tipo": "menciona",
-      "peso": 1
-    },
-    {
-      "origen": "express/02-api-http-middlewares-routers.md",
-      "destino": "conceptos/fundamentos/variable-de-entorno.md",
-      "tipo": "menciona",
-      "peso": 1
-    },
-    {
-      "origen": "express/02-api-http-middlewares-routers.md",
-      "destino": "conceptos/bases-de-datos/base-de-datos.md",
-      "tipo": "menciona",
-      "peso": 2
-    },
-    {
-      "origen": "express/02-api-http-middlewares-routers.md",
-      "destino": "conceptos/ingenieria/solid.md",
-      "tipo": "menciona",
-      "peso": 1
-    },
-    {
-      "origen": "express/02-api-http-middlewares-routers.md",
-      "destino": "conceptos/fundamentos/persistencia.md",
-      "tipo": "menciona",
-      "peso": 1
-    },
-    {
-      "origen": "express/02-api-http-middlewares-routers.md",
-      "destino": "conceptos/motores/mysql.md",
-      "tipo": "menciona",
-      "peso": 1
-    },
-    {
-      "origen": "express/03-conexion-nodejs-express-mysql.md",
-      "destino": "conceptos/nodejs/nodejs.md",
-      "tipo": "menciona",
-      "peso": 8
-    },
-    {
-      "origen": "express/03-conexion-nodejs-express-mysql.md",
       "destino": "conceptos/web/express.md",
-      "tipo": "menciona",
-      "peso": 6
+      "tipo": "desarrolla"
     },
     {
-      "origen": "express/03-conexion-nodejs-express-mysql.md",
-      "destino": "conceptos/motores/mysql.md",
-      "tipo": "menciona",
-      "peso": 20
+      "origen": "express/02-api-http-middlewares-routers.md",
+      "destino": "conceptos/web/http.md",
+      "tipo": "desarrolla"
     },
     {
-      "origen": "express/03-conexion-nodejs-express-mysql.md",
-      "destino": "conceptos/bases-de-datos/base-de-datos.md",
-      "tipo": "menciona",
-      "peso": 9
+      "origen": "express/02-api-http-middlewares-routers.md",
+      "destino": "conceptos/web/middleware.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "express/02-api-http-middlewares-routers.md",
+      "destino": "conceptos/web/parametro-de-ruta.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "express/02-api-http-middlewares-routers.md",
+      "destino": "conceptos/web/router.md",
+      "tipo": "desarrolla"
     },
     {
       "origen": "express/03-conexion-nodejs-express-mysql.md",
       "destino": "conceptos/acceso-a-datos/controlador-de-base-de-datos.md",
-      "tipo": "menciona",
-      "peso": 2
-    },
-    {
-      "origen": "express/03-conexion-nodejs-express-mysql.md",
-      "destino": "conceptos/fundamentos/variable-de-entorno.md",
-      "tipo": "menciona",
-      "peso": 2
-    },
-    {
-      "origen": "express/03-conexion-nodejs-express-mysql.md",
-      "destino": "conceptos/acceso-a-datos/pool-de-conexiones.md",
-      "tipo": "menciona",
-      "peso": 3
-    },
-    {
-      "origen": "express/03-conexion-nodejs-express-mysql.md",
-      "destino": "conceptos/sql/sql.md",
-      "tipo": "menciona",
-      "peso": 2
-    },
-    {
-      "origen": "express/03-conexion-nodejs-express-mysql.md",
-      "destino": "conceptos/bases-de-datos/estructura/tabla.md",
-      "tipo": "menciona",
-      "peso": 3
-    },
-    {
-      "origen": "express/03-conexion-nodejs-express-mysql.md",
-      "destino": "conceptos/fundamentos/dato.md",
-      "tipo": "menciona",
-      "peso": 6
-    },
-    {
-      "origen": "express/03-conexion-nodejs-express-mysql.md",
-      "destino": "conceptos/acceso-a-datos/prepared-statement.md",
-      "tipo": "menciona",
-      "peso": 1
+      "tipo": "desarrolla"
     },
     {
       "origen": "express/03-conexion-nodejs-express-mysql.md",
       "destino": "conceptos/acceso-a-datos/inyeccion-sql.md",
-      "tipo": "menciona",
-      "peso": 2
+      "tipo": "desarrolla"
     },
     {
       "origen": "express/03-conexion-nodejs-express-mysql.md",
-      "destino": "conceptos/fundamentos/persistencia.md",
-      "tipo": "menciona",
-      "peso": 2
+      "destino": "conceptos/acceso-a-datos/pool-de-conexiones.md",
+      "tipo": "desarrolla"
     },
     {
       "origen": "express/03-conexion-nodejs-express-mysql.md",
-      "destino": "conceptos/web/api.md",
-      "tipo": "menciona",
-      "peso": 3
-    },
-    {
-      "origen": "express/03-conexion-nodejs-express-mysql.md",
-      "destino": "conceptos/web/http.md",
-      "tipo": "menciona",
-      "peso": 1
-    },
-    {
-      "origen": "express/03-conexion-nodejs-express-mysql.md",
-      "destino": "conceptos/web/middleware.md",
-      "tipo": "menciona",
-      "peso": 1
-    },
-    {
-      "origen": "express/03-conexion-nodejs-express-mysql.md",
-      "destino": "conceptos/web/router.md",
-      "tipo": "menciona",
-      "peso": 2
-    },
-    {
-      "origen": "express/03-conexion-nodejs-express-mysql.md",
-      "destino": "conceptos/sql/crud.md",
-      "tipo": "menciona",
-      "peso": 1
+      "destino": "conceptos/acceso-a-datos/prepared-statement.md",
+      "tipo": "desarrolla"
     },
     {
       "origen": "express/03-conexion-nodejs-express-mysql.md",
       "destino": "conceptos/bases-de-datos/base-de-datos-relacional.md",
-      "tipo": "menciona",
-      "peso": 1
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "express/03-conexion-nodejs-express-mysql.md",
+      "destino": "conceptos/bases-de-datos/base-de-datos.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "express/03-conexion-nodejs-express-mysql.md",
+      "destino": "conceptos/bases-de-datos/estructura/tabla.md",
+      "tipo": "desarrolla"
     },
     {
       "origen": "express/03-conexion-nodejs-express-mysql.md",
       "destino": "conceptos/formatos/json.md",
-      "tipo": "menciona",
-      "peso": 1
+      "tipo": "desarrolla"
     },
     {
-      "origen": "express/04-dto-y-validacion-express.md",
-      "destino": "conceptos/ingenieria/dto.md",
-      "tipo": "menciona",
-      "peso": 16
+      "origen": "express/03-conexion-nodejs-express-mysql.md",
+      "destino": "conceptos/fundamentos/variable-de-entorno.md",
+      "tipo": "desarrolla"
     },
     {
-      "origen": "express/04-dto-y-validacion-express.md",
-      "destino": "conceptos/ingenieria/validacion-de-datos.md",
-      "tipo": "menciona",
-      "peso": 1
-    },
-    {
-      "origen": "express/04-dto-y-validacion-express.md",
-      "destino": "conceptos/nodejs/nodejs.md",
-      "tipo": "menciona",
-      "peso": 3
-    },
-    {
-      "origen": "express/04-dto-y-validacion-express.md",
-      "destino": "conceptos/web/express.md",
-      "tipo": "menciona",
-      "peso": 4
-    },
-    {
-      "origen": "express/04-dto-y-validacion-express.md",
-      "destino": "conceptos/web/api.md",
-      "tipo": "menciona",
-      "peso": 4
-    },
-    {
-      "origen": "express/04-dto-y-validacion-express.md",
-      "destino": "conceptos/fundamentos/dato.md",
-      "tipo": "menciona",
-      "peso": 16
-    },
-    {
-      "origen": "express/04-dto-y-validacion-express.md",
-      "destino": "conceptos/web/express-validator.md",
-      "tipo": "menciona",
-      "peso": 5
-    },
-    {
-      "origen": "express/04-dto-y-validacion-express.md",
-      "destino": "conceptos/ingenieria/manejo-centralizado-de-errores.md",
-      "tipo": "menciona",
-      "peso": 2
-    },
-    {
-      "origen": "express/04-dto-y-validacion-express.md",
-      "destino": "conceptos/ingenieria/patron-de-diseno.md",
-      "tipo": "menciona",
-      "peso": 2
-    },
-    {
-      "origen": "express/04-dto-y-validacion-express.md",
-      "destino": "conceptos/web/middleware.md",
-      "tipo": "menciona",
-      "peso": 8
-    },
-    {
-      "origen": "express/04-dto-y-validacion-express.md",
-      "destino": "conceptos/web/codigo-de-estado-http.md",
-      "tipo": "menciona",
-      "peso": 2
-    },
-    {
-      "origen": "express/04-dto-y-validacion-express.md",
-      "destino": "conceptos/web/http.md",
-      "tipo": "menciona",
-      "peso": 2
-    },
-    {
-      "origen": "express/04-dto-y-validacion-express.md",
-      "destino": "conceptos/web/router.md",
-      "tipo": "menciona",
-      "peso": 3
-    },
-    {
-      "origen": "express/04-dto-y-validacion-express.md",
-      "destino": "conceptos/fundamentos/persistencia.md",
-      "tipo": "menciona",
-      "peso": 1
-    },
-    {
-      "origen": "express/04-dto-y-validacion-express.md",
+      "origen": "express/03-conexion-nodejs-express-mysql.md",
       "destino": "conceptos/motores/mysql.md",
-      "tipo": "menciona",
-      "peso": 2
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "express/03-conexion-nodejs-express-mysql.md",
+      "destino": "conceptos/nodejs/nodejs.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "express/03-conexion-nodejs-express-mysql.md",
+      "destino": "conceptos/sql/crud.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "express/03-conexion-nodejs-express-mysql.md",
+      "destino": "conceptos/sql/sql.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "express/03-conexion-nodejs-express-mysql.md",
+      "destino": "conceptos/web/api.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "express/03-conexion-nodejs-express-mysql.md",
+      "destino": "conceptos/web/express.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "express/03-conexion-nodejs-express-mysql.md",
+      "destino": "conceptos/web/router.md",
+      "tipo": "desarrolla"
     },
     {
       "origen": "express/04-dto-y-validacion-express.md",
       "destino": "conceptos/bases-de-datos/estructura/tabla.md",
-      "tipo": "menciona",
-      "peso": 1
-    },
-    {
-      "origen": "express/04-dto-y-validacion-express.md",
-      "destino": "conceptos/ingenieria/solid.md",
-      "tipo": "menciona",
-      "peso": 1
+      "tipo": "desarrolla"
     },
     {
       "origen": "express/04-dto-y-validacion-express.md",
       "destino": "conceptos/formatos/json.md",
-      "tipo": "menciona",
-      "peso": 1
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "express/04-dto-y-validacion-express.md",
+      "destino": "conceptos/fundamentos/dato.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "express/04-dto-y-validacion-express.md",
+      "destino": "conceptos/ingenieria/dto.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "express/04-dto-y-validacion-express.md",
+      "destino": "conceptos/ingenieria/manejo-centralizado-de-errores.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "express/04-dto-y-validacion-express.md",
+      "destino": "conceptos/ingenieria/patron-de-diseno.md",
+      "tipo": "desarrolla"
     },
     {
       "origen": "express/04-dto-y-validacion-express.md",
       "destino": "conceptos/ingenieria/sanitizacion-de-datos.md",
-      "tipo": "menciona",
-      "peso": 1
+      "tipo": "desarrolla"
     },
+    {
+      "origen": "express/04-dto-y-validacion-express.md",
+      "destino": "conceptos/ingenieria/validacion-de-datos.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "express/04-dto-y-validacion-express.md",
+      "destino": "conceptos/web/api.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "express/04-dto-y-validacion-express.md",
+      "destino": "conceptos/web/codigo-de-estado-http.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "express/04-dto-y-validacion-express.md",
+      "destino": "conceptos/web/express-validator.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "express/04-dto-y-validacion-express.md",
+      "destino": "conceptos/web/express.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "express/04-dto-y-validacion-express.md",
+      "destino": "conceptos/web/middleware.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "express/04-dto-y-validacion-express.md",
+      "destino": "conceptos/web/router.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "inteligencia-artificial/01-redes-neuronales-y-sistemas-expertos.md",
+      "destino": "conceptos/bases-de-datos/estructura/tabla.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "inteligencia-artificial/01-redes-neuronales-y-sistemas-expertos.md",
+      "destino": "conceptos/inteligencia-artificial/base-de-conocimiento.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "inteligencia-artificial/01-redes-neuronales-y-sistemas-expertos.md",
+      "destino": "conceptos/inteligencia-artificial/motor-de-inferencia.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "inteligencia-artificial/01-redes-neuronales-y-sistemas-expertos.md",
+      "destino": "conceptos/inteligencia-artificial/red-neuronal.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "inteligencia-artificial/01-redes-neuronales-y-sistemas-expertos.md",
+      "destino": "conceptos/inteligencia-artificial/sistema-experto.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "inteligencia-artificial/02-evaluacion-de-modelos-ligeros-y-llm.md",
+      "destino": "conceptos/inteligencia-artificial/alucinacion.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "inteligencia-artificial/02-evaluacion-de-modelos-ligeros-y-llm.md",
+      "destino": "conceptos/inteligencia-artificial/base-de-conocimiento.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "inteligencia-artificial/02-evaluacion-de-modelos-ligeros-y-llm.md",
+      "destino": "conceptos/inteligencia-artificial/llm.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "inteligencia-artificial/02-evaluacion-de-modelos-ligeros-y-llm.md",
+      "destino": "conceptos/inteligencia-artificial/red-neuronal.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "inteligencia-artificial/03-prompts-responsables-y-verificaciones.md",
+      "destino": "conceptos/bases-de-datos/base-de-datos.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "inteligencia-artificial/03-prompts-responsables-y-verificaciones.md",
+      "destino": "conceptos/inteligencia-artificial/alucinacion.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "inteligencia-artificial/03-prompts-responsables-y-verificaciones.md",
+      "destino": "conceptos/inteligencia-artificial/llm.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "inteligencia-artificial/03-prompts-responsables-y-verificaciones.md",
+      "destino": "conceptos/inteligencia-artificial/prompt.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "inteligencia-artificial/05-fundamentos-de-ingenieria-de-prompts.md",
+      "destino": "conceptos/formatos/json.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "inteligencia-artificial/05-fundamentos-de-ingenieria-de-prompts.md",
+      "destino": "conceptos/fundamentos/dato.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "inteligencia-artificial/05-fundamentos-de-ingenieria-de-prompts.md",
+      "destino": "conceptos/ingenieria/testing.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "inteligencia-artificial/05-fundamentos-de-ingenieria-de-prompts.md",
+      "destino": "conceptos/inteligencia-artificial/llm.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "inteligencia-artificial/05-fundamentos-de-ingenieria-de-prompts.md",
+      "destino": "conceptos/inteligencia-artificial/prompt.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "inteligencia-artificial/06-mitigacion-de-alucinaciones.md",
+      "destino": "conceptos/bases-de-datos/base-de-datos.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "inteligencia-artificial/06-mitigacion-de-alucinaciones.md",
+      "destino": "conceptos/inteligencia-artificial/alucinacion.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "inteligencia-artificial/06-mitigacion-de-alucinaciones.md",
+      "destino": "conceptos/inteligencia-artificial/llm.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "inteligencia-artificial/06-mitigacion-de-alucinaciones.md",
+      "destino": "conceptos/inteligencia-artificial/prompt.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "inteligencia-artificial/07-llm-redes-neuronales-y-mcp.md",
+      "destino": "conceptos/bases-de-datos/base-de-datos.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "inteligencia-artificial/07-llm-redes-neuronales-y-mcp.md",
+      "destino": "conceptos/ingenieria/escalabilidad.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "inteligencia-artificial/07-llm-redes-neuronales-y-mcp.md",
+      "destino": "conceptos/inteligencia-artificial/function-calling.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "inteligencia-artificial/07-llm-redes-neuronales-y-mcp.md",
+      "destino": "conceptos/inteligencia-artificial/llm.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "inteligencia-artificial/07-llm-redes-neuronales-y-mcp.md",
+      "destino": "conceptos/inteligencia-artificial/mcp.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "inteligencia-artificial/07-llm-redes-neuronales-y-mcp.md",
+      "destino": "conceptos/inteligencia-artificial/prompt.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "inteligencia-artificial/07-llm-redes-neuronales-y-mcp.md",
+      "destino": "conceptos/inteligencia-artificial/red-neuronal.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "inteligencia-artificial/08-refactorizacion-asistida-por-ia.md",
+      "destino": "conceptos/bases-de-datos/base-de-datos.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "inteligencia-artificial/08-refactorizacion-asistida-por-ia.md",
+      "destino": "conceptos/fundamentos/dato.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "inteligencia-artificial/08-refactorizacion-asistida-por-ia.md",
+      "destino": "conceptos/inteligencia-artificial/function-calling.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "inteligencia-artificial/08-refactorizacion-asistida-por-ia.md",
+      "destino": "conceptos/inteligencia-artificial/llm.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "inteligencia-artificial/08-refactorizacion-asistida-por-ia.md",
+      "destino": "conceptos/inteligencia-artificial/mcp.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "inteligencia-artificial/09-testeo-automatizado-con-ia-y-pocketflow.md",
+      "destino": "conceptos/bases-de-datos/estructura/tabla.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "inteligencia-artificial/09-testeo-automatizado-con-ia-y-pocketflow.md",
+      "destino": "conceptos/ingenieria/testing.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "inteligencia-artificial/09-testeo-automatizado-con-ia-y-pocketflow.md",
+      "destino": "conceptos/inteligencia-artificial/function-calling.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "inteligencia-artificial/09-testeo-automatizado-con-ia-y-pocketflow.md",
+      "destino": "conceptos/inteligencia-artificial/llm.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "inteligencia-artificial/09-testeo-automatizado-con-ia-y-pocketflow.md",
+      "destino": "conceptos/nodejs/nodejs.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "mysql/01-historia-y-caracteristicas.md",
+      "destino": "conceptos/bases-de-datos/base-de-datos-relacional.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "mysql/01-historia-y-caracteristicas.md",
+      "destino": "conceptos/bases-de-datos/base-de-datos.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "mysql/01-historia-y-caracteristicas.md",
+      "destino": "conceptos/bases-de-datos/estructura/indice-bd.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "mysql/01-historia-y-caracteristicas.md",
+      "destino": "conceptos/bases-de-datos/estructura/llave-foranea.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "mysql/01-historia-y-caracteristicas.md",
+      "destino": "conceptos/bases-de-datos/estructura/tabla.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "mysql/01-historia-y-caracteristicas.md",
+      "destino": "conceptos/bases-de-datos/estructura/vista.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "mysql/01-historia-y-caracteristicas.md",
+      "destino": "conceptos/bases-de-datos/modelado/entidad.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "mysql/01-historia-y-caracteristicas.md",
+      "destino": "conceptos/bases-de-datos/sgbd.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "mysql/01-historia-y-caracteristicas.md",
+      "destino": "conceptos/bases-de-datos/transaccion.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "mysql/01-historia-y-caracteristicas.md",
+      "destino": "conceptos/motores/mysql.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "mysql/01-historia-y-caracteristicas.md",
+      "destino": "conceptos/motores/postgresql.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "mysql/01-historia-y-caracteristicas.md",
+      "destino": "conceptos/sql/evento-programado.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "mysql/01-historia-y-caracteristicas.md",
+      "destino": "conceptos/sql/procedimiento-almacenado.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "mysql/01-historia-y-caracteristicas.md",
+      "destino": "conceptos/sql/sql.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "mysql/01-historia-y-caracteristicas.md",
+      "destino": "conceptos/sql/trigger.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "mysql/02-fundamentos-de-sql.md",
+      "destino": "conceptos/bases-de-datos/base-de-datos-relacional.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "mysql/02-fundamentos-de-sql.md",
+      "destino": "conceptos/bases-de-datos/base-de-datos.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "mysql/02-fundamentos-de-sql.md",
+      "destino": "conceptos/bases-de-datos/estructura/indice-bd.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "mysql/02-fundamentos-de-sql.md",
+      "destino": "conceptos/bases-de-datos/estructura/llave-primaria.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "mysql/02-fundamentos-de-sql.md",
+      "destino": "conceptos/bases-de-datos/estructura/tabla.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "mysql/02-fundamentos-de-sql.md",
+      "destino": "conceptos/bases-de-datos/estructura/vista.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "mysql/02-fundamentos-de-sql.md",
+      "destino": "conceptos/bases-de-datos/sgbd.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "mysql/02-fundamentos-de-sql.md",
+      "destino": "conceptos/bases-de-datos/transaccion.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "mysql/02-fundamentos-de-sql.md",
+      "destino": "conceptos/formatos/json.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "mysql/02-fundamentos-de-sql.md",
+      "destino": "conceptos/fundamentos/dato.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "mysql/02-fundamentos-de-sql.md",
+      "destino": "conceptos/motores/mysql.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "mysql/02-fundamentos-de-sql.md",
+      "destino": "conceptos/sql/crud.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "mysql/02-fundamentos-de-sql.md",
+      "destino": "conceptos/sql/sql.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "mysql/02-fundamentos-de-sql.md",
+      "destino": "conceptos/sql/trigger.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "mysql/03-consultas-basicas.md",
+      "destino": "conceptos/bases-de-datos/base-de-datos.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "mysql/03-consultas-basicas.md",
+      "destino": "conceptos/bases-de-datos/estructura/indice-bd.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "mysql/03-consultas-basicas.md",
+      "destino": "conceptos/bases-de-datos/estructura/llave-foranea.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "mysql/03-consultas-basicas.md",
+      "destino": "conceptos/bases-de-datos/estructura/llave-primaria.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "mysql/03-consultas-basicas.md",
+      "destino": "conceptos/bases-de-datos/estructura/tabla.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "mysql/03-consultas-basicas.md",
+      "destino": "conceptos/bases-de-datos/estructura/vista.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "mysql/03-consultas-basicas.md",
+      "destino": "conceptos/motores/mysql.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "mysql/03-consultas-basicas.md",
+      "destino": "conceptos/sql/sql.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "mysql/04-alias-funciones-join-y-subconsultas.md",
+      "destino": "conceptos/bases-de-datos/base-de-datos.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "mysql/04-alias-funciones-join-y-subconsultas.md",
+      "destino": "conceptos/bases-de-datos/estructura/indice-bd.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "mysql/04-alias-funciones-join-y-subconsultas.md",
+      "destino": "conceptos/bases-de-datos/estructura/llave-foranea.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "mysql/04-alias-funciones-join-y-subconsultas.md",
+      "destino": "conceptos/bases-de-datos/estructura/llave-primaria.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "mysql/04-alias-funciones-join-y-subconsultas.md",
+      "destino": "conceptos/bases-de-datos/estructura/tabla.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "mysql/04-alias-funciones-join-y-subconsultas.md",
+      "destino": "conceptos/bases-de-datos/estructura/vista.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "mysql/04-alias-funciones-join-y-subconsultas.md",
+      "destino": "conceptos/fundamentos/dato.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "mysql/04-alias-funciones-join-y-subconsultas.md",
+      "destino": "conceptos/motores/mysql.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "mysql/04-alias-funciones-join-y-subconsultas.md",
+      "destino": "conceptos/sql/join.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "mysql/04-alias-funciones-join-y-subconsultas.md",
+      "destino": "conceptos/sql/sql.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "mysql/05-indices-vistas-y-restricciones.md",
+      "destino": "conceptos/bases-de-datos/base-de-datos-relacional.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "mysql/05-indices-vistas-y-restricciones.md",
+      "destino": "conceptos/bases-de-datos/base-de-datos.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "mysql/05-indices-vistas-y-restricciones.md",
+      "destino": "conceptos/bases-de-datos/estructura/indice-bd.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "mysql/05-indices-vistas-y-restricciones.md",
+      "destino": "conceptos/bases-de-datos/estructura/llave-foranea.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "mysql/05-indices-vistas-y-restricciones.md",
+      "destino": "conceptos/bases-de-datos/estructura/llave-primaria.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "mysql/05-indices-vistas-y-restricciones.md",
+      "destino": "conceptos/bases-de-datos/estructura/tabla.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "mysql/05-indices-vistas-y-restricciones.md",
+      "destino": "conceptos/bases-de-datos/estructura/vista.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "mysql/05-indices-vistas-y-restricciones.md",
+      "destino": "conceptos/bases-de-datos/modelado/normalizacion.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "mysql/05-indices-vistas-y-restricciones.md",
+      "destino": "conceptos/fundamentos/dato.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "mysql/05-indices-vistas-y-restricciones.md",
+      "destino": "conceptos/motores/mysql.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "mysql/05-indices-vistas-y-restricciones.md",
+      "destino": "conceptos/sql/sql.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "mysql/06-modelo-er-y-consultas-avanzadas.md",
+      "destino": "conceptos/bases-de-datos/base-de-datos-relacional.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "mysql/06-modelo-er-y-consultas-avanzadas.md",
+      "destino": "conceptos/bases-de-datos/base-de-datos.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "mysql/06-modelo-er-y-consultas-avanzadas.md",
+      "destino": "conceptos/bases-de-datos/estructura/llave-foranea.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "mysql/06-modelo-er-y-consultas-avanzadas.md",
+      "destino": "conceptos/bases-de-datos/estructura/llave-primaria.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "mysql/06-modelo-er-y-consultas-avanzadas.md",
+      "destino": "conceptos/bases-de-datos/estructura/tabla.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "mysql/06-modelo-er-y-consultas-avanzadas.md",
+      "destino": "conceptos/bases-de-datos/modelado/atributo.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "mysql/06-modelo-er-y-consultas-avanzadas.md",
+      "destino": "conceptos/bases-de-datos/modelado/cardinalidad.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "mysql/06-modelo-er-y-consultas-avanzadas.md",
+      "destino": "conceptos/bases-de-datos/modelado/entidad.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "mysql/06-modelo-er-y-consultas-avanzadas.md",
+      "destino": "conceptos/bases-de-datos/modelado/mer.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "mysql/06-modelo-er-y-consultas-avanzadas.md",
+      "destino": "conceptos/bases-de-datos/modelado/modelo-logico-relacional.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "mysql/06-modelo-er-y-consultas-avanzadas.md",
+      "destino": "conceptos/bases-de-datos/modelado/relacion.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "mysql/06-modelo-er-y-consultas-avanzadas.md",
+      "destino": "conceptos/motores/mysql.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "mysql/06-modelo-er-y-consultas-avanzadas.md",
+      "destino": "conceptos/sql/procedimiento-almacenado.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "mysql/06-modelo-er-y-consultas-avanzadas.md",
+      "destino": "conceptos/sql/sql.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "mysql/06-modelo-er-y-consultas-avanzadas.md",
+      "destino": "conceptos/sql/trigger.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "mysql/07-procedimientos-almacenados-y-errores.md",
+      "destino": "conceptos/bases-de-datos/base-de-datos.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "mysql/07-procedimientos-almacenados-y-errores.md",
+      "destino": "conceptos/bases-de-datos/estructura/tabla.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "mysql/07-procedimientos-almacenados-y-errores.md",
+      "destino": "conceptos/bases-de-datos/transaccion.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "mysql/07-procedimientos-almacenados-y-errores.md",
+      "destino": "conceptos/motores/mysql.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "mysql/07-procedimientos-almacenados-y-errores.md",
+      "destino": "conceptos/sql/procedimiento-almacenado.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "mysql/07-procedimientos-almacenados-y-errores.md",
+      "destino": "conceptos/sql/sql.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "mysql/08-funciones-seguridad-y-permisos.md",
+      "destino": "conceptos/acceso-a-datos/prepared-statement.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "mysql/08-funciones-seguridad-y-permisos.md",
+      "destino": "conceptos/bases-de-datos/base-de-datos.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "mysql/08-funciones-seguridad-y-permisos.md",
+      "destino": "conceptos/bases-de-datos/estructura/tabla.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "mysql/08-funciones-seguridad-y-permisos.md",
+      "destino": "conceptos/bases-de-datos/transaccion.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "mysql/08-funciones-seguridad-y-permisos.md",
+      "destino": "conceptos/fundamentos/dato.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "mysql/08-funciones-seguridad-y-permisos.md",
+      "destino": "conceptos/motores/mysql.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "mysql/08-funciones-seguridad-y-permisos.md",
+      "destino": "conceptos/sql/procedimiento-almacenado.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "mysql/08-funciones-seguridad-y-permisos.md",
+      "destino": "conceptos/sql/sql.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "mysql/09-optimizacion-transacciones-y-particionamiento.md",
+      "destino": "conceptos/acceso-a-datos/prepared-statement.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "mysql/09-optimizacion-transacciones-y-particionamiento.md",
+      "destino": "conceptos/bases-de-datos/base-de-datos.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "mysql/09-optimizacion-transacciones-y-particionamiento.md",
+      "destino": "conceptos/bases-de-datos/estructura/indice-bd.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "mysql/09-optimizacion-transacciones-y-particionamiento.md",
+      "destino": "conceptos/bases-de-datos/estructura/tabla.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "mysql/09-optimizacion-transacciones-y-particionamiento.md",
+      "destino": "conceptos/bases-de-datos/transaccion.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "mysql/09-optimizacion-transacciones-y-particionamiento.md",
+      "destino": "conceptos/fundamentos/persistencia.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "mysql/09-optimizacion-transacciones-y-particionamiento.md",
+      "destino": "conceptos/motores/mysql.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "mysql/09-optimizacion-transacciones-y-particionamiento.md",
+      "destino": "conceptos/sql/funcion-de-ventana.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "mysql/09-optimizacion-transacciones-y-particionamiento.md",
+      "destino": "conceptos/sql/procedimiento-almacenado.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "mysql/09-optimizacion-transacciones-y-particionamiento.md",
+      "destino": "conceptos/sql/sql.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "mysql/10-eventos-y-triggers.md",
+      "destino": "conceptos/bases-de-datos/base-de-datos.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "mysql/10-eventos-y-triggers.md",
+      "destino": "conceptos/bases-de-datos/estructura/tabla.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "mysql/10-eventos-y-triggers.md",
+      "destino": "conceptos/bases-de-datos/transaccion.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "mysql/10-eventos-y-triggers.md",
+      "destino": "conceptos/ingenieria/escalabilidad.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "mysql/10-eventos-y-triggers.md",
+      "destino": "conceptos/motores/mysql.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "mysql/10-eventos-y-triggers.md",
+      "destino": "conceptos/sql/evento-programado.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "mysql/10-eventos-y-triggers.md",
+      "destino": "conceptos/sql/sql.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "mysql/10-eventos-y-triggers.md",
+      "destino": "conceptos/sql/trigger.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "nodejs/01-entornos-de-ejecucion.md",
+      "destino": "conceptos/bases-de-datos/modelado/atributo.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "nodejs/01-entornos-de-ejecucion.md",
+      "destino": "conceptos/ingenieria/escalabilidad.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "nodejs/01-entornos-de-ejecucion.md",
+      "destino": "conceptos/nodejs/nodejs.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "nodejs/01-entornos-de-ejecucion.md",
+      "destino": "conceptos/web/dom.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "nodejs/02-poo-en-javascript.md",
+      "destino": "conceptos/bases-de-datos/modelado/entidad.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "nodejs/02-poo-en-javascript.md",
+      "destino": "conceptos/fundamentos/dato.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "nodejs/02-poo-en-javascript.md",
+      "destino": "conceptos/programacion/herencia.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "nodejs/02-poo-en-javascript.md",
+      "destino": "conceptos/programacion/polimorfismo.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "nodejs/02-poo-en-javascript.md",
+      "destino": "conceptos/programacion/poo.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "nodejs/03-herencia-y-polimorfismo.md",
+      "destino": "conceptos/bases-de-datos/modelado/atributo.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "nodejs/03-herencia-y-polimorfismo.md",
+      "destino": "conceptos/programacion/herencia.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "nodejs/03-herencia-y-polimorfismo.md",
+      "destino": "conceptos/programacion/polimorfismo.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "nodejs/03-herencia-y-polimorfismo.md",
+      "destino": "conceptos/programacion/poo.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "nodejs/04-interfaces-y-relaciones-entre-clases.md",
+      "destino": "conceptos/bases-de-datos/estructura/indice-bd.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "nodejs/04-interfaces-y-relaciones-entre-clases.md",
+      "destino": "conceptos/bases-de-datos/estructura/vista.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "nodejs/04-interfaces-y-relaciones-entre-clases.md",
+      "destino": "conceptos/bases-de-datos/modelado/atributo.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "nodejs/04-interfaces-y-relaciones-entre-clases.md",
+      "destino": "conceptos/nodejs/nodejs.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "nodejs/04-interfaces-y-relaciones-entre-clases.md",
+      "destino": "conceptos/programacion/herencia.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "nodejs/05-principios-solid.md",
+      "destino": "conceptos/bases-de-datos/modelado/entidad.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "nodejs/05-principios-solid.md",
+      "destino": "conceptos/fundamentos/persistencia.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "nodejs/05-principios-solid.md",
+      "destino": "conceptos/ingenieria/solid.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "nodejs/05-principios-solid.md",
+      "destino": "conceptos/programacion/herencia.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "nodejs/05-principios-solid.md",
+      "destino": "conceptos/programacion/polimorfismo.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "nodejs/05-principios-solid.md",
+      "destino": "conceptos/programacion/poo.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "nodejs/06-patrones-de-diseno.md",
+      "destino": "conceptos/ingenieria/patron-de-diseno.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "nodejs/06-patrones-de-diseno.md",
+      "destino": "conceptos/ingenieria/solid.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "nodejs/06-patrones-de-diseno.md",
+      "destino": "conceptos/programacion/herencia.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "nodejs/06-patrones-de-diseno.md",
+      "destino": "conceptos/programacion/polimorfismo.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "nodejs/07-introduccion-a-persistencia.md",
+      "destino": "conceptos/bases-de-datos/base-de-datos.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "nodejs/07-introduccion-a-persistencia.md",
+      "destino": "conceptos/bases-de-datos/modelado/entidad.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "nodejs/07-introduccion-a-persistencia.md",
+      "destino": "conceptos/formatos/json.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "nodejs/07-introduccion-a-persistencia.md",
+      "destino": "conceptos/fundamentos/persistencia.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "nodejs/07-introduccion-a-persistencia.md",
+      "destino": "conceptos/nodejs/nodejs.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "nodejs/08-persistencia-con-mysql.md",
+      "destino": "conceptos/acceso-a-datos/pool-de-conexiones.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "nodejs/08-persistencia-con-mysql.md",
+      "destino": "conceptos/acceso-a-datos/prepared-statement.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "nodejs/08-persistencia-con-mysql.md",
+      "destino": "conceptos/bases-de-datos/base-de-datos-relacional.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "nodejs/08-persistencia-con-mysql.md",
+      "destino": "conceptos/bases-de-datos/base-de-datos.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "nodejs/08-persistencia-con-mysql.md",
+      "destino": "conceptos/bases-de-datos/estructura/indice-bd.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "nodejs/08-persistencia-con-mysql.md",
+      "destino": "conceptos/bases-de-datos/estructura/llave-foranea.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "nodejs/08-persistencia-con-mysql.md",
+      "destino": "conceptos/bases-de-datos/estructura/llave-primaria.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "nodejs/08-persistencia-con-mysql.md",
+      "destino": "conceptos/bases-de-datos/estructura/tabla.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "nodejs/08-persistencia-con-mysql.md",
+      "destino": "conceptos/bases-de-datos/modelado/atributo.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "nodejs/08-persistencia-con-mysql.md",
+      "destino": "conceptos/bases-de-datos/sgbd.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "nodejs/08-persistencia-con-mysql.md",
+      "destino": "conceptos/bases-de-datos/transaccion.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "nodejs/08-persistencia-con-mysql.md",
+      "destino": "conceptos/fundamentos/persistencia.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "nodejs/08-persistencia-con-mysql.md",
+      "destino": "conceptos/motores/mysql.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "nodejs/08-persistencia-con-mysql.md",
+      "destino": "conceptos/nodejs/nodejs.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "nodejs/08-persistencia-con-mysql.md",
+      "destino": "conceptos/sql/crud.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "nodejs/08-persistencia-con-mysql.md",
+      "destino": "conceptos/sql/sql.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "postgresql/01-introduccion.md",
+      "destino": "conceptos/bases-de-datos/base-de-datos-relacional.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "postgresql/01-introduccion.md",
+      "destino": "conceptos/bases-de-datos/base-de-datos.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "postgresql/01-introduccion.md",
+      "destino": "conceptos/bases-de-datos/estructura/indice-bd.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "postgresql/01-introduccion.md",
+      "destino": "conceptos/bases-de-datos/estructura/tabla.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "postgresql/01-introduccion.md",
+      "destino": "conceptos/bases-de-datos/estructura/vista.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "postgresql/01-introduccion.md",
+      "destino": "conceptos/bases-de-datos/modelado/atributo.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "postgresql/01-introduccion.md",
+      "destino": "conceptos/bases-de-datos/sgbd.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "postgresql/01-introduccion.md",
+      "destino": "conceptos/bases-de-datos/transaccion.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "postgresql/01-introduccion.md",
+      "destino": "conceptos/formatos/json.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "postgresql/01-introduccion.md",
+      "destino": "conceptos/fundamentos/dato.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "postgresql/01-introduccion.md",
+      "destino": "conceptos/ingenieria/escalabilidad.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "postgresql/01-introduccion.md",
+      "destino": "conceptos/motores/mysql.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "postgresql/01-introduccion.md",
+      "destino": "conceptos/motores/postgresql.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "postgresql/01-introduccion.md",
+      "destino": "conceptos/sql/crud.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "postgresql/01-introduccion.md",
+      "destino": "conceptos/sql/sql.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "postgresql/02-configuracion-administracion-y-consultas.md",
+      "destino": "conceptos/bases-de-datos/base-de-datos-relacional.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "postgresql/02-configuracion-administracion-y-consultas.md",
+      "destino": "conceptos/bases-de-datos/base-de-datos.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "postgresql/02-configuracion-administracion-y-consultas.md",
+      "destino": "conceptos/bases-de-datos/estructura/indice-bd.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "postgresql/02-configuracion-administracion-y-consultas.md",
+      "destino": "conceptos/bases-de-datos/estructura/llave-primaria.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "postgresql/02-configuracion-administracion-y-consultas.md",
+      "destino": "conceptos/bases-de-datos/estructura/tabla.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "postgresql/02-configuracion-administracion-y-consultas.md",
+      "destino": "conceptos/bases-de-datos/estructura/vista.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "postgresql/02-configuracion-administracion-y-consultas.md",
+      "destino": "conceptos/bases-de-datos/sgbd.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "postgresql/02-configuracion-administracion-y-consultas.md",
+      "destino": "conceptos/bases-de-datos/transaccion.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "postgresql/02-configuracion-administracion-y-consultas.md",
+      "destino": "conceptos/fundamentos/dato.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "postgresql/02-configuracion-administracion-y-consultas.md",
+      "destino": "conceptos/motores/mysql.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "postgresql/02-configuracion-administracion-y-consultas.md",
+      "destino": "conceptos/motores/postgresql.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "postgresql/02-configuracion-administracion-y-consultas.md",
+      "destino": "conceptos/sql/join.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "postgresql/02-configuracion-administracion-y-consultas.md",
+      "destino": "conceptos/sql/sql.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "postgresql/03-administracion-e-importacion-de-datasets.md",
+      "destino": "conceptos/bases-de-datos/base-de-datos.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "postgresql/03-administracion-e-importacion-de-datasets.md",
+      "destino": "conceptos/bases-de-datos/estructura/indice-bd.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "postgresql/03-administracion-e-importacion-de-datasets.md",
+      "destino": "conceptos/bases-de-datos/estructura/tabla.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "postgresql/03-administracion-e-importacion-de-datasets.md",
+      "destino": "conceptos/motores/postgresql.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "postgresql/03-administracion-e-importacion-de-datasets.md",
+      "destino": "conceptos/sql/cte.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "postgresql/03-administracion-e-importacion-de-datasets.md",
+      "destino": "conceptos/sql/funcion-de-ventana.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "postgresql/03-administracion-e-importacion-de-datasets.md",
+      "destino": "conceptos/sql/sql.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "postgresql/04-operadores-y-tipos-de-datos.md",
+      "destino": "conceptos/bases-de-datos/base-de-datos-relacional.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "postgresql/04-operadores-y-tipos-de-datos.md",
+      "destino": "conceptos/bases-de-datos/base-de-datos.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "postgresql/04-operadores-y-tipos-de-datos.md",
+      "destino": "conceptos/bases-de-datos/estructura/tabla.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "postgresql/04-operadores-y-tipos-de-datos.md",
+      "destino": "conceptos/bases-de-datos/estructura/vista.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "postgresql/04-operadores-y-tipos-de-datos.md",
+      "destino": "conceptos/formatos/json.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "postgresql/04-operadores-y-tipos-de-datos.md",
+      "destino": "conceptos/formatos/xml.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "postgresql/04-operadores-y-tipos-de-datos.md",
+      "destino": "conceptos/fundamentos/dato.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "postgresql/04-operadores-y-tipos-de-datos.md",
+      "destino": "conceptos/motores/postgresql.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "postgresql/05-funciones-de-ventana-y-ctes.md",
+      "destino": "conceptos/bases-de-datos/estructura/tabla.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "postgresql/05-funciones-de-ventana-y-ctes.md",
+      "destino": "conceptos/bases-de-datos/transaccion.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "postgresql/05-funciones-de-ventana-y-ctes.md",
+      "destino": "conceptos/motores/postgresql.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "postgresql/05-funciones-de-ventana-y-ctes.md",
+      "destino": "conceptos/sql/cte.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "postgresql/05-funciones-de-ventana-y-ctes.md",
+      "destino": "conceptos/sql/funcion-de-ventana.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "postgresql/05-funciones-de-ventana-y-ctes.md",
+      "destino": "conceptos/sql/sql.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "postgresql/06-conjuntos-vistas-procedimientos-funciones-y-triggers.md",
+      "destino": "conceptos/bases-de-datos/base-de-datos.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "postgresql/06-conjuntos-vistas-procedimientos-funciones-y-triggers.md",
+      "destino": "conceptos/bases-de-datos/estructura/indice-bd.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "postgresql/06-conjuntos-vistas-procedimientos-funciones-y-triggers.md",
+      "destino": "conceptos/bases-de-datos/estructura/tabla.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "postgresql/06-conjuntos-vistas-procedimientos-funciones-y-triggers.md",
+      "destino": "conceptos/bases-de-datos/estructura/vista.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "postgresql/06-conjuntos-vistas-procedimientos-funciones-y-triggers.md",
+      "destino": "conceptos/fundamentos/dato.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "postgresql/06-conjuntos-vistas-procedimientos-funciones-y-triggers.md",
+      "destino": "conceptos/motores/postgresql.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "postgresql/06-conjuntos-vistas-procedimientos-funciones-y-triggers.md",
+      "destino": "conceptos/sql/procedimiento-almacenado.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "postgresql/06-conjuntos-vistas-procedimientos-funciones-y-triggers.md",
+      "destino": "conceptos/sql/sql.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "postgresql/06-conjuntos-vistas-procedimientos-funciones-y-triggers.md",
+      "destino": "conceptos/sql/trigger.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "postgresql/07-datos-semiestructurados-y-binarios.md",
+      "destino": "conceptos/bases-de-datos/base-de-datos-relacional.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "postgresql/07-datos-semiestructurados-y-binarios.md",
+      "destino": "conceptos/bases-de-datos/base-de-datos.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "postgresql/07-datos-semiestructurados-y-binarios.md",
+      "destino": "conceptos/bases-de-datos/estructura/indice-bd.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "postgresql/07-datos-semiestructurados-y-binarios.md",
+      "destino": "conceptos/bases-de-datos/estructura/llave-foranea.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "postgresql/07-datos-semiestructurados-y-binarios.md",
+      "destino": "conceptos/bases-de-datos/estructura/llave-primaria.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "postgresql/07-datos-semiestructurados-y-binarios.md",
+      "destino": "conceptos/bases-de-datos/estructura/tabla.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "postgresql/07-datos-semiestructurados-y-binarios.md",
+      "destino": "conceptos/bases-de-datos/modelado/atributo.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "postgresql/07-datos-semiestructurados-y-binarios.md",
+      "destino": "conceptos/bases-de-datos/modelado/entidad.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "postgresql/07-datos-semiestructurados-y-binarios.md",
+      "destino": "conceptos/bases-de-datos/modelado/modelo-logico-relacional.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "postgresql/07-datos-semiestructurados-y-binarios.md",
+      "destino": "conceptos/formatos/json.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "postgresql/07-datos-semiestructurados-y-binarios.md",
+      "destino": "conceptos/formatos/xml.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "postgresql/07-datos-semiestructurados-y-binarios.md",
+      "destino": "conceptos/fundamentos/dato.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "postgresql/07-datos-semiestructurados-y-binarios.md",
+      "destino": "conceptos/motores/postgresql.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "postgresql/07-datos-semiestructurados-y-binarios.md",
+      "destino": "conceptos/sql/join.md",
+      "tipo": "desarrolla"
+    },
+    {
+      "origen": "postgresql/07-datos-semiestructurados-y-binarios.md",
+      "destino": "conceptos/sql/sql.md",
+      "tipo": "desarrolla"
+    }
+  ],
+  "navegacion": [
     {
       "origen": "bases-de-datos/clase-02-base-de-datos.md",
       "destino": "bases-de-datos/clase-03-diseno-conceptual-a-fisico.md",
-      "tipo": "sigue_a",
-      "peso": 1
+      "tipo": "sigue_a"
     },
     {
       "origen": "bases-de-datos/clase-03-diseno-conceptual-a-fisico.md",
       "destino": "bases-de-datos/clase-04-normalizacion.md",
-      "tipo": "sigue_a",
-      "peso": 1
+      "tipo": "sigue_a"
     },
     {
       "origen": "bases-de-datos/clase-04-normalizacion.md",
       "destino": "bases-de-datos/clase-05-esquemas-de-diseno.md",
-      "tipo": "sigue_a",
-      "peso": 1
+      "tipo": "sigue_a"
     },
     {
       "origen": "bases-de-datos/clase-05-esquemas-de-diseno.md",
       "destino": "bases-de-datos/clase-06-fundamentos-de-diseno.md",
-      "tipo": "sigue_a",
-      "peso": 1
+      "tipo": "sigue_a"
     },
     {
       "origen": "mysql/01-historia-y-caracteristicas.md",
       "destino": "mysql/02-fundamentos-de-sql.md",
-      "tipo": "sigue_a",
-      "peso": 1
+      "tipo": "sigue_a"
     },
     {
       "origen": "mysql/02-fundamentos-de-sql.md",
       "destino": "mysql/03-consultas-basicas.md",
-      "tipo": "sigue_a",
-      "peso": 1
+      "tipo": "sigue_a"
     },
     {
       "origen": "mysql/03-consultas-basicas.md",
       "destino": "mysql/04-alias-funciones-join-y-subconsultas.md",
-      "tipo": "sigue_a",
-      "peso": 1
+      "tipo": "sigue_a"
     },
     {
       "origen": "mysql/04-alias-funciones-join-y-subconsultas.md",
       "destino": "mysql/05-indices-vistas-y-restricciones.md",
-      "tipo": "sigue_a",
-      "peso": 1
+      "tipo": "sigue_a"
     },
     {
       "origen": "mysql/05-indices-vistas-y-restricciones.md",
       "destino": "mysql/06-modelo-er-y-consultas-avanzadas.md",
-      "tipo": "sigue_a",
-      "peso": 1
+      "tipo": "sigue_a"
     },
     {
       "origen": "mysql/06-modelo-er-y-consultas-avanzadas.md",
       "destino": "mysql/07-procedimientos-almacenados-y-errores.md",
-      "tipo": "sigue_a",
-      "peso": 1
+      "tipo": "sigue_a"
     },
     {
       "origen": "mysql/07-procedimientos-almacenados-y-errores.md",
       "destino": "mysql/08-funciones-seguridad-y-permisos.md",
-      "tipo": "sigue_a",
-      "peso": 1
+      "tipo": "sigue_a"
     },
     {
       "origen": "mysql/08-funciones-seguridad-y-permisos.md",
       "destino": "mysql/09-optimizacion-transacciones-y-particionamiento.md",
-      "tipo": "sigue_a",
-      "peso": 1
+      "tipo": "sigue_a"
     },
     {
       "origen": "mysql/09-optimizacion-transacciones-y-particionamiento.md",
       "destino": "mysql/10-eventos-y-triggers.md",
-      "tipo": "sigue_a",
-      "peso": 1
+      "tipo": "sigue_a"
     },
     {
       "origen": "postgresql/01-introduccion.md",
       "destino": "postgresql/02-configuracion-administracion-y-consultas.md",
-      "tipo": "sigue_a",
-      "peso": 1
+      "tipo": "sigue_a"
     },
     {
       "origen": "postgresql/02-configuracion-administracion-y-consultas.md",
       "destino": "postgresql/03-administracion-e-importacion-de-datasets.md",
-      "tipo": "sigue_a",
-      "peso": 1
+      "tipo": "sigue_a"
     },
     {
       "origen": "postgresql/03-administracion-e-importacion-de-datasets.md",
       "destino": "postgresql/04-operadores-y-tipos-de-datos.md",
-      "tipo": "sigue_a",
-      "peso": 1
+      "tipo": "sigue_a"
     },
     {
       "origen": "postgresql/04-operadores-y-tipos-de-datos.md",
       "destino": "postgresql/05-funciones-de-ventana-y-ctes.md",
-      "tipo": "sigue_a",
-      "peso": 1
+      "tipo": "sigue_a"
     },
     {
       "origen": "postgresql/05-funciones-de-ventana-y-ctes.md",
       "destino": "postgresql/06-conjuntos-vistas-procedimientos-funciones-y-triggers.md",
-      "tipo": "sigue_a",
-      "peso": 1
+      "tipo": "sigue_a"
     },
     {
       "origen": "postgresql/06-conjuntos-vistas-procedimientos-funciones-y-triggers.md",
       "destino": "postgresql/07-datos-semiestructurados-y-binarios.md",
-      "tipo": "sigue_a",
-      "peso": 1
+      "tipo": "sigue_a"
     },
     {
       "origen": "nodejs/01-entornos-de-ejecucion.md",
       "destino": "nodejs/02-poo-en-javascript.md",
-      "tipo": "sigue_a",
-      "peso": 1
+      "tipo": "sigue_a"
     },
     {
       "origen": "nodejs/02-poo-en-javascript.md",
       "destino": "nodejs/03-herencia-y-polimorfismo.md",
-      "tipo": "sigue_a",
-      "peso": 1
+      "tipo": "sigue_a"
     },
     {
       "origen": "nodejs/03-herencia-y-polimorfismo.md",
       "destino": "nodejs/04-interfaces-y-relaciones-entre-clases.md",
-      "tipo": "sigue_a",
-      "peso": 1
+      "tipo": "sigue_a"
     },
     {
       "origen": "nodejs/04-interfaces-y-relaciones-entre-clases.md",
       "destino": "nodejs/05-principios-solid.md",
-      "tipo": "sigue_a",
-      "peso": 1
+      "tipo": "sigue_a"
     },
     {
       "origen": "nodejs/05-principios-solid.md",
       "destino": "nodejs/06-patrones-de-diseno.md",
-      "tipo": "sigue_a",
-      "peso": 1
+      "tipo": "sigue_a"
     },
     {
       "origen": "nodejs/06-patrones-de-diseno.md",
       "destino": "nodejs/07-introduccion-a-persistencia.md",
-      "tipo": "sigue_a",
-      "peso": 1
+      "tipo": "sigue_a"
     },
     {
       "origen": "nodejs/07-introduccion-a-persistencia.md",
       "destino": "nodejs/08-persistencia-con-mysql.md",
-      "tipo": "sigue_a",
-      "peso": 1
+      "tipo": "sigue_a"
     },
     {
       "origen": "inteligencia-artificial/01-redes-neuronales-y-sistemas-expertos.md",
       "destino": "inteligencia-artificial/02-evaluacion-de-modelos-ligeros-y-llm.md",
-      "tipo": "sigue_a",
-      "peso": 1
+      "tipo": "sigue_a"
     },
     {
       "origen": "inteligencia-artificial/02-evaluacion-de-modelos-ligeros-y-llm.md",
       "destino": "inteligencia-artificial/03-prompts-responsables-y-verificaciones.md",
-      "tipo": "sigue_a",
-      "peso": 1
+      "tipo": "sigue_a"
     },
     {
       "origen": "inteligencia-artificial/03-prompts-responsables-y-verificaciones.md",
       "destino": "inteligencia-artificial/04-etica-y-sesgos-algoritmicos.md",
-      "tipo": "sigue_a",
-      "peso": 1
+      "tipo": "sigue_a"
     },
     {
       "origen": "inteligencia-artificial/04-etica-y-sesgos-algoritmicos.md",
       "destino": "inteligencia-artificial/05-fundamentos-de-ingenieria-de-prompts.md",
-      "tipo": "sigue_a",
-      "peso": 1
+      "tipo": "sigue_a"
     },
     {
       "origen": "inteligencia-artificial/05-fundamentos-de-ingenieria-de-prompts.md",
       "destino": "inteligencia-artificial/06-mitigacion-de-alucinaciones.md",
-      "tipo": "sigue_a",
-      "peso": 1
+      "tipo": "sigue_a"
     },
     {
       "origen": "inteligencia-artificial/06-mitigacion-de-alucinaciones.md",
       "destino": "inteligencia-artificial/07-llm-redes-neuronales-y-mcp.md",
-      "tipo": "sigue_a",
-      "peso": 1
+      "tipo": "sigue_a"
     },
     {
       "origen": "inteligencia-artificial/07-llm-redes-neuronales-y-mcp.md",
       "destino": "inteligencia-artificial/08-refactorizacion-asistida-por-ia.md",
-      "tipo": "sigue_a",
-      "peso": 1
+      "tipo": "sigue_a"
     },
     {
       "origen": "inteligencia-artificial/08-refactorizacion-asistida-por-ia.md",
       "destino": "inteligencia-artificial/09-testeo-automatizado-con-ia-y-pocketflow.md",
-      "tipo": "sigue_a",
-      "peso": 1
+      "tipo": "sigue_a"
     },
     {
       "origen": "express/01-introduccion-nodejs-expressjs.md",
       "destino": "express/02-api-http-middlewares-routers.md",
-      "tipo": "sigue_a",
-      "peso": 1
+      "tipo": "sigue_a"
     },
     {
       "origen": "express/02-api-http-middlewares-routers.md",
       "destino": "express/03-conexion-nodejs-express-mysql.md",
-      "tipo": "sigue_a",
-      "peso": 1
+      "tipo": "sigue_a"
     },
     {
       "origen": "express/03-conexion-nodejs-express-mysql.md",
       "destino": "express/04-dto-y-validacion-express.md",
-      "tipo": "sigue_a",
-      "peso": 1
+      "tipo": "sigue_a"
     }
   ]
 }

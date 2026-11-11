@@ -1,6 +1,6 @@
 ---
 titulo: "Prompt"
-aliases: ["Prompt", "prompt", "prompts"]
+aliases: ["prompts"]
 categoria: "inteligencia-artificial"
 tags: ["concepto"]
 ---

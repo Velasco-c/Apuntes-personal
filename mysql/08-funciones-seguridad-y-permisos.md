@@ -17,7 +17,7 @@ Las funciones pueden utilizarse, por ejemplo, para:
 
 * Realizar cálculos.
 * Transformar datos.
-* Clasificar [información](../conceptos/fundamentos/dato.md).
+* Clasificar información.
 * Obtener valores derivados.
 * Reutilizar lógica dentro de consultas SQL.
 

@@ -1,6 +1,6 @@
 ---
 titulo: "Escalabilidad"
-aliases: ["Escalabilidad", "escalabilidad", "escalable", "escalar"]
+aliases: ["escalable", "escalar"]
 categoria: "ingenieria"
 tags: ["concepto"]
 ---

@@ -9,7 +9,7 @@ tags: ["nodejs"]
 
 ## Introducción
 
-La **[persistencia de datos](../conceptos/fundamentos/persistencia.md)** consiste en almacenar [información](../conceptos/fundamentos/dato.md) de manera que permanezca disponible después de que una aplicación termine su ejecución.
+La **[persistencia de datos](../conceptos/fundamentos/persistencia.md)** consiste en almacenar información de manera que permanezca disponible después de que una aplicación termine su ejecución.
 
 En una aplicación [Node.js](../conceptos/nodejs/nodejs.md), una [base de datos relacional](../conceptos/bases-de-datos/base-de-datos-relacional.md) permite almacenar información estructurada en [tablas](../conceptos/bases-de-datos/estructura/tabla.md) y realizar operaciones como:
 

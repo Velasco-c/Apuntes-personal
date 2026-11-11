@@ -33,7 +33,7 @@ Estos elementos permiten mejorar el **rendimiento**, mantener la **integridad de
 
 ### ¿Qué es un índice?
 
-Un **índice** es una estructura de datos especial que almacena [información](../conceptos/fundamentos/dato.md) relacionada con una parte de una tabla, normalmente sobre las columnas que fueron seleccionadas para crear el índice.
+Un **índice** es una estructura de datos especial que almacena información relacionada con una parte de una tabla, normalmente sobre las columnas que fueron seleccionadas para crear el índice.
 
 El propósito principal de un índice es **acelerar las operaciones de búsqueda y consulta**, mejorando el rendimiento de las consultas que utilizan las columnas indexadas.
 

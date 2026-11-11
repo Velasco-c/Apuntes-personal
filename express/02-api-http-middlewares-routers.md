@@ -9,7 +9,7 @@ tags: ["express"]
 
 ## Introducción
 
-En la lección anterior se creó una aplicación básica con [Express](../conceptos/web/express.md). Esta lección explica cómo un servidor distingue entre peticiones distintas: qué es una [API](../conceptos/web/api.md), cómo se comunican el cliente y el servidor mediante [HTTP](../conceptos/web/http.md), cómo leer la [información](../conceptos/fundamentos/dato.md) de cada petición con [parámetros de ruta](../conceptos/web/parametro-de-ruta.md), [encabezados](../conceptos/web/encabezado-http.md) y el cuerpo, y cómo organizar las rutas con [routers](../conceptos/web/router.md).
+En la lección anterior se creó una aplicación básica con [Express](../conceptos/web/express.md). Esta lección explica cómo un servidor distingue entre peticiones distintas: qué es una [API](../conceptos/web/api.md), cómo se comunican el cliente y el servidor mediante [HTTP](../conceptos/web/http.md), cómo leer la información de cada petición con [parámetros de ruta](../conceptos/web/parametro-de-ruta.md), [encabezados](../conceptos/web/encabezado-http.md) y el cuerpo, y cómo organizar las rutas con [routers](../conceptos/web/router.md).
 
 ---
 

@@ -1,6 +1,6 @@
 ---
 titulo: "Índice de base de datos"
-aliases: ["Índice de base de datos", "índice de base de datos", "índice", "índices", "indice", "indices"]
+aliases: ["índice", "índices"]
 categoria: "bases-de-datos/estructura"
 tags: ["concepto"]
 ---
@@ -34,4 +34,4 @@ CREATE INDEX idx_clientes_correo ON clientes (correo);
 ## Ver también
 
 * [Tabla](tabla.md): la estructura que se indexa.
-* [MySQL](../../motores/mysql.md): motor donde los índices se almacenan con InnoDB.
+* [Llave primaria (PK)](llave-primaria.md): suele crear un índice automáticamente.

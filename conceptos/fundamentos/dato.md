@@ -1,6 +1,6 @@
 ---
 titulo: "Dato"
-aliases: ["Dato", "datos", "información", "informacion"]
+aliases: ["datos", "información"]
 categoria: "fundamentos"
 tags: ["concepto"]
 ---

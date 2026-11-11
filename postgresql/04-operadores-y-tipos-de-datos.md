@@ -268,7 +268,7 @@ Esto permite almacenar un conjunto de datos relacionados como una unidad.
 
 PostgreSQL soporta los tipos `JSON` y `JSONB`.
 
-Estos tipos permiten almacenar [información](../conceptos/fundamentos/dato.md) estructurada en formato [JSON](../conceptos/formatos/json.md).
+Estos tipos permiten almacenar información estructurada en formato [JSON](../conceptos/formatos/json.md).
 
 Son útiles cuando los datos poseen una estructura flexible, por ejemplo:
 

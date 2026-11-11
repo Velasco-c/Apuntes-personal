@@ -11,7 +11,7 @@ tags: ["inteligencia-artificial"]
 
 ### Visión para Principiantes
 
-Una **[alucinación](../conceptos/inteligencia-artificial/alucinacion.md) en inteligencia artificial** ocurre cuando un [modelo de lenguaje](../conceptos/inteligencia-artificial/llm.md) genera una respuesta que parece correcta, está bien escrita y tiene sentido, pero contiene [información](../conceptos/fundamentos/dato.md) falsa o sin evidencia real.
+Una **[alucinación](../conceptos/inteligencia-artificial/alucinacion.md) en inteligencia artificial** ocurre cuando un [modelo de lenguaje](../conceptos/inteligencia-artificial/llm.md) genera una respuesta que parece correcta, está bien escrita y tiene sentido, pero contiene información falsa o sin evidencia real.
 
 Ejemplo:
 

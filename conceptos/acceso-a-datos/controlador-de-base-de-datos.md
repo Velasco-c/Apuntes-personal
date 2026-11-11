@@ -1,6 +1,6 @@
 ---
 titulo: "Controlador de base de datos"
-aliases: ["Controlador de base de datos", "controlador de base de datos", "driver", "mysql2"]
+aliases: ["driver", "mysql2"]
 categoria: "acceso-a-datos"
 tags: ["concepto"]
 ---

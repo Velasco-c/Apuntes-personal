@@ -1,6 +1,6 @@
 ---
 titulo: "Transacción"
-aliases: ["Transacción", "transacción", "transacciones", "transaction", "ACID"]
+aliases: ["transacciones", "transaction", "ACID"]
 categoria: "bases-de-datos"
 tags: ["concepto"]
 ---

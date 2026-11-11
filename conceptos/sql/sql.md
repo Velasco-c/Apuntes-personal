@@ -1,6 +1,6 @@
 ---
 titulo: "SQL"
-aliases: ["SQL", "lenguaje SQL"]
+aliases: ["lenguaje SQL"]
 categoria: "sql"
 tags: ["concepto"]
 ---
@@ -31,7 +31,7 @@ ORDER BY precio;
 
 ## Dialectos
 
-Los motores extienden el estándar. `AUTO_INCREMENT` es propio de MySQL, mientras que PostgreSQL usa `SERIAL` o columnas de identidad para generar identificadores. Por eso una misma idea puede escribirse de forma distinta según el [motor](../motores/mysql.md).
+Los motores extienden el estándar. `AUTO_INCREMENT` es propio de MySQL, mientras que PostgreSQL usa `SERIAL` o columnas de identidad para generar identificadores. Por eso una misma idea puede escribirse de forma distinta según el motor.
 
 ## Ver también
 

@@ -1,6 +1,6 @@
 ---
 titulo: "Tupla"
-aliases: ["Tupla", "tupla", "tuplas"]
+aliases: ["tuplas"]
 categoria: "bases-de-datos/estructura"
 tags: ["concepto"]
 ---

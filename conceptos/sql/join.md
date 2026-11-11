@@ -1,6 +1,6 @@
 ---
 titulo: "JOIN"
-aliases: ["JOIN", "joins"]
+aliases: ["joins"]
 categoria: "sql"
 tags: ["concepto"]
 ---

@@ -11,7 +11,7 @@ tags: ["mysql"]
 
 **[SQL](../conceptos/sql/sql.md) (Structured Query Language)** es un lenguaje utilizado para trabajar con [bases de datos](../conceptos/bases-de-datos/base-de-datos.md), especialmente con **[bases de datos relacionales](../conceptos/bases-de-datos/base-de-datos-relacional.md)**.
 
-Permite realizar diferentes operaciones sobre la [información](../conceptos/fundamentos/dato.md) almacenada, como consultar, insertar, modificar y eliminar datos, además de definir estructuras, administrar permisos y controlar [transacciones](../conceptos/bases-de-datos/transaccion.md).
+Permite realizar diferentes operaciones sobre la información almacenada, como consultar, insertar, modificar y eliminar datos, además de definir estructuras, administrar permisos y controlar [transacciones](../conceptos/bases-de-datos/transaccion.md).
 
 SQL es uno de los lenguajes fundamentales dentro del desarrollo de aplicaciones que utilizan bases de datos relacionales.
 

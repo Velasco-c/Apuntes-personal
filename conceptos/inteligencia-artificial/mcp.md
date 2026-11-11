@@ -1,6 +1,6 @@
 ---
 titulo: "Model Context Protocol (MCP)"
-aliases: ["Model Context Protocol (MCP)", "MCP", "Model Context Protocol"]
+aliases: ["MCP", "Model Context Protocol"]
 categoria: "inteligencia-artificial"
 tags: ["concepto"]
 ---

@@ -590,7 +590,7 @@ WHERE id = 4;
 
 ### Procedimiento para actualizar el correo
 
-El procedimiento utiliza una [transacción](../conceptos/bases-de-datos/transaccion.md) para controlar la operación y registrar [información](../conceptos/fundamentos/dato.md) cuando ocurre un error.
+El procedimiento utiliza una [transacción](../conceptos/bases-de-datos/transaccion.md) para controlar la operación y registrar información cuando ocurre un error.
 
 ```sql
 DELIMITER //

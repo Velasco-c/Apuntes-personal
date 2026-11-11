@@ -1,6 +1,6 @@
 ---
 titulo: "Modelo de lenguaje de gran escala (LLM)"
-aliases: ["Modelo de lenguaje de gran escala (LLM)", "LLM", "modelo de lenguaje de gran escala", "modelo de lenguaje", "modelos de lenguaje"]
+aliases: ["LLM", "modelo de lenguaje de gran escala", "modelo de lenguaje", "modelos de lenguaje"]
 categoria: "inteligencia-artificial"
 tags: ["concepto"]
 ---

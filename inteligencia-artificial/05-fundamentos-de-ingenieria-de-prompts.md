@@ -92,7 +92,7 @@ Incluye introducción, análisis, conclusiones y referencias.
 
 ### Mejora la precisión
 
-Entrega [información](../conceptos/fundamentos/dato.md) relevante para que el modelo pueda responder correctamente.
+Entrega información relevante para que el modelo pueda responder correctamente.
 
 ---
 

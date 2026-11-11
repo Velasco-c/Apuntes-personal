@@ -1,6 +1,6 @@
 ---
 titulo: "Pool de conexiones"
-aliases: ["Pool de conexiones", "pool de conexiones", "pools de conexiones", "connection pool"]
+aliases: ["pools de conexiones", "connection pool"]
 categoria: "acceso-a-datos"
 tags: ["concepto"]
 ---

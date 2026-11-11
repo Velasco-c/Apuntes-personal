@@ -38,7 +38,7 @@ Este diseño implementa una relación N:M entre `Pedido` y `Producto` mediante u
 ### Estructura de Tablas
 
 #### 1. Clientes
-Almacena la [información](../conceptos/fundamentos/dato.md) de contacto.
+Almacena la información de contacto.
 - **PK:** `id`
 - **Atributos:** nombre, correo, telefono, direccion.
 

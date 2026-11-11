@@ -1,6 +1,6 @@
 ---
 titulo: "Atributo"
-aliases: ["Atributo", "atributo", "atributos", "atributo compuesto", "atributo multivaluado"]
+aliases: ["atributos", "atributo compuesto", "atributo multivaluado"]
 categoria: "bases-de-datos/modelado"
 tags: ["concepto"]
 ---

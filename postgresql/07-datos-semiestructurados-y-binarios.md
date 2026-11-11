@@ -17,7 +17,7 @@ Esta documentación reúne y amplía los contenidos de la Clase 05 de PostgreSQL
 
 La clase trabaja con una idea central:
 
-> **Los datos pueden llegar en formatos diferentes al [modelo relacional](../conceptos/bases-de-datos/base-de-datos-relacional.md), pero PostgreSQL puede transformarlos en [información](../conceptos/fundamentos/dato.md) consultable y relacionable.**
+> **Los datos pueden llegar en formatos diferentes al [modelo relacional](../conceptos/bases-de-datos/base-de-datos-relacional.md), pero PostgreSQL puede transformarlos en información consultable y relacionable.**
 
 El flujo general utilizado durante la clase es:
 

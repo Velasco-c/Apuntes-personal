@@ -147,14 +147,6 @@ def sin_codigo(texto):
     return re.sub(r"`[^`\n]*`", "", sin_bloques(texto))
 
 
-def cuerpo_visible(texto):
-    """Solo prosa, sin código, comentarios ni destinos de enlaces. Se usa para contar menciones."""
-    cuerpo = re.sub(r"<!--.*?-->", "", prosa(texto), flags=re.S)
-    cuerpo = re.sub(r"```.*?```", "", cuerpo, flags=re.S)
-    cuerpo = re.sub(r"`[^`\n]*`", "", cuerpo)
-    return re.sub(r"\]\([^)\n]*\)", "]", cuerpo)
-
-
 def rel_a(desde, hacia):
     return posixpath.relpath(hacia, posixpath.dirname(desde) or ".")
 
@@ -277,45 +269,12 @@ def cargar_conceptos(raiz):
     return conceptos
 
 
-def compilar_terminos(conceptos):
-    """Un solo patrón para todos los términos. Gana el alias más largo.
-    Se usa solo para contar menciones de conceptos en las lecciones (grafo.json)."""
-    pares = sorted(
-        ((alias, slug) for slug, c in conceptos.items() for alias in c["aliases"]),
-        key=lambda p: -len(p[0]),
-    )
-    alternativas, buscar = [], {}
-    for alias, slug in pares:
-        if alias.isupper():
-            alternativas.append("(?-i:" + re.escape(alias) + ")")
-            buscar.setdefault(alias, slug)
-        else:
-            alternativas.append("(?i:" + re.escape(alias) + ")")
-            buscar.setdefault(alias.lower(), slug)
-    patron = re.compile(r"(?<!\w)(?:" + "|".join(alternativas) + r")(?!\w)")
-    return patron, buscar
-
-
-def slug_de(texto, buscar):
-    return buscar.get(texto) or buscar.get(texto.lower())
-
-
-def contar_menciones(texto, patron, buscar):
-    cuenta = Counter()
-    for m in patron.finditer(texto):
-        slug = slug_de(m.group(0), buscar)
-        if slug:
-            cuenta[slug] += 1
-    return cuenta
-
-
 # ------------------------------------------------------------------ regenerar
 
 def regenerar(raiz=RAIZ):
     AREAS = areas(raiz)
     CATS = categorias(raiz)
     conceptos = cargar_conceptos(raiz)
-    patron, buscar = compilar_terminos(conceptos)
 
     docs = {}
     for rel in documentos(raiz):
@@ -332,7 +291,6 @@ def regenerar(raiz=RAIZ):
     grupos = defaultdict(list)
     for r in lecciones:
         grupos[docs[r]["fm"]["area"]].append(r)
-    menciones = {r: contar_menciones(cuerpo_visible(docs[r]["texto"]), patron, buscar) for r in lecciones}
 
     # Pie de cada lección: solo navegación. Las conexiones entre conceptos se escriben a mano.
     for r in lecciones:
@@ -431,27 +389,71 @@ def regenerar(raiz=RAIZ):
     for rel, d in docs.items():
         (raiz / rel).write_text(d["texto"], encoding="utf-8")
 
-    generar_cerebro(raiz, AREAS, CATS, conceptos, docs, grupos, menciones)
+    generar_cerebro(raiz, AREAS, CATS, conceptos, docs, grupos)
 
     # Grafo de la red en formato de datos (para herramientas, no para Obsidian).
-    nodos, aristas = [], []
+    # Aristas = relaciones justificadas por enlaces explícitos escritos a mano:
+    # nunca se derivan de contar menciones en el texto.
+    rutas_concepto = {d["ruta"] for d in conceptos.values()}
+    nodos, aristas, vistos = [], [], set()
+
+    def resolver(desde, destino):
+        return posixpath.normpath(posixpath.join(posixpath.dirname(desde) or ".", unquote(destino)))
+
+    def add_arista(origen_, destino_, tipo_, motivo=None):
+        clave = (origen_, destino_)
+        if clave in vistos or origen_ == destino_:
+            return
+        vistos.add(clave)
+        arista = {"origen": origen_, "destino": destino_, "tipo": tipo_}
+        if motivo:
+            arista["motivo"] = motivo
+        aristas.append(arista)
+
     for r in lecciones:
         fm = docs[r]["fm"]
         nodos.append({"id": r, "tipo": "leccion", "titulo": fm["titulo"], "area": fm["area"], "orden": int(fm["orden"])})
-        for c, n in menciones[r].items():
-            aristas.append({"origen": r, "destino": conceptos[c]["ruta"], "tipo": "menciona", "peso": n})
-    for a, b in zip(lecciones, lecciones[1:]):
-        if docs[a]["fm"]["area"] == docs[b]["fm"]["area"]:
-            aristas.append({"origen": a, "destino": b, "tipo": "sigue_a", "peso": 1})
     for c, datos in conceptos.items():
         nodos.append({"id": datos["ruta"], "tipo": "concepto", "titulo": datos["titulo"],
                       "categoria": datos["categoria"], "alias": datos["aliases"]})
+
+    fuentes = [(r, "desarrolla") for r in lecciones] + [(d["ruta"], "relacion") for d in conceptos.values()]
+    for rel, tipo_ in fuentes:
+        en_ver_tambien = False
+        for linea in prosa(docs[rel]["texto"]).splitlines():
+            if linea.startswith("## "):
+                en_ver_tambien = _norm(linea).startswith("## ver tambien")
+            for m in ENLACE_RE.finditer(linea):
+                destino = m.group(3).partition("#")[0]
+                if not destino or destino.startswith(("http://", "https://", "mailto:")):
+                    continue
+                objetivo = resolver(rel, destino)
+                if objetivo not in rutas_concepto:
+                    continue
+                motivo = None
+                if en_ver_tambien and tipo_ == "relacion":
+                    resto = linea[m.end():].strip()
+                    if resto.startswith(":"):
+                        motivo = resto[1:].strip()
+                add_arista(rel, objetivo, tipo_, motivo)
+
+    # La navegación entre lecciones va aparte, para no confundirla con las relaciones conceptuales.
+    navegacion = [
+        {"origen": a, "destino": b, "tipo": "sigue_a"}
+        for a, b in zip(lecciones, lecciones[1:])
+        if docs[a]["fm"]["area"] == docs[b]["fm"]["area"]
+    ]
+    grafo = {
+        "nodos": nodos,
+        "aristas": sorted(aristas, key=lambda e: (e["origen"], e["destino"])),
+        "navegacion": navegacion,
+    }
     (raiz / "grafo.json").write_text(
-        json.dumps({"nodos": nodos, "aristas": aristas}, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
+        json.dumps(grafo, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
     )
 
 
-def generar_cerebro(raiz, AREAS, CATS, conceptos, docs, grupos, menciones):
+def generar_cerebro(raiz, AREAS, CATS, conceptos, docs, grupos):
     """Escribe dos archivos de búsqueda:
     - cerebro/inicio.md: acceso rápido y todos los conceptos agrupados por categoría.
     - cerebro/lecciones.md: cada lección con sus secciones (H2)."""

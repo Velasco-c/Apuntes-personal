@@ -671,7 +671,7 @@ npm permite:
 * Ejecutar scripts.
 * Administrar dependencias.
 * Publicar paquetes.
-* Consultar [información](../conceptos/fundamentos/dato.md) de paquetes.
+* Consultar información de paquetes.
 * Trabajar con diferentes versiones de dependencias.
 
 Por ejemplo:

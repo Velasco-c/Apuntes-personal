@@ -5,7 +5,7 @@ tags: ["portada"]
 
 # Apuntes de aprendizaje autodidacta
 
-Colección de apuntes de información autodidacta sobre bases de datos, programación e inteligencia artificial. Está ordenada para estudiarla en secuencia y para consultarla cuando hace falta.
+Colección de apuntes de estudio autodidacta sobre bases de datos, programación e inteligencia artificial. Está ordenada para estudiarla en secuencia y para consultarla cuando hace falta.
 
 No es un curso oficial. Es un registro vivo que se corrige y se amplía con el tiempo.
 

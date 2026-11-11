@@ -1,6 +1,6 @@
 ---
 titulo: "Llave foránea (FK)"
-aliases: ["Llave foránea (FK)", "llave foránea", "llave foranea", "clave foránea", "FK"]
+aliases: ["llave foránea", "clave foránea", "FK"]
 categoria: "bases-de-datos/estructura"
 tags: ["concepto"]
 ---

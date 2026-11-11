@@ -1,6 +1,6 @@
 ---
 titulo: "Prepared statement"
-aliases: ["Prepared statement", "prepared statement", "prepared statements", "consulta preparada", "consultas preparadas", "sentencia preparada"]
+aliases: ["prepared statements", "consulta preparada", "consultas preparadas", "sentencia preparada"]
 categoria: "acceso-a-datos"
 tags: ["concepto"]
 ---

@@ -13,7 +13,7 @@ tags: ["inteligencia-artificial"]
 
 Las **[redes neuronales](../conceptos/inteligencia-artificial/red-neuronal.md) artificiales** son modelos de inteligencia artificial inspirados en el funcionamiento básico del cerebro humano. Su objetivo principal es **aprender patrones a partir de datos**.
 
-En lugar de recibir reglas creadas manualmente por una persona, una red neuronal analiza muchos ejemplos y encuentra relaciones ocultas dentro de la [información](../conceptos/fundamentos/dato.md).
+En lugar de recibir reglas creadas manualmente por una persona, una red neuronal analiza muchos ejemplos y encuentra relaciones ocultas dentro de la información.
 
 Por ejemplo:
 

@@ -1,6 +1,6 @@
 ---
 titulo: "Vista"
-aliases: ["Vista", "vista", "vistas", "view"]
+aliases: ["vistas", "view"]
 categoria: "bases-de-datos/estructura"
 tags: ["concepto"]
 ---

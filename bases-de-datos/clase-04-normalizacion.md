@@ -9,7 +9,7 @@ tags: ["bases-de-datos"]
 
 ## Optimización y Estructura Relacional
 
-La [normalización](../conceptos/bases-de-datos/modelado/normalizacion.md) es un proceso sistemático de organización de datos en una [base de datos relacional](../conceptos/bases-de-datos/base-de-datos-relacional.md). Consiste en aplicar una serie de reglas, denominadas **Formas Normales (FN)**, diseñadas para estructurar las tablas de manera que se minimice la redundancia y se maximice la integridad referencial. Un diseño normalizado no solo optimiza el rendimiento y el almacenamiento, sino que también garantiza la consistencia de la [información](../conceptos/fundamentos/dato.md) al realizar operaciones de manipulación (inserción, actualización y eliminación).
+La [normalización](../conceptos/bases-de-datos/modelado/normalizacion.md) es un proceso sistemático de organización de datos en una [base de datos relacional](../conceptos/bases-de-datos/base-de-datos-relacional.md). Consiste en aplicar una serie de reglas, denominadas **Formas Normales (FN)**, diseñadas para estructurar las tablas de manera que se minimice la redundancia y se maximice la integridad referencial. Un diseño normalizado no solo optimiza el rendimiento y el almacenamiento, sino que también garantiza la consistencia de la información al realizar operaciones de manipulación (inserción, actualización y eliminación).
 
 ### Primera Forma Normal (1FN): Atomicidad y Estructura
 

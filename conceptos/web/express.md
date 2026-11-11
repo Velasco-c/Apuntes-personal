@@ -1,6 +1,6 @@
 ---
 titulo: "Express"
-aliases: ["Express", "Express.js", "expressjs"]
+aliases: ["Express.js", "expressjs"]
 categoria: "web"
 tags: ["concepto"]
 ---

@@ -1,6 +1,6 @@
 ---
 titulo: "Manejo centralizado de errores"
-aliases: ["Manejo centralizado de errores", "manejo centralizado de errores", "errorHandler"]
+aliases: ["errorHandler"]
 categoria: "ingenieria"
 tags: ["concepto"]
 ---

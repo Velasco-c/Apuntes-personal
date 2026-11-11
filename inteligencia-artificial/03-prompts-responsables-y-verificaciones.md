@@ -19,7 +19,7 @@ Diseñar un **[prompt](../conceptos/inteligencia-artificial/prompt.md) responsab
 * Seguras.
 * Adecuadas para el propósito.
 
-Un prompt es la [información](../conceptos/fundamentos/dato.md) que una persona proporciona a un modelo de IA para indicarle qué tarea debe realizar.
+Un prompt es la información que una persona proporciona a un modelo de IA para indicarle qué tarea debe realizar.
 
 Ejemplo:
 

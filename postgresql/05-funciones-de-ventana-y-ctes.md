@@ -107,7 +107,7 @@ INSERT INTO ventas_vendedores (fecha, vendedor, monto) VALUES
 
 Las **funciones de ventana** permiten realizar cálculos sobre un conjunto de filas relacionadas con la fila que se está procesando, sin convertir todo el conjunto en una única fila.
 
-Esto permite obtener [información](../conceptos/fundamentos/dato.md) como:
+Esto permite obtener información como:
 
 * Valor anterior o siguiente.
 * Sumas acumuladas.

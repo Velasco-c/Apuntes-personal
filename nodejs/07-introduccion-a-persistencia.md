@@ -9,7 +9,7 @@ tags: ["nodejs"]
 
 ## 1. Persistencia de datos
 
-La **[persistencia de datos](../conceptos/fundamentos/persistencia.md)** es la capacidad de conservar la [información](../conceptos/fundamentos/dato.md) de un programa para utilizarla posteriormente, incluso después de que el programa finalice su ejecución.
+La **[persistencia de datos](../conceptos/fundamentos/persistencia.md)** es la capacidad de conservar la información de un programa para utilizarla posteriormente, incluso después de que el programa finalice su ejecución.
 
 Para un usuario, la persistencia puede consistir en guardar y abrir archivos. Para un programador, el concepto es más amplio e incluye:
 

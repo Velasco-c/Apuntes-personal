@@ -30,7 +30,7 @@ tags: ["bases-de-datos"]
 
 * **[Entidad](../conceptos/bases-de-datos/modelado/entidad.md):** Objeto o elemento del mundo real al cual se le pueden atribuir características o atributos.
 * **[Dato](../conceptos/fundamentos/dato.md):** Valor bruto representado en múltiples tipos (archivos, números, caracteres). Es aquello que puedo observar y describir.
-* **[Información](../conceptos/fundamentos/dato.md):** Datos procesados que tienen un significado o contexto.
+* **Información:** Datos procesados que tienen un significado o contexto.
 
 **Reflexión:** Una [Base de datos](../conceptos/bases-de-datos/base-de-datos.md) es, en esencia, un conjunto de datos organizados para generar información útil.
 

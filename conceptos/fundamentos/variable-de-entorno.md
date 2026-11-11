@@ -1,6 +1,6 @@
 ---
 titulo: "Variable de entorno"
-aliases: ["Variable de entorno", "variable de entorno", "variables de entorno", "environment variable"]
+aliases: ["variables de entorno", "environment variable"]
 categoria: "fundamentos"
 tags: ["concepto"]
 ---
@@ -37,4 +37,4 @@ El archivo `.env` con valores reales debe excluirse del control de versiones. Co
 ## Ver también
 
 * [dotenv](../nodejs/dotenv.md): biblioteca que carga el archivo `.env` en Node.js.
-* [Controlador de base de datos](../acceso-a-datos/controlador-de-base-de-datos.md): recibe las credenciales de conexión que suelen guardarse en variables de entorno.
+* [Node.js](../nodejs/nodejs.md): el entorno cuyos valores se leen desde `process.env`.

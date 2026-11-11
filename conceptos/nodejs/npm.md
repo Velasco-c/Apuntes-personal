@@ -1,6 +1,6 @@
 ---
 titulo: "npm (Node Package Manager)"
-aliases: ["npm (Node Package Manager)", "npm", "node package manager"]
+aliases: ["npm", "node package manager"]
 categoria: "nodejs"
 tags: ["concepto"]
 ---

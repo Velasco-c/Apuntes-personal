@@ -1,6 +1,6 @@
 ---
 titulo: "Modelo cliente-servidor"
-aliases: ["Modelo cliente-servidor", "modelo cliente-servidor", "arquitectura cliente-servidor", "client-server"]
+aliases: ["arquitectura cliente-servidor", "client-server"]
 categoria: "web"
 tags: ["concepto"]
 ---

@@ -1,6 +1,6 @@
 ---
 titulo: "Código de estado HTTP"
-aliases: ["Código de estado HTTP", "código de estado HTTP", "códigos de estado", "status code"]
+aliases: ["códigos de estado", "status code"]
 categoria: "web"
 tags: ["concepto"]
 ---

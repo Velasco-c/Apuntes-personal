@@ -9,7 +9,7 @@ tags: ["bases-de-datos"]
 
 ## Fundamentos del Diseño de Bases de Datos: Modelado y Representación Visual
 
-El diseño de una [base de datos](../conceptos/bases-de-datos/base-de-datos.md) es un proceso crítico que precede a la implementación física del sistema. Para garantizar que los datos estén bien estructurados, los profesionales utilizan esquemas y diagramas que actúan como el plano arquitectónico del sistema de [información](../conceptos/fundamentos/dato.md).
+El diseño de una [base de datos](../conceptos/bases-de-datos/base-de-datos.md) es un proceso crítico que precede a la implementación física del sistema. Para garantizar que los datos estén bien estructurados, los profesionales utilizan esquemas y diagramas que actúan como el plano arquitectónico del sistema de información.
 
 ### Diagramas de Bases de Datos: La Herramienta Visual
 

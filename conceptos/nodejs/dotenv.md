@@ -1,6 +1,6 @@
 ---
 titulo: "dotenv"
-aliases: ["dotenv"]
+aliases: []
 categoria: "nodejs"
 tags: ["concepto"]
 ---

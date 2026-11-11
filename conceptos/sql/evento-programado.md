@@ -1,6 +1,6 @@
 ---
 titulo: "Evento programado"
-aliases: ["Evento programado", "evento programado", "eventos programados", "event scheduler"]
+aliases: ["eventos programados", "event scheduler"]
 categoria: "sql"
 tags: ["concepto"]
 ---

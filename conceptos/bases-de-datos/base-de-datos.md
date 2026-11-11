@@ -1,6 +1,6 @@
 ---
 titulo: "Base de datos"
-aliases: ["Base de datos", "base de datos", "bases de datos"]
+aliases: ["bases de datos"]
 categoria: "bases-de-datos"
 tags: ["concepto"]
 ---
@@ -21,7 +21,7 @@ Una **base de datos** es una colección organizada de datos relacionados entre s
 
 ## Modelos más comunes
 
-El **modelo relacional** organiza los datos en tablas con claves, como [MySQL](../motores/mysql.md) o [PostgreSQL](../motores/postgresql.md). El **modelo documental** guarda documentos con estructura flexible, y el **modelo clave-valor** asocia cada valor a una clave. Esta nota describe los conceptos generales; el modelo relacional tiene su propia nota.
+El **modelo relacional** organiza los datos en tablas con claves, como MySQL o PostgreSQL. El **modelo documental** guarda documentos con estructura flexible, y el **modelo clave-valor** asocia cada valor a una clave. Esta nota describe los conceptos generales; el modelo relacional tiene su propia nota.
 
 ## Ver también
 
